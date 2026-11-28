@@ -1,48 +1,48 @@
 {
- "date": "2026-11-28",
- "artist": "ILLIT",
- "actor": "Lee Jong-suk",
+ "date": "2026-11-29",
+ "artist": "BTS",
+ "actor": "Lee Jun-ho",
  "posts": [
   {
    "time": "08:00",
-   "label": "카테고리: K-POP",
-   "text": "🎤K-POPでいま見られているクリップ\n注目：Stray Kids 『SUIATSU』 Music Video\n▶ https://kreelz.com/jp/k/music/\n#KPOP",
-   "len": 107
+   "label": "카테고리: 韓国ドラマ",
+   "text": "📺韓国ドラマでいま見られているクリップ\n注目：heinrey is two steps ahead of him 🤭🔥 || 再婚皇后 |\n▶ https://kreelz.com/jp/k/drama/\n#韓国ドラマ",
+   "len": 136
   },
   {
    "time": "12:00",
-   "label": "오늘의 인기 TOP3",
-   "text": "📈今日の韓国エンタメ人気クリップ（11/28）\n1. 🚨 🩷\n2. Stray Kids 『SUIATSU』 Music Video\n3. 흥\n▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 141
+   "label": "오늘의 3분 요약 TOP3",
+   "text": "📰3分でわかる今日の韓国エンタメ（11/29）\n1. アイリット・ウィニー、トゥーソンのホリデー新作\n2. ナヨン「BOY」MV\n3. Hearts2Hearts「흥」ショートクリップ\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 217
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "イ・ジョンソクの出演作で、一番好きなドラマは？📺\nおすすめの名場面もぜひ！\n#イジョンソク #韓国ドラマ",
-   "len": 99
+   "text": "今期見てる韓国ドラマ、教えてください！📺\nおすすめも大歓迎です🙌\n#韓国ドラマ #韓ドラ好きさんと繋がりたい",
+   "len": 103
   },
   {
    "time": "19:00",
-   "label": "아티스트: ILLIT",
-   "text": "🔥ILLIT（アイリット）の最新ショート・動画まとめ\nいま話題：ILLIT (아일릿) 축하공연 〈♬ 체포하겠어〉 [제47회 청룡영화상 시상식] | KBS 261125 방송\n▶ https://kreelz.com/jp/k/illit/\n#ILLIT #アイリット #KPOP",
-   "len": 196
+   "label": "아티스트: BTS",
+   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：友達にやった面白いドッペルゲンガーいたずら\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
+   "len": 148
   },
   {
    "time": "22:00",
-   "label": "배우: Lee Jong-suk",
-   "text": "🎬イ・ジョンソクの最新動画まとめ\nいま話題：나비에와 야반도주한 이종새 멋짐폭발 미친결말 왕후\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/lee-jong-suk/\n#イジョンソク #韓国俳優",
-   "len": 186
+   "label": "배우: Lee Jun-ho",
+   "text": "🎬イ・ジュノの最新動画まとめ\nいま話題：[ライアー 第9話 先行公開] 「ミン・ジュノさんに最後に会ったのはいつですか？」ソ・ヒョンジンを訪ねた…\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/lee-jun-ho/\n#イジュノ #韓国俳優",
+   "len": 229
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "ILLIT 최신 일본어 글",
-    "url": "https://x.com/search?q=%23ILLIT%20lang%3Aja&f=live"
+    "label": "BTS 최신 일본어 글",
+    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
    },
    {
-    "label": "イ・ジョンソク 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%82%A4%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%BD%E3%82%AF%20lang%3Aja&f=live"
+    "label": "イ・ジュノ 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%82%A4%E3%82%B8%E3%83%A5%E3%83%8E%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,36 +69,127 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "11/28",
+  "date": "11/29",
   "rows": [
    {
-    "t": "コーリャン酒を飲みながら恨み節を始めたヨ・エスター💦 (ft. 旅行中に夢の国へ行ってしまったホン・ヘゴルㅋㅋ)",
-    "ch": "SBS ",
-    "v": 2345571
+    "t": "友達にやった面白いドッペルゲンガーいたずら",
+    "ch": "BeingChicken ",
+    "v": 3338331
    },
    {
-    "t": "科学高校の早期卒業の天才な長女の知らせに口が耳まで裂けたお笑い芸人オ・ジョンテㅋㅋ",
-    "ch": "SBS ",
-    "v": 1628440
+    "t": "(AI) ユ・セユン公式アカウントにアップされたチャレンジww",
+    "ch": "아이돌 에디션",
+    "v": 2303689
    },
    {
-    "t": "「このままだとサービスエリアも時間の問題」みんな帰宅した午前2時にも食べられるサービスエリアのラーメン、誰が作っているの",
-    "ch": "EBSDocumentary (EBS 다큐)",
-    "v": 1497614
+    "t": "heinrey is two steps ahead of him 🤭🔥",
+    "ch": "Shinning Queen",
+    "v": 2118765
    },
    {
-    "t": "[スペシャル先行公開] ジン・ソンギュに刃を向けたパク・ジニョン⚔「あなたはあの日、この演説を絶対に終えられないでしょう",
-    "ch": "tvN DRAMA",
-    "v": 617872
+    "t": "再婚皇后のBTS😅",
+    "ch": "Meenu edit",
+    "v": 1913891
    },
    {
-    "t": "IVE アイブ 2026 MAMA PERFORMANCE REHEARSAL",
-    "ch": "IVE",
-    "v": 606882
+    "t": "再婚皇后 9話エンディング：女王の妙手！🔥",
+    "ch": "Drama Diaries",
+    "v": 1802758
    }
   ],
   "url": "kreelz.com/jp",
   "foot": "出典：KREELZ JAPAN ・ リアルタイム更新"
  },
- "replies10": []
+ "replies10": [
+  {
+   "time": "08:30",
+   "topic": "アイリット・ウィニー、トゥーソンのホリ…",
+   "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
+   "q": "#アイリット",
+   "video": "https://www.youtube.com/watch?v=vZWVKUb7OG8",
+   "text": "韓国のコメント欄を見たら、ウィニーの可愛さを褒める声が多く、広告の出来を絶賛するコメントが目立ちます！ わかる…！",
+   "len": 113
+  },
+  {
+   "time": "10:00",
+   "topic": "Hearts2Hearts「흥」ショートクリップ",
+   "search": "https://x.com/search?q=%23Hearts2Hearts%20lang%3Aja&f=live",
+   "q": "#Hearts2Hearts",
+   "video": "https://www.youtube.com/watch?v=kRowbbEGLQM",
+   "text": "韓国でもすごく盛り上がってます！イアン、ジュン、エイナの可愛さを絶賛し、他のメンバーも見たいという声が多いです！",
+   "len": 112
+  },
+  {
+   "time": "11:30",
+   "topic": "CL「SAY IT TO MY FACE」MV",
+   "search": "https://x.com/search?q=SAY%20IT%20TO%20MY%20FACE%20lang%3Aja&f=live",
+   "q": "SAY IT TO MY FACE",
+   "video": "https://www.youtube.com/watch?v=tm9IPzsDiKo",
+   "text": "CLの声とパフォーマンスの力量を称賛し、ソロ活動の再開を喜ぶ声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 111
+  },
+  {
+   "time": "13:00",
+   "topic": "SBS特集ドキュメンタリー「その日」先行…",
+   "search": "https://x.com/search?q=%E3%81%9D%E3%81%AE%E6%97%A5%20lang%3Aja&f=live",
+   "q": "その日",
+   "video": "https://www.youtube.com/watch?v=8Q6hbhHeTPA",
+   "text": "韓国のファンの反応も最高でした😂 当時の緊張感を思い出し、忘れられない日だという感想が目立ちます！",
+   "len": 97
+  },
+  {
+   "time": "14:30",
+   "topic": "無料映画『魔女2』(FREEs)",
+   "search": "https://x.com/search?q=%E9%AD%94%E5%A5%B32%20lang%3Aja&f=live",
+   "q": "魔女2",
+   "video": "https://www.youtube.com/watch?v=d42qu8y9bcY",
+   "text": "韓国でも話題になってます👀 続編の制作を望む声や、映画の面白さを評価するコメントが多いです！",
+   "len": 91
+  },
+  {
+   "time": "16:00",
+   "topic": "ジス、ブラックピンクのワールドツアーで…",
+   "search": "https://x.com/search?q=%23BLACKPINK%20lang%3Aja&f=live",
+   "q": "#BLACKPINK",
+   "video": "https://www.youtube.com/watch?v=-oGctOZTqXM",
+   "text": "韓国のコメント欄を見たら、イ・ソジンが珍しく楽しそうに笑う姿を驚きつつ喜ぶ声や、ジスの明るさを称賛する声が多いです！ わかる…！",
+   "len": 127
+  },
+  {
+   "time": "17:30",
+   "topic": "『ただの人間の友達』Kim Yong-geonとイ…",
+   "search": "https://x.com/search?q=%E3%81%9F%E3%81%A0%E3%81%AE%E4%BA%BA%E9%96%93%E3%81%AE%E5%8F%8B%E9%81%94%20lang%3Aja&f=live",
+   "q": "ただの人間の友達",
+   "video": "https://www.youtube.com/watch?v=hlwLpPLK7ZQ",
+   "text": "韓国でもすごく盛り上がってます！出演者の仲の良さやユーモアを楽しみ、番組を癒やされると評価する声が多いです！",
+   "len": 108
+  },
+  {
+   "time": "19:00",
+   "topic": "『アンダーカバーシェフ』ニンニクの味の壁",
+   "search": "https://x.com/search?q=%E3%82%A2%E3%83%B3%E3%83%80%E3%83%BC%E3%82%AB%E3%83%90%E3%83%BC%E3%82%B7%E3%82%A7%E3%83%95%20lang%3Aja&f=live",
+   "q": "アンダーカバーシェフ",
+   "video": "https://www.youtube.com/watch?v=JQE1blSFs8E",
+   "text": "ニンニクの量についての軽いやり取りに笑う声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 93
+  },
+  {
+   "time": "20:30",
+   "topic": "ILLIT「体験しちゃうわ」逮捕ごっこ動画",
+   "search": "https://x.com/search?q=%23TWICE%20lang%3Aja&f=live",
+   "q": "#TWICE",
+   "video": "https://www.youtube.com/watch?v=E1I-V06l8Wg",
+   "text": "韓国のファンの反応も最高でした😂 かわいい組み合わせに喜び、ナヨンのファンも多く盛り上がっています！",
+   "len": 99
+  },
+  {
+   "time": "22:00",
+   "topic": "ILLITとLE SSERAFIMのコラボ「逮捕ごっこ」",
+   "search": "https://x.com/search?q=%23%E3%83%AB%E3%82%BB%E3%83%A9%E3%83%95%E3%82%A3%E3%83%A0%20lang%3Aja&f=live",
+   "q": "#ルセラフィム",
+   "video": "https://www.youtube.com/watch?v=tubohWs4C3w",
+   "text": "韓国でも話題になってます👀 末っ子同士の可愛らしい共演に、多くの人が愛情を示しています！",
+   "len": 87
+  }
+ ]
 }
