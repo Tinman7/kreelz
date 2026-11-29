@@ -1,48 +1,48 @@
 {
- "date": "2026-11-29",
- "artist": "BTS",
- "actor": "Lee Jun-ho",
+ "date": "2026-11-30",
+ "artist": "ENHYPEN",
+ "actor": "Cha Eun-woo",
  "posts": [
   {
    "time": "08:00",
    "label": "카테고리: 韓国ドラマ",
-   "text": "📺韓国ドラマでいま見られているクリップ\n注目：heinrey is two steps ahead of him 🤭🔥 || 再婚皇后 |\n▶ https://kreelz.com/jp/k/drama/\n#韓国ドラマ",
-   "len": 136
+   "text": "📺韓国ドラマでいま見られているクリップ\n注目：[先行公開] 初公開！12月3日、あの夜の息詰まる夜の動線 | 特集ドキュメンタリー「その日」| SBS\n▶ https://kreelz.com/jp/k/drama/\n#韓国ドラマ",
+   "len": 174
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（11/29）\n1. アイリット・ウィニー、トゥーソンのホリデー新作\n2. ナヨン「BOY」MV\n3. Hearts2Hearts「흥」ショートクリップ\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 217
+   "text": "📰3分でわかる今日の韓国エンタメ（11/30）\n1. ホイッスルのひも切れ、ウォンヒの対応\n2. CL「SAY IT TO MY FACE」MV\n3. NAYEON「BOY」MV\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 197
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "今期見てる韓国ドラマ、教えてください！📺\nおすすめも大歓迎です🙌\n#韓国ドラマ #韓ドラ好きさんと繋がりたい",
-   "len": 103
+   "text": "最近ハマってるK-POPの曲は？🎧\n1曲だけ選ぶなら？リプで教えてください！\n#KPOP #KPOP好きさんと繋がりたい",
+   "len": 101
   },
   {
    "time": "19:00",
-   "label": "아티스트: BTS",
-   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：友達にやった面白いドッペルゲンガーいたずら\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
-   "len": 148
+   "label": "아티스트: ENHYPEN",
+   "text": "🔥ENHYPEN（エンハイプン）の最新ショート・動画まとめ\nいま話題：3..2..1...📸 アイッ、ジョンウォン！\n▶ https://kreelz.com/jp/k/enhypen/\n#ENHYPEN #KPOP",
+   "len": 139
   },
   {
    "time": "22:00",
-   "label": "배우: Lee Jun-ho",
-   "text": "🎬イ・ジュノの最新動画まとめ\nいま話題：[ライアー 第9話 先行公開] 「ミン・ジュノさんに最後に会ったのはいつですか？」ソ・ヒョンジンを訪ねた…\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/lee-jun-ho/\n#イジュノ #韓国俳優",
-   "len": 229
+   "label": "배우: Cha Eun-woo",
+   "text": "🎬チャ・ウヌの最新動画まとめ\nいま話題：Suho yahan pighal Gaya 😭🔥\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/cha-eun-woo/\n#チャウヌ #韓国俳優",
+   "len": 156
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "BTS 최신 일본어 글",
-    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
+    "label": "ENHYPEN 최신 일본어 글",
+    "url": "https://x.com/search?q=%23ENHYPEN%20lang%3Aja&f=live"
    },
    {
-    "label": "イ・ジュノ 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%82%A4%E3%82%B8%E3%83%A5%E3%83%8E%20lang%3Aja&f=live"
+    "label": "チャ・ウヌ 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%83%81%E3%83%A3%E3%82%A6%E3%83%8C%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "11/29",
+  "date": "11/30",
   "rows": [
    {
-    "t": "友達にやった面白いドッペルゲンガーいたずら",
-    "ch": "BeingChicken ",
-    "v": 3338331
+    "t": "Daniela、このチャレンジでLittle Stressingしてる👀😅",
+    "ch": "MONSTIEZN01",
+    "v": 2789909
    },
    {
-    "t": "(AI) ユ・セユン公式アカウントにアップされたチャレンジww",
-    "ch": "아이돌 에디션",
-    "v": 2303689
+    "t": "BESTie（ベスティ）- Love Options（恋愛の条件）",
+    "ch": "MBCkpop",
+    "v": 1251585
    },
    {
-    "t": "heinrey is two steps ahead of him 🤭🔥",
-    "ch": "Shinning Queen",
-    "v": 2118765
+    "t": "[先行公開] 初公開！12月3日、あの夜の息詰まる夜の動線",
+    "ch": "SBS ",
+    "v": 1214704
    },
    {
-    "t": "再婚皇后のBTS😅",
-    "ch": "Meenu edit",
-    "v": 1913891
+    "t": "【無料映画：月刊 FREEs】〈魔女(魔女) Part2.〉",
+    "ch": "잇츠뉴 It'sNEW",
+    "v": 1033534
    },
    {
-    "t": "再婚皇后 9話エンディング：女王の妙手！🔥",
-    "ch": "Drama Diaries",
-    "v": 1802758
+    "t": "一つのビルに皮膚科がいくつ？ひっくり返る！[スマイルクリニック] 出勤道ティーザー",
+    "ch": "쿠팡플레이 Coupang Play",
+    "v": 991149
    }
   ],
   "url": "kreelz.com/jp",
@@ -103,93 +103,93 @@
  "replies10": [
   {
    "time": "08:30",
-   "topic": "アイリット・ウィニー、トゥーソンのホリ…",
-   "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
-   "q": "#アイリット",
-   "video": "https://www.youtube.com/watch?v=vZWVKUb7OG8",
-   "text": "韓国のコメント欄を見たら、ウィニーの可愛さを褒める声が多く、広告の出来を絶賛するコメントが目立ちます！ わかる…！",
-   "len": 113
-  },
-  {
-   "time": "10:00",
-   "topic": "Hearts2Hearts「흥」ショートクリップ",
-   "search": "https://x.com/search?q=%23Hearts2Hearts%20lang%3Aja&f=live",
-   "q": "#Hearts2Hearts",
-   "video": "https://www.youtube.com/watch?v=kRowbbEGLQM",
-   "text": "韓国でもすごく盛り上がってます！イアン、ジュン、エイナの可愛さを絶賛し、他のメンバーも見たいという声が多いです！",
-   "len": 112
-  },
-  {
-   "time": "11:30",
    "topic": "CL「SAY IT TO MY FACE」MV",
    "search": "https://x.com/search?q=SAY%20IT%20TO%20MY%20FACE%20lang%3Aja&f=live",
    "q": "SAY IT TO MY FACE",
    "video": "https://www.youtube.com/watch?v=tm9IPzsDiKo",
-   "text": "CLの声とパフォーマンスの力量を称賛し、ソロ活動の再開を喜ぶ声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 111
+   "text": "韓国でもすごく盛り上がってます！CLの声と存在感を称賛し、活動の再開を喜ぶ声が多い！",
+   "len": 82
   },
   {
-   "time": "13:00",
-   "topic": "SBS特集ドキュメンタリー「その日」先行…",
-   "search": "https://x.com/search?q=%E3%81%9D%E3%81%AE%E6%97%A5%20lang%3Aja&f=live",
-   "q": "その日",
-   "video": "https://www.youtube.com/watch?v=8Q6hbhHeTPA",
-   "text": "韓国のファンの反応も最高でした😂 当時の緊張感を思い出し、忘れられない日だという感想が目立ちます！",
-   "len": 97
+   "time": "10:00",
+   "topic": "ドラマ『文武』チャン・ヒョク 使節に弓…",
+   "search": "https://x.com/search?q=%E6%96%87%E6%AD%A6%20lang%3Aja&f=live",
+   "q": "文武",
+   "video": "https://www.youtube.com/watch?v=Ibv-9nm2S2A",
+   "text": "新羅から他国へ場面が移る展開に没入できるという声や、唐の皇帝の演技を面白がる声がある！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 125
   },
   {
-   "time": "14:30",
-   "topic": "無料映画『魔女2』(FREEs)",
-   "search": "https://x.com/search?q=%E9%AD%94%E5%A5%B32%20lang%3Aja&f=live",
-   "q": "魔女2",
-   "video": "https://www.youtube.com/watch?v=d42qu8y9bcY",
-   "text": "韓国でも話題になってます👀 続編の制作を望む声や、映画の面白さを評価するコメントが多いです！",
-   "len": 91
-  },
-  {
-   "time": "16:00",
-   "topic": "ジス、ブラックピンクのワールドツアーで…",
-   "search": "https://x.com/search?q=%23BLACKPINK%20lang%3Aja&f=live",
-   "q": "#BLACKPINK",
-   "video": "https://www.youtube.com/watch?v=-oGctOZTqXM",
-   "text": "韓国のコメント欄を見たら、イ・ソジンが珍しく楽しそうに笑う姿を驚きつつ喜ぶ声や、ジスの明るさを称賛する声が多いです！ わかる…！",
-   "len": 127
-  },
-  {
-   "time": "17:30",
-   "topic": "『ただの人間の友達』Kim Yong-geonとイ…",
-   "search": "https://x.com/search?q=%E3%81%9F%E3%81%A0%E3%81%AE%E4%BA%BA%E9%96%93%E3%81%AE%E5%8F%8B%E9%81%94%20lang%3Aja&f=live",
-   "q": "ただの人間の友達",
-   "video": "https://www.youtube.com/watch?v=hlwLpPLK7ZQ",
-   "text": "韓国でもすごく盛り上がってます！出演者の仲の良さやユーモアを楽しみ、番組を癒やされると評価する声が多いです！",
-   "len": 108
-  },
-  {
-   "time": "19:00",
-   "topic": "『アンダーカバーシェフ』ニンニクの味の壁",
-   "search": "https://x.com/search?q=%E3%82%A2%E3%83%B3%E3%83%80%E3%83%BC%E3%82%AB%E3%83%90%E3%83%BC%E3%82%B7%E3%82%A7%E3%83%95%20lang%3Aja&f=live",
-   "q": "アンダーカバーシェフ",
-   "video": "https://www.youtube.com/watch?v=JQE1blSFs8E",
-   "text": "ニンニクの量についての軽いやり取りに笑う声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 93
-  },
-  {
-   "time": "20:30",
-   "topic": "ILLIT「体験しちゃうわ」逮捕ごっこ動画",
-   "search": "https://x.com/search?q=%23TWICE%20lang%3Aja&f=live",
-   "q": "#TWICE",
-   "video": "https://www.youtube.com/watch?v=E1I-V06l8Wg",
-   "text": "韓国のファンの反応も最高でした😂 かわいい組み合わせに喜び、ナヨンのファンも多く盛り上がっています！",
+   "time": "11:30",
+   "topic": "『遊ぶなら何する？』おじさんたちのパン…",
+   "search": "https://x.com/search?q=%E9%81%8A%E3%81%B6%E3%81%AA%E3%82%89%E4%BD%95%E3%81%99%E3%82%8B%EF%BC%9F%20lang%3Aja&f=live",
+   "q": "遊ぶなら何する？",
+   "video": "https://www.youtube.com/watch?v=6W7OOX7q6to",
+   "text": "韓国のファンの反応も最高でした😂 昔ながらのパン屋への懐かしさや、出演者の掛け合いを楽しむ声が多い！",
    "len": 99
   },
   {
+   "time": "13:00",
+   "topic": "『デビルズプランB』先行公開 再登場の場面",
+   "search": "https://x.com/search?q=%E3%83%87%E3%83%93%E3%83%AB%E3%82%BA%E3%83%97%E3%83%A9%E3%83%B3B%20lang%3Aja&f=live",
+   "q": "デビルズプランB",
+   "video": "https://www.youtube.com/watch?v=iEJwInO-Ei8",
+   "text": "韓国でも話題になってます👀 プレイヤーの努力や粘り強さを称える声が多い！",
+   "len": 71
+  },
+  {
+   "time": "14:30",
+   "topic": "SEVENTEEN『ハニーとシュア』第2話 ドリ…",
+   "search": "https://x.com/search?q=%23%E3%82%BB%E3%83%96%E3%83%81%20lang%3Aja&f=live",
+   "q": "#セブチ",
+   "video": "https://www.youtube.com/watch?v=E9MKc9e2L-k",
+   "text": "韓国のコメント欄を見たら、二人の息の合ったやり取りが面白く、ユニットの活動を応援する声が多い！ わかる…！",
+   "len": 105
+  },
+  {
+   "time": "16:00",
+   "topic": "tripleS 公式メイク変身映像",
+   "search": "https://x.com/search?q=tripleS%20lang%3Aja&f=live",
+   "q": "tripleS",
+   "video": "https://www.youtube.com/watch?v=F4hDOZJ3Q2s",
+   "text": "韓国でもすごく盛り上がってます！メンバーの仲の良さやかわいらしさに和む声が多い！",
+   "len": 80
+  },
+  {
+   "time": "17:30",
+   "topic": "BESTie「Love Options」MusicCore出演映像",
+   "search": "https://x.com/search?q=Love%20Options%20lang%3Aja&f=live",
+   "q": "Love Options",
+   "video": "https://www.youtube.com/watch?v=32C9ADAa4zg",
+   "text": "どの舞台も輝いていて、長く活動してほしいという声が多いです。1位トロフィーを喜ぶ姿を見たいという期待も目立ちます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 152
+  },
+  {
+   "time": "19:00",
+   "topic": "特集ドキュメンタリー『その日』先行公開…",
+   "search": "https://x.com/search?q=%E3%81%9D%E3%81%AE%E6%97%A5%20lang%3Aja&f=live",
+   "q": "その日",
+   "video": "https://www.youtube.com/watch?v=8Q6hbhHeTPA",
+   "text": "韓国のファンの反応も最高でした😂 当時を思い出して胸が締めつけられるという反応が多いです。忘れてはいけない日だという声も見られます！",
+   "len": 131
+  },
+  {
+   "time": "20:30",
+   "topic": "『グッドパートナー2』4話 離婚協議の名…",
+   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
+   "q": "グッドパートナー2",
+   "video": "https://www.youtube.com/watch?v=KalFbVIJQys",
+   "text": "韓国でも話題になってます👀 悪役に厳しく言い返す場面に拍手の声が多いです。ストーリーが爽快だという感想もあります！",
+   "len": 113
+  },
+  {
    "time": "22:00",
-   "topic": "ILLITとLE SSERAFIMのコラボ「逮捕ごっこ」",
-   "search": "https://x.com/search?q=%23%E3%83%AB%E3%82%BB%E3%83%A9%E3%83%95%E3%82%A3%E3%83%A0%20lang%3Aja&f=live",
-   "q": "#ルセラフィム",
-   "video": "https://www.youtube.com/watch?v=tubohWs4C3w",
-   "text": "韓国でも話題になってます👀 末っ子同士の可愛らしい共演に、多くの人が愛情を示しています！",
-   "len": 87
+   "topic": "ドラマ『ギフト』1-2話ウォームアップ映像",
+   "search": "https://x.com/search?q=%E3%82%AE%E3%83%95%E3%83%88%20lang%3Aja&f=live",
+   "q": "ギフト",
+   "video": "https://www.youtube.com/watch?v=dQK88-XvC68",
+   "text": "韓国のコメント欄を見たら、キム・ウビンのスポーツドラマ出演を歓迎する声が多いです。野球をテーマにした物語への期待も語られています！ わかる…！",
+   "len": 141
   }
  ]
 }

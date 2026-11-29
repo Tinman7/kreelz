@@ -1,35 +1,35 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "updated": "2026-11-23T20:09:35.968Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UCtkdAwKUAEjCjJq3u94d3TA",
-    "UCi8WDd6UlZLAaQzdyqD6B-w",
-    "UCgl55m7e8ulMedEJGEWonMg"
+    "UCrqIbSx_E0BMHp9LxUhFS4w",
+    "UCXjXkwDc9jHBDbacLRxEnIw",
+    "UCFKqiizhhgYgdEQIPsdJ4Pg"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-11-29）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2026-11-30）",
     "rows": [
-     "1. アイリット・ウィニー、トゥーソンのホリデー新作\n   アイリットのウィニーがハマったという新作ホリデーフレーバーの広告動画です。ファンには見逃せない内容です。",
-     "2. ナヨン「BOY」MV\n   TWICEのナヨンのソロ曲「BOY」のミュージックビデオです。ソロ活動を追うファン必見です。",
-     "3. Hearts2Hearts「흥」ショートクリップ\n   Hearts2Heartsのメンバーが出演する短い映像で、ジュン、エイナ、イアンが登場します。メンバーの可愛い姿を見たいファン向けです。",
-     "4. CL「SAY IT TO MY FACE」MV\n   CLの新曲「SAY IT TO MY FACE」のミュージックビデオです。ソロで活動するCLの歌声とパフォーマンスを楽しみたいファンにおすすめです。",
-     "5. SBS特集ドキュメンタリー「その日」先行公開\n   SBSの特集ドキュメンタリー『その日』の先行映像で、12月3日の夜の出来事を扱います。当時の状況に関心のある視聴者向けです。",
-     "6. 無料映画『魔女2』(FREEs)\n   無料公開される映画『魔女 Part2』の作品紹介動画です。秘密研究所から逃れた少女を巡る戦いに関心のある人向けです。",
-     "7. ジス、ブラックピンクのワールドツアーでイ・ソジン\n   ジスがBLACKPINKのワールドツアーで会ったイ・ソジンとの写真を紹介する映像です。SBSのバラエティ番組『ビ・ソジン』の一場面として、二人の交流を見たいファン向けです。",
-     "8. 『ただの人間の友達』Kim Yong-geonとイ・ヨンジ\n   tvN STORYのバラエティ『ただの人間の友達』の一場面で、長年の友人同士のやり取りが描かれます。ベテラン俳優の掛け合いを楽しみたい視聴者向けです。",
-     "9. 『アンダーカバーシェフ』ニンニクの味の壁\n   料理対決番組『アンダーカバーシェフ：遠くから訪ねてきた友』で、韓国人とイタリア人シェフの味覚の違いが話題になる場面です。料理番組が好きな人向けです。",
-     "10. 『ジャスト・メイクアップ』シーズン2、パリのルーキー\n   Coupang Playのメイクアップ番組『ジャスト・メイクアップ』シーズン2の映像で、ジョン・サンムルがパリのルーキーの物語に心を動かされる場面です。メイクアップ番組のファン向けです。"
+     "1. ホイッスルのひも切れ、ウォンヒの対応\n   ダンス中にホイッスルのひもが切れたウォンヒが、そのまま踊り続ける場面を収めた舞台映像。自然な対応が注目される。",
+     "2. CL「SAY IT TO MY FACE」MV\n   CLの新曲「SAY IT TO MY FACE」のミュージックビデオ。挑発的なリリックと力強いパフォーマンスが特徴。",
+     "3. NAYEON「BOY」MV\n   TWICEのNAYEONのソロ曲「BOY」のミュージックビデオ。JYP Entertainment公式による公開。",
+     "4. ILLIT「It's Me」公式チャンネル映像\n   ILLITの公式チャンネルに投稿された映像。タイトルに楽曲名「It's Me」を含む。説明文はない。",
+     "5. ドラマ『文武』チャン・ヒョク 使節に弓を構える\n   KBSドラマ『文武』の放送場面。チャン・ヒョクが唐の使節に弓を向けるシーンで、三国の争いを描く歴史劇。",
+     "6. 映画『魔女 Part2』無料公開\n   『魔女 Part2』を無料で公開する企画の映像。秘密研究所から逃れた少女を狙う勢力が描かれるアクション映画。",
+     "7. 『遊ぶなら何する？』おじさんたちのパン巡り\n   MBC『遊ぶなら何する？』の放送映像。ユ・ジェソクらがパン屋を回り、昔ながらのパンを楽しむ。",
+     "8. 『デビルズプランB』先行公開 再登場の場面\n   Netflix『デビルズプランB』の先行公開映像。プレイヤーのジェジェが魔方陣の課題に挑む様子を収めた。",
+     "9. SEVENTEEN『ハニーとシュア』第2話 ドリームプレート\n   SEVENTEENのユニット映像『ハニーとシュア』第2話。ジョンハンとジョシュアが料理に挑戦する企画。",
+     "10. tripleS 公式メイク変身映像\n   tripleSの公式チャンネルによるメイク変身の映像。メンバーのヨンジとスミンがお互いにメイクし合う。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-11-29）\n\n1. アイリット・ウィニー、トゥーソンのホリデー新作\n   アイリットのウィニーがハマったという新作ホリデーフレーバーの広告動画です。ファンには見逃せない内容です。\n2. ナヨン「BOY」MV\n   TWICEのナヨンのソロ曲「BOY」のミュージックビデオです。ソロ活動を追うファン必見です。\n3. Hearts2Hearts「흥」ショートクリップ\n   Hearts2Heartsのメンバーが出演する短い映像で、ジュン、エイナ、イアンが登場します。メンバーの可愛い姿を見たいファン向けです。\n4. CL「SAY IT TO MY FACE」MV\n   CLの新曲「SAY IT TO MY FACE」のミュージックビデオです。ソロで活動するCLの歌声とパフォーマンスを楽しみたいファンにおすすめです。\n5. SBS特集ドキュメンタリー「その日」先行公開\n   SBSの特集ドキュメンタリー『その日』の先行映像で、12月3日の夜の出来事を扱います。当時の状況に関心のある視聴者向けです。\n6. 無料映画『魔女2』(FREEs)\n   無料公開される映画『魔女 Part2』の作品紹介動画です。秘密研究所から逃れた少女を巡る戦いに関心のある人向けです。\n7. ジス、ブラックピンクのワールドツアーでイ・ソジン\n   ジスがBLACKPINKのワールドツアーで会ったイ・ソジンとの写真を紹介する映像です。SBSのバラエティ番組『ビ・ソジン』の一場面として、二人の交流を見たいファン向けです。\n8. 『ただの人間の友達』Kim Yong-geonとイ・ヨンジ\n   tvN STORYのバラエティ『ただの人間の友達』の一場面で、長年の友人同士のやり取りが描かれます。ベテラン俳優の掛け合いを楽しみたい視聴者向けです。\n9. 『アンダーカバーシェフ』ニンニクの味の壁\n   料理対決番組『アンダーカバーシェフ：遠くから訪ねてきた友』で、韓国人とイタリア人シェフの味覚の違いが話題になる場面です。料理番組が好きな人向けです。\n10. 『ジャスト・メイクアップ』シーズン2、パリのルーキー\n   Coupang Playのメイクアップ番組『ジャスト・メイクアップ』シーズン2の映像で、ジョン・サンムルがパリのルーキーの物語に心を動かされる場面です。メイクアップ番組のファン向けです。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2026-11-30）\n\n1. ホイッスルのひも切れ、ウォンヒの対応\n   ダンス中にホイッスルのひもが切れたウォンヒが、そのまま踊り続ける場面を収めた舞台映像。自然な対応が注目される。\n2. CL「SAY IT TO MY FACE」MV\n   CLの新曲「SAY IT TO MY FACE」のミュージックビデオ。挑発的なリリックと力強いパフォーマンスが特徴。\n3. NAYEON「BOY」MV\n   TWICEのNAYEONのソロ曲「BOY」のミュージックビデオ。JYP Entertainment公式による公開。\n4. ILLIT「It's Me」公式チャンネル映像\n   ILLITの公式チャンネルに投稿された映像。タイトルに楽曲名「It's Me」を含む。説明文はない。\n5. ドラマ『文武』チャン・ヒョク 使節に弓を構える\n   KBSドラマ『文武』の放送場面。チャン・ヒョクが唐の使節に弓を向けるシーンで、三国の争いを描く歴史劇。\n6. 映画『魔女 Part2』無料公開\n   『魔女 Part2』を無料で公開する企画の映像。秘密研究所から逃れた少女を狙う勢力が描かれるアクション映画。\n7. 『遊ぶなら何する？』おじさんたちのパン巡り\n   MBC『遊ぶなら何する？』の放送映像。ユ・ジェソクらがパン屋を回り、昔ながらのパンを楽しむ。\n8. 『デビルズプランB』先行公開 再登場の場面\n   Netflix『デビルズプランB』の先行公開映像。プレイヤーのジェジェが魔方陣の課題に挑む様子を収めた。\n9. SEVENTEEN『ハニーとシュア』第2話 ドリームプレート\n   SEVENTEENのユニット映像『ハニーとシュア』第2話。ジョンハンとジョシュアが料理に挑戦する企画。\n10. tripleS 公式メイク変身映像\n   tripleSの公式チャンネルによるメイク変身の映像。メンバーのヨンジとスミンがお互いにメイクし合う。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-11-29)",
+    "title": "🔥 Top 10 clips Korea is watching today (2026-11-30)",
     "rows": [
-     "1. NAYEON \"BOY\" M/V\n   The official music video for NAYEON's song \"BOY\". Fans following her solo work will want to see it.",
-     "2. Hearts2Hearts \"Heung\" clip with JUUN, A-NA, IAN\n   A short clip of Hearts2Hearts featuring JUUN, A-NA and IAN doing a trend. Fans who want to see the members' cute sides would enjoy it.",
-     "3. CL - \"SAY IT TO MY FACE\" M/V\n   The official music video for CL's \"SAY IT TO MY FACE\", released by THEBLACKLABEL. Fans wanting to see her solo performance will enjoy it.",
-     "4. SBS documentary \"That Day\": early look at the night of December 3\n   An early preview of SBS's special documentary \"That Day\", covering events on the night of December 3. Aimed at viewers interested in what happened that night.",
-     "5. \"100 Days of Lies\" Ep. 15 preview: Jin Sun-kyu shoots Fukuda\n   An early preview of Episode 15 of tvN's 20th anniversary drama \"100 Days of Lies\", showing Jin Sun-kyu shooting Fukuda and the Gukgukdan figure Ae-young. Aimed at fans following the story.",
-     "6. Free film \"The Witch: Part 2\" (FREEs)\n   A free-screening feature of \"The Witch: Part 2\", about a girl who survives a secret lab and is hunted by rival forces. Viewers interested in the action film can watch it during the free period.",
-     "7. JISOO and Lee Seo-jin at BLACKPINK's world tour (SBS \"Secretly Yours\")\n   A segment from SBS's variety show \"Secretly Yours\" where JISOO shares photos with Lee Seo-jin, who met her at BLACKPINK's world tour. Fans of the cast will enjoy their interaction.",
-     "8. \"Just Human Friends\" clip: Kim Yong-geon and Lee Seo-jin's banter\n   A scene from tvN STORY's variety show \"Just Human Friends\", showing long-time friends exchanging playful jokes. Aimed at viewers who enjoy the cast's banter.",
-     "9. \"Undercover Chef\" clip: too much garlic masks flavor\n   A clip from \"Undercover Chef: Friends from Afar\" where garlic overpowering a dish highlights a gap between a Korean and an Italian chef. Aimed at food show fans.",
-     "10. \"Just Makeup\" Season 2: a Paris rookie's story moves Jung Sam-mul\n   A clip from Season 2 of Coupang Play's makeup show \"Just Makeup\", where Jung Sam-mul is moved by a Paris rookie's story told through makeup. Aimed at makeup show fans."
+     "1. CL - 'SAY IT TO MY FACE' M/V\n   The official music video for CL's song 'SAY IT TO MY FACE', released by THEBLACKLABEL. Its lyrics confront a critic directly.",
+     "2. NAYEON 'BOY' M/V\n   The official music video for NAYEON's song 'BOY', released by JYP Entertainment. It is part of her solo activity.",
+     "3. 100 Days of Deception: Kim Yoo-jung's breakdown\n   A clip from the tvN drama '100 Days of Deception' showing Kim Yoo-jung's character finally releasing long-suppressed grief after the truth comes out.",
+     "4. ILLIT 'It's Me' video on the official channel\n   A video posted on ILLIT's official channel, with a title referencing the song 'It's Me'. The description is empty.",
+     "5. Jang Hyuk aims a bow at a Tang envoy in 'Munmu'\n   A KBS drama clip from 'Munmu', in which Jang Hyuk aims a bow at a Tang envoy. The series depicts a historical conflict among three kingdoms.",
+     "6. Free screening of 'The Witch: Part 2'\n   A free-screening upload of 'The Witch: Part 2', an action film about a girl who survives a secret lab and is hunted by rival groups. The free window runs November 27 to 29.",
+     "7. 'Hangout with Yoo' uncles' bakery tour\n   A clip from MBC's 'Hangout with Yoo' where the cast visits bakeries and tries old-fashioned breads. It is a relaxed variety segment.",
+     "8. 'Devil's Plan B' preview: Jaejae's magic square challenge\n   An early-release clip from Netflix's 'Devil's Plan B', showing player Jaejae working on a magic square challenge. The episode is shown as a preview.",
+     "9. SEVENTEEN 'HANISHUA' Ep.2: DREAMPLATE cooking\n   Episode 2 of SEVENTEEN's unit series 'HANISHUA', in which JEONGHAN and JOSHUA cook together. It is an official cooking segment.",
+     "10. tripleS official makeup transformation video\n   An official tripleS video showing members Yeonji and Soomin doing each other's makeup. It was posted alongside the album release."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-11-29)\n\n1. NAYEON \"BOY\" M/V\n   The official music video for NAYEON's song \"BOY\". Fans following her solo work will want to see it.\n2. Hearts2Hearts \"Heung\" clip with JUUN, A-NA, IAN\n   A short clip of Hearts2Hearts featuring JUUN, A-NA and IAN doing a trend. Fans who want to see the members' cute sides would enjoy it.\n3. CL - \"SAY IT TO MY FACE\" M/V\n   The official music video for CL's \"SAY IT TO MY FACE\", released by THEBLACKLABEL. Fans wanting to see her solo performance will enjoy it.\n4. SBS documentary \"That Day\": early look at the night of December 3\n   An early preview of SBS's special documentary \"That Day\", covering events on the night of December 3. Aimed at viewers interested in what happened that night.\n5. \"100 Days of Lies\" Ep. 15 preview: Jin Sun-kyu shoots Fukuda\n   An early preview of Episode 15 of tvN's 20th anniversary drama \"100 Days of Lies\", showing Jin Sun-kyu shooting Fukuda and the Gukgukdan figure Ae-young. Aimed at fans following the story.\n6. Free film \"The Witch: Part 2\" (FREEs)\n   A free-screening feature of \"The Witch: Part 2\", about a girl who survives a secret lab and is hunted by rival forces. Viewers interested in the action film can watch it during the free period.\n7. JISOO and Lee Seo-jin at BLACKPINK's world tour (SBS \"Secretly Yours\")\n   A segment from SBS's variety show \"Secretly Yours\" where JISOO shares photos with Lee Seo-jin, who met her at BLACKPINK's world tour. Fans of the cast will enjoy their interaction.\n8. \"Just Human Friends\" clip: Kim Yong-geon and Lee Seo-jin's banter\n   A scene from tvN STORY's variety show \"Just Human Friends\", showing long-time friends exchanging playful jokes. Aimed at viewers who enjoy the cast's banter.\n9. \"Undercover Chef\" clip: too much garlic masks flavor\n   A clip from \"Undercover Chef: Friends from Afar\" where garlic overpowering a dish highlights a gap between a Korean and an Italian chef. Aimed at food show fans.\n10. \"Just Makeup\" Season 2: a Paris rookie's story moves Jung Sam-mul\n   A clip from Season 2 of Coupang Play's makeup show \"Just Makeup\", where Jung Sam-mul is moved by a Paris rookie's story told through makeup. Aimed at makeup show fans.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2026-11-30)\n\n1. CL - 'SAY IT TO MY FACE' M/V\n   The official music video for CL's song 'SAY IT TO MY FACE', released by THEBLACKLABEL. Its lyrics confront a critic directly.\n2. NAYEON 'BOY' M/V\n   The official music video for NAYEON's song 'BOY', released by JYP Entertainment. It is part of her solo activity.\n3. 100 Days of Deception: Kim Yoo-jung's breakdown\n   A clip from the tvN drama '100 Days of Deception' showing Kim Yoo-jung's character finally releasing long-suppressed grief after the truth comes out.\n4. ILLIT 'It's Me' video on the official channel\n   A video posted on ILLIT's official channel, with a title referencing the song 'It's Me'. The description is empty.\n5. Jang Hyuk aims a bow at a Tang envoy in 'Munmu'\n   A KBS drama clip from 'Munmu', in which Jang Hyuk aims a bow at a Tang envoy. The series depicts a historical conflict among three kingdoms.\n6. Free screening of 'The Witch: Part 2'\n   A free-screening upload of 'The Witch: Part 2', an action film about a girl who survives a secret lab and is hunted by rival groups. The free window runs November 27 to 29.\n7. 'Hangout with Yoo' uncles' bakery tour\n   A clip from MBC's 'Hangout with Yoo' where the cast visits bakeries and tries old-fashioned breads. It is a relaxed variety segment.\n8. 'Devil's Plan B' preview: Jaejae's magic square challenge\n   An early-release clip from Netflix's 'Devil's Plan B', showing player Jaejae working on a magic square challenge. The episode is shown as a preview.\n9. SEVENTEEN 'HANISHUA' Ep.2: DREAMPLATE cooking\n   Episode 2 of SEVENTEEN's unit series 'HANISHUA', in which JEONGHAN and JOSHUA cook together. It is an official cooking segment.\n10. tripleS official makeup transformation video\n   An official tripleS video showing members Yeonji and Soomin doing each other's makeup. It was posted alongside the album release.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-11-29)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-11-30)",
     "rows": [
-     "1. NAYEON \"BOY\" M/V",
-     "2. Hearts2Hearts \"Heung\" clip with JUUN, A-NA, IAN",
-     "3. CL - \"SAY IT TO MY FACE\" M/V",
-     "4. SBS documentary \"That Day\": early look at the night of December 3",
-     "5. \"100 Days of Lies\" Ep. 15 preview: Jin Sun-kyu shoots Fukuda",
-     "6. Free film \"The Witch: Part 2\" (FREEs)",
-     "7. JISOO and Lee Seo-jin at BLACKPINK's world tour (SBS \"Secretly Yours\")",
-     "8. \"Just Human Friends\" clip: Kim Yong-geon and Lee Seo-jin's banter",
-     "9. \"Undercover Chef\" clip: too much garlic masks flavor",
-     "10. \"Just Makeup\" Season 2: a Paris rookie's story moves Jung Sam-mul"
+     "1. CL - 'SAY IT TO MY FACE' M/V",
+     "2. NAYEON 'BOY' M/V",
+     "3. 100 Days of Deception: Kim Yoo-jung's breakdown",
+     "4. ILLIT 'It's Me' video on the official channel",
+     "5. Jang Hyuk aims a bow at a Tang envoy in 'Munmu'",
+     "6. Free screening of 'The Witch: Part 2'",
+     "7. 'Hangout with Yoo' uncles' bakery tour",
+     "8. 'Devil's Plan B' preview: Jaejae's magic square challenge",
+     "9. SEVENTEEN 'HANISHUA' Ep.2: DREAMPLATE cooking",
+     "10. tripleS official makeup transformation video"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-11-29)\n\n1. NAYEON \"BOY\" M/V\n2. Hearts2Hearts \"Heung\" clip with JUUN, A-NA, IAN\n3. CL - \"SAY IT TO MY FACE\" M/V\n4. SBS documentary \"That Day\": early look at the night of December 3\n5. \"100 Days of Lies\" Ep. 15 preview: Jin Sun-kyu shoots Fukuda\n6. Free film \"The Witch: Part 2\" (FREEs)\n7. JISOO and Lee Seo-jin at BLACKPINK's world tour (SBS \"Secretly Yours\")\n8. \"Just Human Friends\" clip: Kim Yong-geon and Lee Seo-jin's banter\n9. \"Undercover Chef\" clip: too much garlic masks flavor\n10. \"Just Makeup\" Season 2: a Paris rookie's story moves Jung Sam-mul\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-11-30)\n\n1. CL - 'SAY IT TO MY FACE' M/V\n2. NAYEON 'BOY' M/V\n3. 100 Days of Deception: Kim Yoo-jung's breakdown\n4. ILLIT 'It's Me' video on the official channel\n5. Jang Hyuk aims a bow at a Tang envoy in 'Munmu'\n6. Free screening of 'The Witch: Part 2'\n7. 'Hangout with Yoo' uncles' bakery tour\n8. 'Devil's Plan B' preview: Jaejae's magic square challenge\n9. SEVENTEEN 'HANISHUA' Ep.2: DREAMPLATE cooking\n10. tripleS official makeup transformation video\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }
