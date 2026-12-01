@@ -1,48 +1,48 @@
 {
- "date": "2026-12-01",
- "artist": "CORTIS",
- "actor": "Kim Seon-ho",
+ "date": "2026-12-02",
+ "artist": "ILLIT",
+ "actor": "Park Bo-gum",
  "posts": [
   {
    "time": "08:00",
-   "label": "카테고리: 韓国バラエティ",
-   "text": "😂韓国バラエティでいま見られているクリップ\n注目：[遊んでる場合じゃない] おじさんたちのパン巡礼🍞🥖🍰 パンの恵みは尽きないね..🥐🥯🥨\n▶ https://kreelz.com/jp/k/variety/\n#韓国バラエティ",
-   "len": 174
+   "label": "카테고리: Kビューティー",
+   "text": "💄Kビューティーでいま見られているクリップ\n注目：ㅠㅠㅠㅠㅠㅠ\n▶ https://kreelz.com/jp/k/beauty/\n#韓国コスメ #Kビューティー",
+   "len": 114
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（12/1）\n1. ILLIT ウォニの圧倒的パフォーマンス\n2. LE SSERAFIM『FIMLIT style』ダンス映像\n3. CORTIS『had to dance like this』ダンス映像\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 233
+   "text": "📰3分でわかる今日の韓国エンタメ（12/2）\n1. ウォンヒ、MMAでのリアクションが話題に\n2. キム・チェウォンら、FIMLITスタイルのダンス\n3. CORTISのダンス動画\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 217
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "韓国に行ったら絶対食べたいもの、何ですか？🍜\n私はまずトッポッキ…！\n#韓国グルメ #韓国旅行",
-   "len": 89
+   "text": "パク・ボゴムの一番好きなビジュアルの瞬間は？✨\n#パクボゴム #韓国俳優",
+   "len": 68
   },
   {
    "time": "19:00",
-   "label": "아티스트: CORTIS",
-   "text": "🔥CORTIS（コルティス）の最新ショート・動画まとめ\nいま話題：HUSS HUSS！🤣😭 話題の「RED RED」Cortisダンストレンド！🕺\n▶ https://kreelz.com/jp/k/cortis/\n#CORTIS #KPOP",
-   "len": 157
+   "label": "아티스트: ILLIT",
+   "text": "🔥ILLIT（アイリット）の最新ショート・動画まとめ\nいま話題：TWICE ナヨン 逮捕しちゃうぞ(ILLIT) チャレンジ\n▶ https://kreelz.com/jp/k/illit/\n#ILLIT #アイリット #KPOP",
+   "len": 155
   },
   {
    "time": "22:00",
-   "label": "배우: Kim Seon-ho",
-   "text": "🎬キム・ソンホの最新動画まとめ\nいま話題：配達料2千ウォンを値切ってコーヒーをキャンセルした歯科医院に、ホン班長が直接訪ねてきて常連割引をし…\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/kim-seon-ho/\n#キムソンホ #韓国俳優",
+   "label": "배우: Park Bo-gum",
+   "text": "🎬パク・ボゴムの最新動画まとめ\nいま話題：[ 10年来の弟のためのパク・ボゴムの最後のプレゼント🎁 入隊を控えたクァク・ドンヨンの髪を整えてあげ…\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/park-bo-gum/\n#パクボゴム #韓国俳優",
    "len": 232
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "CORTIS 최신 일본어 글",
-    "url": "https://x.com/search?q=%23CORTIS%20lang%3Aja&f=live"
+    "label": "ILLIT 최신 일본어 글",
+    "url": "https://x.com/search?q=%23ILLIT%20lang%3Aja&f=live"
    },
    {
-    "label": "キム・ソンホ 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%82%AD%E3%83%A0%E3%82%BD%E3%83%B3%E3%83%9B%20lang%3Aja&f=live"
+    "label": "パク・ボゴム 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%83%91%E3%82%AF%E3%83%9C%E3%82%B4%E3%83%A0%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "12/1",
+  "date": "12/2",
   "rows": [
    {
     "t": "HUSS HUSS！🤣😭 話題の「RED RED」Cortisダンストレンド！🕺",
     "ch": "Cadel and Mia",
-    "v": 4502239
+    "v": 4808463
    },
    {
     "t": "HUSS HUSS！🤣😭 話題の「RED RED」Cortisダンストレンド！🕺",
     "ch": "Cadel and Mia",
-    "v": 3608305
+    "v": 4395787
    },
    {
-    "t": "TUIDEの「SUN KISS」カバー、ついに公開！❤️",
-    "ch": "Moonrise Dance Group",
-    "v": 2209371
+    "t": "キム・ユジョンが涙を見せた時のソラン、パク・ジンヨンの反応",
+    "ch": "아이돌캐치",
+    "v": 3758687
    },
    {
     "t": "CORTIS 💜 HUSS HUSS HUSS ダンストレンド",
     "ch": "lislax",
-    "v": 2144267
+    "v": 3107089
    },
    {
-    "t": "BESTie（ベスティ）- Love Options（恋愛の条件）",
-    "ch": "MBCkpop",
-    "v": 1677883
+    "t": "誕生日も同じだというキム・ユジョンとパク・ジニョン",
+    "ch": "미녀미남 아카이브",
+    "v": 2839259
    }
   ],
   "url": "kreelz.com/jp",
@@ -103,12 +103,12 @@
  "replies10": [
   {
    "time": "08:30",
-   "topic": "ILLIT ウォニの圧倒的パフォーマンス",
-   "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
-   "q": "#アイリット",
-   "video": "https://www.youtube.com/watch?v=JInvN-2upZk",
-   "text": "ウォニの存在感やアイドルらしさを褒める声が多く、マスク姿の注目度にも言及されています！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 125
+   "topic": "PLAVE×RIIZE『Lowkey』MV",
+   "search": "https://x.com/search?q=%23RIIZE%20lang%3Aja&f=live",
+   "q": "#RIIZE",
+   "video": "https://www.youtube.com/watch?v=e5CWgZVzsvQ",
+   "text": "韓国のファンの反応も最高でした😂 両グループの個性が際立つのに、お互いに上手く溶け合っている点が好評。画面分割の映像や色彩も褒められている！",
+   "len": 139
   },
   {
    "time": "10:00",
@@ -116,26 +116,26 @@
    "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
    "q": "グッドパートナー2",
    "video": "https://www.youtube.com/watch?v=KalFbVIJQys",
-   "text": "韓国のファンの反応も最高でした😂 夫に対する痛快な反撃を喜ぶ声が多く、ドラマの展開を楽しんでいるようです！",
-   "len": 105
+   "text": "韓国でも話題になってます👀 主人公の痛快な反撃に共感し、夫側のずさんさに呆れる声が多い！",
+   "len": 87
   },
   {
    "time": "11:30",
-   "topic": "『遊んでいたら何する？』おじさんたちの…",
-   "search": "https://x.com/search?q=%E9%81%8A%E3%82%93%E3%81%A7%E3%81%84%E3%81%9F%E3%82%89%E4%BD%95%E3%81%99%E3%82%8B%EF%BC%9F%20lang%3Aja&f=live",
-   "q": "遊んでいたら何する？",
-   "video": "https://www.youtube.com/watch?v=6W7OOX7q6to",
-   "text": "韓国でも話題になってます👀 昔ながらのパン屋を懐かしむ声が多く、今の流行より素朴なパンが好まれています！",
-   "len": 103
+   "topic": "キム・ウビン、バスの中で戸惑う場面",
+   "search": "https://x.com/search?q=%E3%82%AD%E3%83%A0%20lang%3Aja&f=live",
+   "q": "キム",
+   "video": "https://www.youtube.com/watch?v=YOikwEdgAZ8",
+   "text": "韓国のコメント欄を見たら、ウビンの見た目への反応や、乗客の率直なひと言に笑う声が多い！ わかる…！",
+   "len": 97
   },
   {
    "time": "13:00",
-   "topic": "『デビルズプランB』チェ・ジェの魔方陣…",
-   "search": "https://x.com/search?q=%E3%83%87%E3%83%93%E3%83%AB%E3%82%BA%E3%83%97%E3%83%A9%E3%83%B3B%20lang%3Aja&f=live",
-   "q": "デビルズプランB",
-   "video": "https://www.youtube.com/watch?v=iEJwInO-Ei8",
-   "text": "韓国のコメント欄を見たら、出場者の努力や準備を称える声が多く、その過程が感動を生んでいるとの意見が目立ちます！ わかる…！",
-   "len": 121
+   "topic": "『ランニングマン』メンバーのヤン・セチ…",
+   "search": "https://x.com/search?q=%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%9E%E3%83%B3%20lang%3Aja&f=live",
+   "q": "ランニングマン",
+   "video": "https://www.youtube.com/watch?v=UTIKnH6nHpI",
+   "text": "韓国でもすごく盛り上がってます！新しいPDへの期待や、オープニングの懐かしい雰囲気を喜ぶ声が多い！",
+   "len": 96
   },
   {
    "time": "14:30",
@@ -143,53 +143,53 @@
    "search": "https://x.com/search?q=%E3%83%81%E3%83%A7%E3%83%B3%E5%AE%B6%20lang%3Aja&f=live",
    "q": "チョン家",
    "video": "https://www.youtube.com/watch?v=bLPowlF9kSk",
-   "text": "韓国でもすごく盛り上がってます！長く公開を待っていた作品だとして、興行の成功を願う声が目立ちます！",
-   "len": 98
+   "text": "多様なジャンル映画への期待や、ベテラン俳優の共演への関心が寄せられている！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 113
   },
   {
    "time": "16:00",
-   "topic": "tripleS 『ヌ』メイクチェンジ映像",
-   "search": "https://x.com/search?q=tripleS%20lang%3Aja&f=live",
-   "q": "tripleS",
-   "video": "https://www.youtube.com/watch?v=F4hDOZJ3Q2s",
-   "text": "メンバーの成長を感じる声や、可愛らしさを褒める声が多く見られます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "topic": "セブンティーン『ハニと シュアと』第2話",
+   "search": "https://x.com/search?q=%23%E3%82%BB%E3%83%96%E3%83%81%20lang%3Aja&f=live",
+   "q": "#セブチ",
+   "video": "https://www.youtube.com/watch?v=E9MKc9e2L-k",
+   "text": "韓国のファンの反応も最高でした😂 ジョンハンとシュアの息の合った掛け合いや、料理の出来栄えに笑う声が多い！",
    "len": 105
   },
   {
    "time": "17:30",
-   "topic": "BESTie「Love Options」Show! MusicCore…",
-   "search": "https://x.com/search?q=Love%20Options%20lang%3Aja&f=live",
-   "q": "Love Options",
-   "video": "https://www.youtube.com/watch?v=32C9ADAa4zg",
-   "text": "韓国のファンの反応も最高でした😂 ステージの完成度や衣装を称賛し、グループの1位獲得を願う声が目立ちます！",
-   "len": 104
+   "topic": "tripleS、メイクチェンジ動画",
+   "search": "https://x.com/search?q=tripleS%E3%80%81%E3%83%A1%E3%82%A4%E3%82%AF%E3%83%81%E3%82%A7%E3%83%B3%E3%82%B8%E5%8B%95%20lang%3Aja&f=live",
+   "q": "tripleS、メイクチェンジ動",
+   "video": "https://www.youtube.com/watch?v=F4hDOZJ3Q2s",
+   "text": "韓国でも話題になってます👀 メンバー同士がメイクし合う姿の可愛らしさに盛り上がる声が多い！",
+   "len": 89
   },
   {
    "time": "19:00",
-   "topic": "PLAVE×RIIZE「Lowkey」MV",
-   "search": "https://x.com/search?q=%23RIIZE%20lang%3Aja&f=live",
-   "q": "#RIIZE",
-   "video": "https://www.youtube.com/watch?v=e5CWgZVzsvQ",
-   "text": "韓国でも話題になってます👀 両グループの個性が際立つ見事なコラボだと称賛し、映像の色彩や画面分割を評価する声が多いです！",
-   "len": 119
+   "topic": "テヨン『Unspecial』MV",
+   "search": "https://x.com/search?q=Unspecial%20lang%3Aja&f=live",
+   "q": "Unspecial",
+   "video": "https://www.youtube.com/watch?v=facbcD1b2B4",
+   "text": "韓国のコメント欄を見たら、テヨンの歌唱力を称賛し、長く待っていたアルバムへの喜びを語る声が多い！ わかる…！",
+   "len": 107
   },
   {
    "time": "20:30",
-   "topic": "『文武』張赫の弓の場面｜KBS放送映像",
-   "search": "https://x.com/search?q=%E6%96%87%E6%AD%A6%20lang%3Aja&f=live",
-   "q": "文武",
-   "video": "https://www.youtube.com/watch?v=Ibv-9nm2S2A",
-   "text": "韓国のコメント欄を見たら、歴史的な描写を評価し、ドラマの面白さや俳優の演技を称賛する声が多いです！ わかる…！",
-   "len": 109
+   "topic": "ENHYPEN デビュー6周年記念",
+   "search": "https://x.com/search?q=%23ENHYPEN%20lang%3Aja&f=live",
+   "q": "#ENHYPEN",
+   "video": "https://www.youtube.com/watch?v=crfMPIc0EeQ",
+   "text": "韓国でもすごく盛り上がってます！6年間の思い出を振り返り、ファンへの感謝を綴るコメントが多い！",
+   "len": 93
   },
   {
    "time": "22:00",
-   "topic": "LE SSERAFIM キム・チェウォン「今夜ふた…",
-   "search": "https://x.com/search?q=%23%E3%83%AB%E3%82%BB%E3%83%A9%E3%83%95%E3%82%A3%E3%83%A0%20lang%3Aja&f=live",
-   "q": "#ルセラフィム",
-   "video": "https://www.youtube.com/watch?v=X486hElyudE",
-   "text": "韓国でもすごく盛り上がってます！キム・チェウォンの可愛らしさや落ち着いた話し方を褒める声が多く、同様の企画を求める意見もあります！",
-   "len": 130
+   "topic": "Hearts2Hearts『オ・レ・ン・ジ』",
+   "search": "https://x.com/search?q=%23Hearts2Hearts%20lang%3Aja&f=live",
+   "q": "#Hearts2Hearts",
+   "video": "https://www.youtube.com/watch?v=K__nUt-0LRo",
+   "text": "メンバーの幸せそうな姿に見ている側も嬉しくなるという反応が多い！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 103
   }
  ]
 }
