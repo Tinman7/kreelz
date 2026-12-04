@@ -1,48 +1,48 @@
 {
- "date": "2026-12-04",
- "artist": "CORTIS",
- "actor": "Park Bo-gum",
+ "date": "2026-12-05",
+ "artist": "BTS",
+ "actor": "Kim Nam-gil",
  "posts": [
   {
    "time": "08:00",
-   "label": "카테고리: 韓国映画",
-   "text": "🎬韓国映画でいま見られているクリップ\n注目：[新兵 ザ・ムービー：軍病院に幽霊が住む] メインプレビュー | 軍隊でさえ大変なのに、今度は幽霊!?\n▶ https://kreelz.com/jp/k/film/\n#韓国映画",
-   "len": 173
+   "label": "카테고리: K-POP",
+   "text": "🎤K-POPでいま見られているクリップ\n注目：おじいちゃんの爆笑マッスルドッキリ😂\n▶ https://kreelz.com/jp/k/music/\n#KPOP",
+   "len": 109
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（12/4）\n1. ILLIT ウォンヒとイロハのお別れの場面\n2. ILLIT「흥💢💢」\n3. NiziU「Jolly Jolly」MV\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 193
+   "text": "📰3分でわかる今日の韓国エンタメ（12/5）\n1. 授賞式でユナとウォンヒが呼び止める場面\n2. NiziU「Jolly Jolly」M/V\n3. ILLIT「흥💢💢」\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 196
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "CORTISを好きになったきっかけの曲・ステージは？💕\nみんなの“沼落ち”エピソード聞きたいです！\n#CORTIS",
-   "len": 97
+   "text": "キム・ナムギルの出演作で、一番好きなドラマは？📺\nおすすめの名場面もぜひ！\n#キムナムギル #韓国ドラマ",
+   "len": 99
   },
   {
    "time": "19:00",
-   "label": "아티스트: CORTIS",
-   "text": "🔥CORTIS（コルティス）の最新ショート・動画まとめ\nいま話題：that difference\n▶ https://kreelz.com/jp/k/cortis/\n#CORTIS #KPOP",
-   "len": 115
+   "label": "아티스트: BTS",
+   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：おじいちゃんの爆笑マッスルドッキリ😂\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
+   "len": 142
   },
   {
    "time": "22:00",
-   "label": "배우: Park Bo-gum",
-   "text": "🎬パク・ボゴムの最新動画まとめ\nいま話題：不安型パク・ボゴム X 安定型ゲストのケミ笑\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/park-bo-gum/\n#パクボゴム #韓国俳優",
-   "len": 174
+   "label": "배우: Kim Nam-gil",
+   "text": "🎬キム・ナムギルの最新動画まとめ\nいま話題：ファンミーティングを前にお母さんに叱られたキム・ナムギル笑\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/kim-nam-gil/\n#キムナムギル #韓国俳優",
+   "len": 195
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "CORTIS 최신 일본어 글",
-    "url": "https://x.com/search?q=%23CORTIS%20lang%3Aja&f=live"
+    "label": "BTS 최신 일본어 글",
+    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
    },
    {
-    "label": "パク・ボゴム 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%83%91%E3%82%AF%E3%83%9C%E3%82%B4%E3%83%A0%20lang%3Aja&f=live"
+    "label": "キム・ナムギル 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%82%AD%E3%83%A0%E3%83%8A%E3%83%A0%E3%82%AE%E3%83%AB%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "12/4",
+  "date": "12/5",
   "rows": [
    {
     "t": "おじいちゃんの爆笑マッスルドッキリ😂",
     "ch": "BeingChicken ",
-    "v": 6369589
-   },
-   {
-    "t": "EXO-KASE エクソ-カイセフン 'Waking Up The City' MV",
-    "ch": "SMTOWN",
-    "v": 4638937
+    "v": 15255156
    },
    {
     "t": "NiziU(ニジュー) \"Jolly Jolly\" M/V",
     "ch": "JYP Entertainment",
-    "v": 4140538
+    "v": 6446254
    },
    {
-    "t": "BTS WORLD TOUR ‘ARIRANG’ IN NORTH AMERICA Part 2 スケッチ",
-    "ch": "BANGTANTV",
-    "v": 2909215
+    "t": "顔が平面のイ・ジェユル👃",
+    "ch": "하이타치",
+    "v": 1775356
    },
    {
-    "t": "ラーメン・卵・ソーセージでロウソクを吹き消すチャレンジ",
-    "ch": "AlaRiiio",
+    "t": "小さな女の子のおもしろお掃除",
+    "ch": "BeingChicken ",
     "v": 1657928
+   },
+   {
+    "t": "that difference",
+    "ch": "CORTIS",
+    "v": 1628440
    }
   ],
   "url": "kreelz.com/jp",
@@ -107,89 +107,89 @@
    "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
    "q": "#アイリット",
    "video": "https://www.youtube.com/watch?v=OPPPiB0SbsU",
-   "text": "韓国のコメント欄を見たら、Iroha的可愛さやメンバーへの愛情を語るコメントが多いです！ わかる…！",
-   "len": 94
+   "text": "韓国でもすごく盛り上がってます！イロハの可愛さに驚き、ILLIT大好きという声が多いです！",
+   "len": 85
   },
   {
    "time": "10:00",
-   "topic": "ドラマ『現惑』ティーザー予告編",
-   "search": "https://x.com/search?q=%E7%8F%BE%E6%83%91%20lang%3Aja&f=live",
-   "q": "現惑",
-   "video": "https://www.youtube.com/watch?v=csBdXFyENq4",
-   "text": "韓国でもすごく盛り上がってます！スジの顔が見られるだけで期待が高まり、映像美を称える声が目立ちます！",
-   "len": 100
+   "topic": "グッドパートナー2 第5話先行公開",
+   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
+   "q": "グッドパートナー2",
+   "video": "https://www.youtube.com/watch?v=IEfsaGm2y_I",
+   "text": "父親の再婚に怒るシーンに共感する声が多く、父親役の振る舞いへの批判が目立ちます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 119
   },
   {
    "time": "11:30",
-   "topic": "キム・ウビンの礼儀作法特集ライブ",
-   "search": "https://x.com/search?q=%E3%82%AD%E3%83%A0%20lang%3Aja&f=live",
-   "q": "キム",
-   "video": "https://www.youtube.com/watch?v=_5Ho_7qdbq8",
-   "text": "キム・ウビンの礼儀正しさや落ち着いた人柄を称賛する声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 103
+   "topic": "Disney+『幻惑』ティーザー予告編",
+   "search": "https://x.com/search?q=%E5%B9%BB%E6%83%91%20lang%3Aja&f=live",
+   "q": "幻惑",
+   "video": "https://www.youtube.com/watch?v=csBdXFyENq4",
+   "text": "韓国のファンの反応も最高でした😂 映像美と色彩の完成度を称賛する声が多く、スジとキム・ソンホの共演にも期待が集まっています！",
+   "len": 123
   },
   {
    "time": "13:00",
-   "topic": "tvN『スマイルクリニック』第1話予告編",
-   "search": "https://x.com/search?q=%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20lang%3Aja&f=live",
-   "q": "スマイルクリニック",
-   "video": "https://www.youtube.com/watch?v=sDM3EBrcCYQ",
-   "text": "韓国のファンの反応も最高でした😂 シットコムらしい面白さと、出演者の演技への期待を語る声が多いです！",
-   "len": 99
+   "topic": "キム・ウビン、礼儀作法を学ぶライブ特集",
+   "search": "https://x.com/search?q=%E3%82%AD%E3%83%A0%20lang%3Aja&f=live",
+   "q": "キム",
+   "video": "https://www.youtube.com/watch?v=_5Ho_7qdbq8",
+   "text": "韓国でも話題になってます👀 礼儀正しい姿や話し方に好感を寄せ、俳優としての考え方を評価する声が目立ちます！",
+   "len": 105
   },
   {
    "time": "14:30",
-   "topic": "VERNON『バーノニ何してるの？』料理教室",
-   "search": "https://x.com/search?q=%E3%83%90%E3%83%BC%E3%83%8E%E3%83%8B%E4%BD%95%E3%81%97%E3%81%A6%E3%82%8B%E3%81%AE%EF%BC%9F%20lang%3Aja&f=live",
-   "q": "バーノニ何してるの？",
-   "video": "https://www.youtube.com/watch?v=DlgSybV__10",
-   "text": "韓国でも話題になってます👀 先生の落ち着いた指導と、VERNONが意外に上手に作る姿を喜ぶ声が多いです！",
-   "len": 97
+   "topic": "ファサ、参鶏湯を食べる先行映像",
+   "search": "https://x.com/search?q=%E3%83%95%E3%82%A1%E3%82%B5%E3%80%81%E5%8F%82%E9%B6%8F%E6%B9%AF%E3%82%92%E9%A3%9F%E3%81%B9%E3%82%8B%E5%85%88%E8%A1%8C%E6%98%A0%E5%83%8F%20lang%3Aja&f=live",
+   "q": "ファサ、参鶏湯を食べる先行映像",
+   "video": "https://www.youtube.com/watch?v=uupgUF_o2A0",
+   "text": "韓国のコメント欄を見たら、ファサの食べる姿が可愛く上品だと好評で、食事を楽しむ姿に癒やされる声が多いです！ わかる…！",
+   "len": 117
   },
   {
    "time": "16:00",
-   "topic": "映画『新兵 ザ・ムービー』メイン予告編",
-   "search": "https://x.com/search?q=%E6%96%B0%E5%85%B5%20%E3%82%B6%E3%83%BB%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BC%20lang%3Aja&f=live",
-   "q": "新兵 ザ・ムービー",
-   "video": "https://www.youtube.com/watch?v=DLMsf5oXUI0",
-   "text": "韓国のコメント欄を見たら、予告編の出来栄えや、出演者の名前を挙げて期待する声が目立ちます！ わかる…！",
-   "len": 101
+   "topic": "VERNON「料理教室で カルビを作りました」",
+   "search": "https://x.com/search?q=%E6%96%99%E7%90%86%E6%95%99%E5%AE%A4%E3%81%A7%20%E3%82%AB%E3%83%AB%E3%83%93%E3%82%92%E4%BD%9C%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%20lang%3Aja&f=live",
+   "q": "料理教室で カルビを作りました",
+   "video": "https://www.youtube.com/watch?v=DlgSybV__10",
+   "text": "韓国でもすごく盛り上がってます！VERNONの意外な料理の腕前とかわいらしさに笑い、先生の落ち着いた指導も好評です！",
+   "len": 110
   },
   {
    "time": "17:30",
-   "topic": "JTBC「한블리」メインダンサー・ダヘのラ…",
-   "search": "https://x.com/search?q=%ED%95%9C%EB%B8%94%EB%A6%AC%20lang%3Aja&f=live",
-   "q": "한블리",
-   "video": "https://www.youtube.com/watch?v=lgWLPHIeK-g",
-   "text": "韓国でもすごく盛り上がってます！メインダンサーなのに生歌も上手いと驚く声が多く、生でダンスしながら歌う姿に感心する反応が目立ちます！",
-   "len": 132
+   "topic": "『LOVE ACTUALLY』メイン予告編",
+   "search": "https://x.com/search?q=LOVE%20ACTUALLY%20lang%3Aja&f=live",
+   "q": "LOVE ACTUALLY",
+   "video": "https://www.youtube.com/watch?v=6TIv6l5V0uA",
+   "text": "豪華なキャストに驚き、クリスマスの定番映画として楽しみにする声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 113
   },
   {
    "time": "19:00",
-   "topic": "ドラマ「家族計画」シーズン2 メイン予告編",
-   "search": "https://x.com/search?q=%E5%AE%B6%E6%97%8F%E8%A8%88%E7%94%BB%20lang%3Aja&f=live",
-   "q": "家族計画",
-   "video": "https://www.youtube.com/watch?v=yuoliDipGJQ",
-   "text": "シーズン1より面白そうという期待や、新キャストへの喜びの声が多く、早い配信を求める反応が目立ちます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 138
+   "topic": "『JUST MAKEUP』シーズン2 記者会見全編",
+   "search": "https://x.com/search?q=JUST%20MAKEUP%20lang%3Aja&f=live",
+   "q": "JUST MAKEUP",
+   "video": "https://www.youtube.com/watch?v=MffpnR8xcJg",
+   "text": "韓国のファンの反応も最高でした😂 出演者の話しぶりが賢く印象的だと好評で、未公開映像を求める声もあります！",
+   "len": 105
   },
   {
    "time": "20:30",
-   "topic": "ハーツトゥーハーツ「なりたい」ジュン・…",
-   "search": "https://x.com/search?q=%23Hearts2Hearts%20lang%3Aja&f=live",
-   "q": "#Hearts2Hearts",
-   "video": "https://www.youtube.com/watch?v=5mekJMacf1w",
-   "text": "韓国のファンの反応も最高でした😂 3人の組み合わせを喜び、オッパたちの活躍を喜ぶ声が多いです！",
-   "len": 92
+   "topic": "TXT ヨンジュン「easy」ダンス動画",
+   "search": "https://x.com/search?q=%23%E3%83%88%E3%82%A5%E3%83%90%20lang%3Aja&f=live",
+   "q": "#トゥバ",
+   "video": "https://www.youtube.com/watch?v=0aU8JeoQ7Dw",
+   "text": "韓国でも話題になってます👀 ヨンジュンの容姿とスタイル、そしてダンス実力を称賛するコメントが多いです！",
+   "len": 101
   },
   {
    "time": "22:00",
-   "topic": "『シグナル2』배금주キャラクターティー…",
-   "search": "https://x.com/search?q=%E3%82%B7%E3%82%B0%E3%83%8A%E3%83%AB2%20lang%3Aja&f=live",
-   "q": "シグナル2",
-   "video": "https://www.youtube.com/watch?v=oCOuJC8syww",
-   "text": "韓国でも話題になってます👀 シリーズの雰囲気が続いていることや、安宰弘の演技を称賛する声が多いです！",
-   "len": 99
+   "topic": "シットコム「スマイルクリニック」第1話…",
+   "search": "https://x.com/search?q=%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20lang%3Aja&f=live",
+   "q": "スマイルクリニック",
+   "video": "https://www.youtube.com/watch?v=sDM3EBrcCYQ",
+   "text": "韓国のコメント欄を見たら、公民政キャストへの歓迎や、昔のシットコムを思い出させる点を喜ぶ声が多いです！ わかる…！",
+   "len": 113
   }
  ]
 }
