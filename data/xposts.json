@@ -1,48 +1,48 @@
 {
- "date": "2026-12-05",
- "artist": "BTS",
- "actor": "Kim Nam-gil",
+ "date": "2026-12-06",
+ "artist": "Stray Kids",
+ "actor": "Cha Eun-woo",
  "posts": [
   {
    "time": "08:00",
-   "label": "카테고리: K-POP",
-   "text": "🎤K-POPでいま見られているクリップ\n注目：おじいちゃんの爆笑マッスルドッキリ😂\n▶ https://kreelz.com/jp/k/music/\n#KPOP",
-   "len": 109
+   "label": "카테고리: 韓国ドラマ",
+   "text": "📺韓国ドラマでいま見られているクリップ\n注目：[神の玉] 押し寄せるモンゴル大軍に立ち向かう夜別抄の壮絶な抗戦 | 1話先公開\n▶ https://kreelz.com/jp/k/drama/\n#韓国ドラマ",
+   "len": 157
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（12/5）\n1. 授賞式でユナとウォンヒが呼び止める場面\n2. NiziU「Jolly Jolly」M/V\n3. ILLIT「흥💢💢」\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 196
+   "text": "📰3分でわかる今日の韓国エンタメ（12/6）\n1. トゥソムプレイス×ILLIT ウォニ ホリデーケーキ\n2. ILLIT「体捕するぞ」伊藤百花とのコラボ\n3. ENHYPEN ジョンウォン「👁️_👁️」\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 234
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "キム・ナムギルの出演作で、一番好きなドラマは？📺\nおすすめの名場面もぜひ！\n#キムナムギル #韓国ドラマ",
-   "len": 99
+   "text": "今期見てる韓国ドラマ、教えてください！📺\nおすすめも大歓迎です🙌\n#韓国ドラマ #韓ドラ好きさんと繋がりたい",
+   "len": 103
   },
   {
    "time": "19:00",
-   "label": "아티스트: BTS",
-   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：おじいちゃんの爆笑マッスルドッキリ😂\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
-   "len": 142
+   "label": "아티스트: Stray Kids",
+   "text": "🔥Stray Kids（ストレイキッズ）の最新ショート・動画まとめ\nいま話題：𝑳𝒐𝒗𝒆 𝑳𝑶𝒗𝒆 𝑳𝑶𝑽𝒆 𝑳𝑶𝑽𝑬\n▶ https://kreelz.com/jp/k/stray-kids/\n#StrayKids #スキズ #KPOP",
+   "len": 154
   },
   {
    "time": "22:00",
-   "label": "배우: Kim Nam-gil",
-   "text": "🎬キム・ナムギルの最新動画まとめ\nいま話題：ファンミーティングを前にお母さんに叱られたキム・ナムギル笑\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/kim-nam-gil/\n#キムナムギル #韓国俳優",
-   "len": 195
+   "label": "배우: Cha Eun-woo",
+   "text": "🎬チャ・ウヌの最新動画まとめ\nいま話題：my handsome man ❤️😭 // the first ride // #\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/cha-eun-woo/\n#チャウヌ #韓国俳優",
+   "len": 174
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "BTS 최신 일본어 글",
-    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
+    "label": "Stray Kids 최신 일본어 글",
+    "url": "https://x.com/search?q=%23StrayKids%20lang%3Aja&f=live"
    },
    {
-    "label": "キム・ナムギル 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%82%AD%E3%83%A0%E3%83%8A%E3%83%A0%E3%82%AE%E3%83%AB%20lang%3Aja&f=live"
+    "label": "チャ・ウヌ 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%83%81%E3%83%A3%E3%82%A6%E3%83%8C%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "12/5",
+  "date": "12/6",
   "rows": [
    {
-    "t": "おじいちゃんの爆笑マッスルドッキリ😂",
-    "ch": "BeingChicken ",
-    "v": 15255156
+    "t": "ショッピングに狂ったクァンスと食べ物に狂ったキョンスとストップウォッチ旅行",
+    "ch": "채널십오야",
+    "v": 1972001
    },
    {
-    "t": "NiziU(ニジュー) \"Jolly Jolly\" M/V",
-    "ch": "JYP Entertainment",
-    "v": 6446254
+    "t": "𝑳𝒐𝒗𝒆 𝑳𝑶𝒗𝒆 𝑳𝑶𝑽𝒆 𝑳𝑶𝑽𝑬",
+    "ch": "Stray Kids",
+    "v": 1781318
    },
    {
-    "t": "顔が平面のイ・ジェユル👃",
-    "ch": "하이타치",
-    "v": 1775356
+    "t": "パク・ジニョンはスウィートなそのチャプチェ",
+    "ch": "workzip",
+    "v": 1592870
    },
    {
-    "t": "小さな女の子のおもしろお掃除",
-    "ch": "BeingChicken ",
-    "v": 1657928
-   },
-   {
-    "t": "that difference",
+    "t": "when the elevator doors open",
     "ch": "CORTIS",
-    "v": 1628440
+    "v": 1515639
+   },
+   {
+    "t": "最高の旅行メイト✈️",
+    "ch": "Stray Kids",
+    "v": 1462204
    }
   ],
   "url": "kreelz.com/jp",
@@ -103,93 +103,93 @@
  "replies10": [
   {
    "time": "08:30",
-   "topic": "ILLIT「흥💢💢」",
+   "topic": "トゥソムプレイス×ILLIT ウォニ ホリデー…",
    "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
    "q": "#アイリット",
-   "video": "https://www.youtube.com/watch?v=OPPPiB0SbsU",
-   "text": "韓国でもすごく盛り上がってます！イロハの可愛さに驚き、ILLIT大好きという声が多いです！",
-   "len": 85
+   "video": "https://www.youtube.com/watch?v=vZWVKUb7OG8",
+   "text": "ウォニのかわいさを褒めるコメントが多く、CMの出来の良さに驚く声も目立ちます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 115
   },
   {
    "time": "10:00",
-   "topic": "グッドパートナー2 第5話先行公開",
-   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
-   "q": "グッドパートナー2",
-   "video": "https://www.youtube.com/watch?v=IEfsaGm2y_I",
-   "text": "父親の再婚に怒るシーンに共感する声が多く、父親役の振る舞いへの批判が目立ちます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 119
+   "topic": "イ・グァンスとド・ギョンスの旅行番組「…",
+   "search": "https://x.com/search?q=%E4%BB%8A%E3%81%8B%E3%82%89%E5%87%BA%E7%99%BANa%20lang%3Aja&f=live",
+   "q": "今から出発Na",
+   "video": "https://www.youtube.com/watch?v=AR9v5snFptk",
+   "text": "韓国のファンの反応も最高でした😂 グァンスとギョンスの仲の良さや、ギョンスの日本語を面白がるコメントが多いです！",
+   "len": 111
   },
   {
    "time": "11:30",
-   "topic": "Disney+『幻惑』ティーザー予告編",
-   "search": "https://x.com/search?q=%E5%B9%BB%E6%83%91%20lang%3Aja&f=live",
-   "q": "幻惑",
-   "video": "https://www.youtube.com/watch?v=csBdXFyENq4",
-   "text": "韓国のファンの反応も最高でした😂 映像美と色彩の完成度を称賛する声が多く、スジとキム・ソンホの共演にも期待が集まっています！",
-   "len": 123
+   "topic": "ドラマ「神の玉」第1話先行公開",
+   "search": "https://x.com/search?q=%E7%A5%9E%E3%81%AE%E7%8E%89%20lang%3Aja&f=live",
+   "q": "神の玉",
+   "video": "https://www.youtube.com/watch?v=XMCMYR6bQQA",
+   "text": "韓国でも話題になってます👀 戦闘シーンの完成度を高く評価し、他の時代劇と比べる声が多いです！",
+   "len": 91
   },
   {
    "time": "13:00",
-   "topic": "キム・ウビン、礼儀作法を学ぶライブ特集",
-   "search": "https://x.com/search?q=%E3%82%AD%E3%83%A0%20lang%3Aja&f=live",
-   "q": "キム",
-   "video": "https://www.youtube.com/watch?v=_5Ho_7qdbq8",
-   "text": "韓国でも話題になってます👀 礼儀正しい姿や話し方に好感を寄せ、俳優としての考え方を評価する声が目立ちます！",
-   "len": 105
+   "topic": "ドラマ「グッドパートナー2」キム・ジサ…",
+   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
+   "q": "グッドパートナー2",
+   "video": "https://www.youtube.com/watch?v=7uZ8d2cELIE",
+   "text": "韓国のコメント欄を見たら、キム・ジサンの言動に呆れつつ、ドラマの展開に引き込まれるという声が目立ちます！ わかる…！",
+   "len": 115
   },
   {
    "time": "14:30",
-   "topic": "ファサ、参鶏湯を食べる先行映像",
-   "search": "https://x.com/search?q=%E3%83%95%E3%82%A1%E3%82%B5%E3%80%81%E5%8F%82%E9%B6%8F%E6%B9%AF%E3%82%92%E9%A3%9F%E3%81%B9%E3%82%8B%E5%85%88%E8%A1%8C%E6%98%A0%E5%83%8F%20lang%3Aja&f=live",
-   "q": "ファサ、参鶏湯を食べる先行映像",
-   "video": "https://www.youtube.com/watch?v=uupgUF_o2A0",
-   "text": "韓国のコメント欄を見たら、ファサの食べる姿が可愛く上品だと好評で、食事を楽しむ姿に癒やされる声が多いです！ わかる…！",
-   "len": 117
+   "topic": "「ただの人友達」ハン・ジミンとパク・ジ…",
+   "search": "https://x.com/search?q=%23%E9%98%B2%E5%BC%BE%E5%B0%91%E5%B9%B4%E5%9B%A3%20lang%3Aja&f=live",
+   "q": "#防弾少年団",
+   "video": "https://www.youtube.com/watch?v=uKNMr3tmSoE",
+   "text": "韓国でもすごく盛り上がってます！キム・ヨングンの穏やかな人柄やイ・ソジンの面白い反応を喜ぶ声が多いです！",
+   "len": 104
   },
   {
    "time": "16:00",
-   "topic": "VERNON「料理教室で カルビを作りました」",
-   "search": "https://x.com/search?q=%E6%96%99%E7%90%86%E6%95%99%E5%AE%A4%E3%81%A7%20%E3%82%AB%E3%83%AB%E3%83%93%E3%82%92%E4%BD%9C%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%20lang%3Aja&f=live",
-   "q": "料理教室で カルビを作りました",
+   "topic": "VERNON「ヨリ料理学院でハンバーグ作り」",
+   "search": "https://x.com/search?q=%E3%83%A8%E3%83%AA%E6%96%99%E7%90%86%E5%AD%A6%E9%99%A2%E3%81%A7%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B0%E4%BD%9C%E3%82%8A%20lang%3Aja&f=live",
+   "q": "ヨリ料理学院でハンバーグ作り",
    "video": "https://www.youtube.com/watch?v=DlgSybV__10",
-   "text": "韓国でもすごく盛り上がってます！VERNONの意外な料理の腕前とかわいらしさに笑い、先生の落ち着いた指導も好評です！",
-   "len": 110
+   "text": "先生の落ち着いた指導と、VERNONの意外な上手さに好感を持つ声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 109
   },
   {
    "time": "17:30",
-   "topic": "『LOVE ACTUALLY』メイン予告編",
-   "search": "https://x.com/search?q=LOVE%20ACTUALLY%20lang%3Aja&f=live",
-   "q": "LOVE ACTUALLY",
-   "video": "https://www.youtube.com/watch?v=6TIv6l5V0uA",
-   "text": "豪華なキャストに驚き、クリスマスの定番映画として楽しみにする声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 113
+   "topic": "キム・ジサン、チャ・ウンギョンに弁護を…",
+   "search": "https://x.com/search?q=%E3%82%AD%E3%83%A0%20lang%3Aja&f=live",
+   "q": "キム",
+   "video": "https://www.youtube.com/watch?v=bQvuJZrtmSA",
+   "text": "韓国のファンの反応も最高でした😂 娘へのひどい言葉に、視聴者は父親の無責任さに怒りを示しています！",
+   "len": 97
   },
   {
    "time": "19:00",
-   "topic": "『JUST MAKEUP』シーズン2 記者会見全編",
-   "search": "https://x.com/search?q=JUST%20MAKEUP%20lang%3Aja&f=live",
-   "q": "JUST MAKEUP",
-   "video": "https://www.youtube.com/watch?v=MffpnR8xcJg",
-   "text": "韓国のファンの反応も最高でした😂 出演者の話しぶりが賢く印象的だと好評で、未公開映像を求める声もあります！",
-   "len": 105
+   "topic": "チャン・ナラ捨てた男、同じ目に？",
+   "search": "https://x.com/search?q=%E3%83%81%E3%83%A3%E3%83%B3%20lang%3Aja&f=live",
+   "q": "チャン",
+   "video": "https://www.youtube.com/watch?v=UX80ORByneM",
+   "text": "韓国でも話題になってます👀 娘の友達の態度や、父親の振る舞いに不満の声が多く見られます！",
+   "len": 87
   },
   {
    "time": "20:30",
-   "topic": "TXT ヨンジュン「easy」ダンス動画",
-   "search": "https://x.com/search?q=%23%E3%83%88%E3%82%A5%E3%83%90%20lang%3Aja&f=live",
-   "q": "#トゥバ",
-   "video": "https://www.youtube.com/watch?v=0aU8JeoQ7Dw",
-   "text": "韓国でも話題になってます👀 ヨンジュンの容姿とスタイル、そしてダンス実力を称賛するコメントが多いです！",
-   "len": 101
+   "topic": "ジヌ・スンヒョン、妻の浮気を目撃",
+   "search": "https://x.com/search?q=%E3%82%B8%E3%83%8C%20lang%3Aja&f=live",
+   "q": "ジヌ",
+   "video": "https://www.youtube.com/watch?v=JfDpigfUiIw",
+   "text": "韓国のコメント欄を見たら、母娘の感情表現を絶賛する声が多く、父親への怒りも目立ちます！ わかる…！",
+   "len": 97
   },
   {
    "time": "22:00",
-   "topic": "シットコム「スマイルクリニック」第1話…",
-   "search": "https://x.com/search?q=%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20lang%3Aja&f=live",
-   "q": "スマイルクリニック",
-   "video": "https://www.youtube.com/watch?v=sDM3EBrcCYQ",
-   "text": "韓国のコメント欄を見たら、公民政キャストへの歓迎や、昔のシットコムを思い出させる点を喜ぶ声が多いです！ わかる…！",
-   "len": 113
+   "topic": "TXTヨンジュンの『easy』",
+   "search": "https://x.com/search?q=%23%E3%83%88%E3%82%A5%E3%83%90%20lang%3Aja&f=live",
+   "q": "#トゥバ",
+   "video": "https://www.youtube.com/watch?v=0aU8JeoQ7Dw",
+   "text": "韓国でもすごく盛り上がってます！「いつもかっこいいけど今回は特に似合う」「踊りがとても自然」という声が多いです！",
+   "len": 112
   }
  ]
 }
