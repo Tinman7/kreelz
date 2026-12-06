@@ -1,35 +1,35 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "updated": "2026-11-30T21:22:12.728Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UCi8WDd6UlZLAaQzdyqD6B-w",
-    "UCgl55m7e8ulMedEJGEWonMg",
-    "UCrqIbSx_E0BMHp9LxUhFS4w"
+    "UCFd9V1ZDAH8ZAWcG---L6oA",
+    "UCXjXkwDc9jHBDbacLRxEnIw",
+    "UCFKqiizhhgYgdEQIPsdJ4Pg"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-06）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-07）",
     "rows": [
-     "1. トゥソムプレイス×ILLIT ウォニ ホリデーケーキ\n   ILLITのウォニが出演する冬のホリデー新メニューのCM。スペシャルなクリームトップのケーキが紹介されています。",
-     "2. ILLIT「体捕するぞ」伊藤百花とのコラボ\n   ILLITがAKB48の伊藤百花とコラボした楽曲「You're Under Arrest」の映像です。二人の衣装の組み合わせが話題になっています。",
-     "3. ENHYPEN ジョンウォン「👁️_👁️」\n   ENHYPENのジョンウォンが参加した楽曲の映像です。説明文は少なく、ファン向けのクリップです。",
-     "4. イ・グァンスとド・ギョンスの旅行番組「今から出発Na」\n   イ・グァンスとド・ギョンスがナ・ヨンソク PDと旅する番組の回です。ショッピングや食べ歩きをするロードトリップ形式の内容です。",
-     "5. ドラマ「神の玉」第1話先行公開\n   JTBCの土日ドラマ「神の玉」第1話の先行公開映像です。モンゴル軍に立ち向かう夜別抄の戦いを描きます。",
-     "6. TOMORROW X TOGETHER「Huening Kai blows my mind」\n   TOMORROW X TOGETHERの公式映像です。HUENING KAIやKep1erなどの名前が挙げられています。",
-     "7. ドラマ「グッドパートナー2」キム・ジサン再婚と再離婚\n   「グッドパートナー2」の一場面で、キム・ジサンが再婚後に苦境に立たされる展開を扱っています。離婚をテーマにした痛快な内容です。",
-     "8. 「ただの人友達」ハン・ジミンとパク・ジョンスの旅\n   ハン・ジミン、パク・ジョンス、イ・ソジンらが旅をするtvNのバラエティ番組の場面です。ショッピングに出かけるエピソードです。",
-     "9. VERNON「ヨリ料理学院でハンバーグ作り」\n   SEVENTEENのVERNONが料理教室でハンバーグ（タッカルビ風の韓国料理）を作るVlogです。",
-     "10. 映画『ラブ・アクチュアリー』メイン予告編\n   ロマンティック・コメディの名作『ラブ・アクチュアリー』の劇場公開を告知する予告編です。12月23日に公開されます。"
+     "1. PEEKのファンエディット\n   ILLITのウォンヒが出る短いファンエディット動画です。説明文はなく、ILLITやキャラクターを好きなファンが見るクリップです。",
+     "2. グッドパートナー2 第6話予告\n   悪事の報いを受ける地ス・ヒョンと、娘を守ろうとするチャン・ナラの場面です。胸のすく展開を楽しみにするファンが見るクリップです。",
+     "3. ENHYPEN、ILLITのI Want You映像\n   ENHYPENのSUNOOとILLITのIROHAが出るI Want Youのコンテンツ動画です。ENHYPENやILLITのファン向けです。",
+     "4. グッドパートナー2 財産分割0ウォン宣言\n   キム・ヘユンが不倫相手に財産分割はないと言い切る場面です。痛快な展開を見たいファンが楽しむクリップです。",
+     "5. ILLIT×伊藤百花 体験動画\n   ILLITがAKB48の伊藤百花とコラボした動画で、タイトルは「体ポリス」の意味の「You're Under Arrest」です。ILLITとAKB48のファン向けです。",
+     "6. イ・グァンスとド・ギョンスの旅番組\n   イ・グァンスとド・ギョンスがショッピングや食べ歩きを楽しむ旅番組『ウリジグム・ット・ナ』の回です。二人の掛け合いを見たいファン向けです。",
+     "7. TUIDEの『いつでも駆けつけて』\n   TUIDEのSEOHEEとJIAが出る楽曲映像です。TUIDEのファン向けのクリップです。",
+     "8. 『その辺の人友達』ショッピング編\n   イ・ソジンやハン・ジミンらが出る旅番組で、長い買い物に疲れる様子が描かれます。tvNのバラエティ好き向けです。",
+     "9. ソン・シギョン『食べてみる』水産市場編\n   ソン・シギョンが江南の水産市場で食事をするグルメ動画です。ソン・シギョンの音楽やグルメ企画が好きなファン向けです。",
+     "10. 『失恋した人のための朝7時朝食会』17字俳句\n   映画『失恋した人のための朝7時朝食会』で、タイトルを使った17字の俳句コンテストの当選作を発表する動画です。スジとイ・ジヌクの映画を楽しみにするファン向けです。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-06）\n\n1. トゥソムプレイス×ILLIT ウォニ ホリデーケーキ\n   ILLITのウォニが出演する冬のホリデー新メニューのCM。スペシャルなクリームトップのケーキが紹介されています。\n2. ILLIT「体捕するぞ」伊藤百花とのコラボ\n   ILLITがAKB48の伊藤百花とコラボした楽曲「You're Under Arrest」の映像です。二人の衣装の組み合わせが話題になっています。\n3. ENHYPEN ジョンウォン「👁️_👁️」\n   ENHYPENのジョンウォンが参加した楽曲の映像です。説明文は少なく、ファン向けのクリップです。\n4. イ・グァンスとド・ギョンスの旅行番組「今から出発Na」\n   イ・グァンスとド・ギョンスがナ・ヨンソク PDと旅する番組の回です。ショッピングや食べ歩きをするロードトリップ形式の内容です。\n5. ドラマ「神の玉」第1話先行公開\n   JTBCの土日ドラマ「神の玉」第1話の先行公開映像です。モンゴル軍に立ち向かう夜別抄の戦いを描きます。\n6. TOMORROW X TOGETHER「Huening Kai blows my mind」\n   TOMORROW X TOGETHERの公式映像です。HUENING KAIやKep1erなどの名前が挙げられています。\n7. ドラマ「グッドパートナー2」キム・ジサン再婚と再離婚\n   「グッドパートナー2」の一場面で、キム・ジサンが再婚後に苦境に立たされる展開を扱っています。離婚をテーマにした痛快な内容です。\n8. 「ただの人友達」ハン・ジミンとパク・ジョンスの旅\n   ハン・ジミン、パク・ジョンス、イ・ソジンらが旅をするtvNのバラエティ番組の場面です。ショッピングに出かけるエピソードです。\n9. VERNON「ヨリ料理学院でハンバーグ作り」\n   SEVENTEENのVERNONが料理教室でハンバーグ（タッカルビ風の韓国料理）を作るVlogです。\n10. 映画『ラブ・アクチュアリー』メイン予告編\n   ロマンティック・コメディの名作『ラブ・アクチュアリー』の劇場公開を告知する予告編です。12月23日に公開されます。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-07）\n\n1. PEEKのファンエディット\n   ILLITのウォンヒが出る短いファンエディット動画です。説明文はなく、ILLITやキャラクターを好きなファンが見るクリップです。\n2. グッドパートナー2 第6話予告\n   悪事の報いを受ける地ス・ヒョンと、娘を守ろうとするチャン・ナラの場面です。胸のすく展開を楽しみにするファンが見るクリップです。\n3. ENHYPEN、ILLITのI Want You映像\n   ENHYPENのSUNOOとILLITのIROHAが出るI Want Youのコンテンツ動画です。ENHYPENやILLITのファン向けです。\n4. グッドパートナー2 財産分割0ウォン宣言\n   キム・ヘユンが不倫相手に財産分割はないと言い切る場面です。痛快な展開を見たいファンが楽しむクリップです。\n5. ILLIT×伊藤百花 体験動画\n   ILLITがAKB48の伊藤百花とコラボした動画で、タイトルは「体ポリス」の意味の「You're Under Arrest」です。ILLITとAKB48のファン向けです。\n6. イ・グァンスとド・ギョンスの旅番組\n   イ・グァンスとド・ギョンスがショッピングや食べ歩きを楽しむ旅番組『ウリジグム・ット・ナ』の回です。二人の掛け合いを見たいファン向けです。\n7. TUIDEの『いつでも駆けつけて』\n   TUIDEのSEOHEEとJIAが出る楽曲映像です。TUIDEのファン向けのクリップです。\n8. 『その辺の人友達』ショッピング編\n   イ・ソジンやハン・ジミンらが出る旅番組で、長い買い物に疲れる様子が描かれます。tvNのバラエティ好き向けです。\n9. ソン・シギョン『食べてみる』水産市場編\n   ソン・シギョンが江南の水産市場で食事をするグルメ動画です。ソン・シギョンの音楽やグルメ企画が好きなファン向けです。\n10. 『失恋した人のための朝7時朝食会』17字俳句\n   映画『失恋した人のための朝7時朝食会』で、タイトルを使った17字の俳句コンテストの当選作を発表する動画です。スジとイ・ジヌクの映画を楽しみにするファン向けです。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-12-06)",
+    "title": "🔥 Top 10 clips Korea is watching today (2026-12-07)",
     "rows": [
-     "1. ILLIT x Momoka Ito, \"You're Under Arrest\" with @akb48\n   A clip from ILLIT and AKB48's Momoka Ito performing \"You're Under Arrest\" together, with a shared styling.",
-     "2. ENHYPEN JUNGWON, \"👁️_👁️\"\n   A music clip from ENHYPEN's JUNGWON. The description is brief, so it is mainly for fans.",
-     "3. \"Now We're Leaving Na\": Lee Kwang-soo and Do Kyung-soo's trip\n   An episode of the travel show with Lee Kwang-soo, Do Kyung-soo and Na Young-seok, featuring shopping and food in Tokyo.",
-     "4. \"The Divine Jade\" Episode 1 preview\n   An early preview of Episode 1 of JTBC's weekend drama \"The Divine Jade\", showing the Sambyeolcho resistance against the Mongol army. Premieres December 5.",
-     "5. TOMORROW X TOGETHER, \"Huening Kai blows my mind\"\n   An official clip from TOMORROW X TOGETHER featuring Huening Kai, with several related artist tags.",
-     "6. \"Good Partner 2\": Kim Ji-sang's second marriage and divorce\n   A clip from \"Good Partner 2\" where Kim Ji-sang faces trouble after remarrying, with the show's divorce-focused storytelling.",
-     "7. \"Just Friends\": Han Ji-min, Park Jung-soo and Lee Seo-jin's trip\n   A scene from the tvN variety show \"Just Friends\", where Han Ji-min, Park Jung-soo and Lee Seo-jin go shopping during a trip.",
-     "8. VERNON makes Korean hamburger steak at a cooking class\n   VERNON from SEVENTEEN makes Tteokgalbi (Korean patty) at a cooking academy in this \"Vernoni Mohani\" episode.",
-     "9. \"Love Actually\" main trailer\n   The main trailer for the classic romantic comedy \"Love Actually\", released in cinemas on December 23, 2026.",
-     "10. \"Just Makeup\" Season 2: two drag queens meet\n   A clip from \"Just Makeup\" Season 2 where teacher Gyu-won meets Three Star Drag. The show is free to watch on Coupang Play."
+     "1. Good Partner 2 ep. 6 clip: Jang Na-ra protects her daughter\n   A scene from episode 6 of Good Partner 2 where a man faces the consequences of his actions and Jang Na-ra fights to protect her daughter.",
+     "2. ENHYPEN and ILLIT 'I Want You' clip with SUNOO and IROHA\n   A video titled 'I Want You' featuring ENHYPEN's SUNOO and ILLIT's IROHA. It is aimed at fans of both groups.",
+     "3. Good Partner 2: Kim Hye-yoon declares zero asset division\n   A clip from Good Partner 2 in which Kim Hye-yoon tells the adulterous side that she will get no asset division. Fans who like satisfying moments will enjoy it.",
+     "4. ILLIT and Ito Momoka 'You're Under Arrest' collab\n   A collaboration video between ILLIT and AKB48's Ito Momoka, based on the song 'You're Under Arrest'. It is for fans of both groups.",
+     "5. Lee Kwang-soo and Do Kyung-soo travel episode 'Let's Go Now Na'\n   An episode of the travel show 'Let's Go Now Na' where Lee Kwang-soo and Do Kyung-soo go shopping and eat. Fans of their banter will enjoy it.",
+     "6. TUIDE 'Come Running Anytime' with SEOHEE and JIA\n   A music clip featuring TUIDE's SEOHEE and JIA. It is aimed at TUIDE fans.",
+     "7. 'Just Friends' shopping episode with Lee Seo-jin and Han Ji-min\n   A clip from the travel show 'Just Friends' where Lee Seo-jin and Han Ji-min shop for a long time. It is for fans of tvN variety shows.",
+     "8. Sung Si-kyung eats at a Nonhyeon seafood market\n   A food video in which Sung Si-kyung eats at a seafood market in Nonhyeon, Seoul. It is for fans of his music and food content.",
+     "9. 'Breakup Breakfast Club' 17-line acrostic contest winners\n   A video announcing the winners of a 17-line acrostic contest based on the title of the film 'Breakup Breakfast Club'. It is for fans of Suzy and Lee Jin-wook.",
+     "10. 'Just Makeup' season 2: zombie makeup showdown\n   An episode of 'Just Makeup' season 2 where Gen-Z Palette and Lady Cha Cha face off with zombie makeup. It is for fans of creative makeup."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-12-06)\n\n1. ILLIT x Momoka Ito, \"You're Under Arrest\" with @akb48\n   A clip from ILLIT and AKB48's Momoka Ito performing \"You're Under Arrest\" together, with a shared styling.\n2. ENHYPEN JUNGWON, \"👁️_👁️\"\n   A music clip from ENHYPEN's JUNGWON. The description is brief, so it is mainly for fans.\n3. \"Now We're Leaving Na\": Lee Kwang-soo and Do Kyung-soo's trip\n   An episode of the travel show with Lee Kwang-soo, Do Kyung-soo and Na Young-seok, featuring shopping and food in Tokyo.\n4. \"The Divine Jade\" Episode 1 preview\n   An early preview of Episode 1 of JTBC's weekend drama \"The Divine Jade\", showing the Sambyeolcho resistance against the Mongol army. Premieres December 5.\n5. TOMORROW X TOGETHER, \"Huening Kai blows my mind\"\n   An official clip from TOMORROW X TOGETHER featuring Huening Kai, with several related artist tags.\n6. \"Good Partner 2\": Kim Ji-sang's second marriage and divorce\n   A clip from \"Good Partner 2\" where Kim Ji-sang faces trouble after remarrying, with the show's divorce-focused storytelling.\n7. \"Just Friends\": Han Ji-min, Park Jung-soo and Lee Seo-jin's trip\n   A scene from the tvN variety show \"Just Friends\", where Han Ji-min, Park Jung-soo and Lee Seo-jin go shopping during a trip.\n8. VERNON makes Korean hamburger steak at a cooking class\n   VERNON from SEVENTEEN makes Tteokgalbi (Korean patty) at a cooking academy in this \"Vernoni Mohani\" episode.\n9. \"Love Actually\" main trailer\n   The main trailer for the classic romantic comedy \"Love Actually\", released in cinemas on December 23, 2026.\n10. \"Just Makeup\" Season 2: two drag queens meet\n   A clip from \"Just Makeup\" Season 2 where teacher Gyu-won meets Three Star Drag. The show is free to watch on Coupang Play.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2026-12-07)\n\n1. Good Partner 2 ep. 6 clip: Jang Na-ra protects her daughter\n   A scene from episode 6 of Good Partner 2 where a man faces the consequences of his actions and Jang Na-ra fights to protect her daughter.\n2. ENHYPEN and ILLIT 'I Want You' clip with SUNOO and IROHA\n   A video titled 'I Want You' featuring ENHYPEN's SUNOO and ILLIT's IROHA. It is aimed at fans of both groups.\n3. Good Partner 2: Kim Hye-yoon declares zero asset division\n   A clip from Good Partner 2 in which Kim Hye-yoon tells the adulterous side that she will get no asset division. Fans who like satisfying moments will enjoy it.\n4. ILLIT and Ito Momoka 'You're Under Arrest' collab\n   A collaboration video between ILLIT and AKB48's Ito Momoka, based on the song 'You're Under Arrest'. It is for fans of both groups.\n5. Lee Kwang-soo and Do Kyung-soo travel episode 'Let's Go Now Na'\n   An episode of the travel show 'Let's Go Now Na' where Lee Kwang-soo and Do Kyung-soo go shopping and eat. Fans of their banter will enjoy it.\n6. TUIDE 'Come Running Anytime' with SEOHEE and JIA\n   A music clip featuring TUIDE's SEOHEE and JIA. It is aimed at TUIDE fans.\n7. 'Just Friends' shopping episode with Lee Seo-jin and Han Ji-min\n   A clip from the travel show 'Just Friends' where Lee Seo-jin and Han Ji-min shop for a long time. It is for fans of tvN variety shows.\n8. Sung Si-kyung eats at a Nonhyeon seafood market\n   A food video in which Sung Si-kyung eats at a seafood market in Nonhyeon, Seoul. It is for fans of his music and food content.\n9. 'Breakup Breakfast Club' 17-line acrostic contest winners\n   A video announcing the winners of a 17-line acrostic contest based on the title of the film 'Breakup Breakfast Club'. It is for fans of Suzy and Lee Jin-wook.\n10. 'Just Makeup' season 2: zombie makeup showdown\n   An episode of 'Just Makeup' season 2 where Gen-Z Palette and Lady Cha Cha face off with zombie makeup. It is for fans of creative makeup.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-06)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-07)",
     "rows": [
-     "1. ILLIT x Momoka Ito, \"You're Under Arrest\" with @akb48",
-     "2. ENHYPEN JUNGWON, \"👁️_👁️\"",
-     "3. \"Now We're Leaving Na\": Lee Kwang-soo and Do Kyung-soo's trip",
-     "4. \"The Divine Jade\" Episode 1 preview",
-     "5. TOMORROW X TOGETHER, \"Huening Kai blows my mind\"",
-     "6. \"Good Partner 2\": Kim Ji-sang's second marriage and divorce",
-     "7. \"Just Friends\": Han Ji-min, Park Jung-soo and Lee Seo-jin's trip",
-     "8. VERNON makes Korean hamburger steak at a cooking class",
-     "9. \"Love Actually\" main trailer",
-     "10. \"Just Makeup\" Season 2: two drag queens meet"
+     "1. Good Partner 2 ep. 6 clip: Jang Na-ra protects her daughter",
+     "2. ENHYPEN and ILLIT 'I Want You' clip with SUNOO and IROHA",
+     "3. Good Partner 2: Kim Hye-yoon declares zero asset division",
+     "4. ILLIT and Ito Momoka 'You're Under Arrest' collab",
+     "5. Lee Kwang-soo and Do Kyung-soo travel episode 'Let's Go Now Na'",
+     "6. TUIDE 'Come Running Anytime' with SEOHEE and JIA",
+     "7. 'Just Friends' shopping episode with Lee Seo-jin and Han Ji-min",
+     "8. Sung Si-kyung eats at a Nonhyeon seafood market",
+     "9. 'Breakup Breakfast Club' 17-line acrostic contest winners",
+     "10. 'Just Makeup' season 2: zombie makeup showdown"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-06)\n\n1. ILLIT x Momoka Ito, \"You're Under Arrest\" with @akb48\n2. ENHYPEN JUNGWON, \"👁️_👁️\"\n3. \"Now We're Leaving Na\": Lee Kwang-soo and Do Kyung-soo's trip\n4. \"The Divine Jade\" Episode 1 preview\n5. TOMORROW X TOGETHER, \"Huening Kai blows my mind\"\n6. \"Good Partner 2\": Kim Ji-sang's second marriage and divorce\n7. \"Just Friends\": Han Ji-min, Park Jung-soo and Lee Seo-jin's trip\n8. VERNON makes Korean hamburger steak at a cooking class\n9. \"Love Actually\" main trailer\n10. \"Just Makeup\" Season 2: two drag queens meet\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-07)\n\n1. Good Partner 2 ep. 6 clip: Jang Na-ra protects her daughter\n2. ENHYPEN and ILLIT 'I Want You' clip with SUNOO and IROHA\n3. Good Partner 2: Kim Hye-yoon declares zero asset division\n4. ILLIT and Ito Momoka 'You're Under Arrest' collab\n5. Lee Kwang-soo and Do Kyung-soo travel episode 'Let's Go Now Na'\n6. TUIDE 'Come Running Anytime' with SEOHEE and JIA\n7. 'Just Friends' shopping episode with Lee Seo-jin and Han Ji-min\n8. Sung Si-kyung eats at a Nonhyeon seafood market\n9. 'Breakup Breakfast Club' 17-line acrostic contest winners\n10. 'Just Makeup' season 2: zombie makeup showdown\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }
