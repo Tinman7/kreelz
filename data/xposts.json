@@ -1,48 +1,48 @@
 {
- "date": "2026-12-08",
- "artist": "ILLIT",
- "actor": "Ji Chang-wook",
+ "date": "2026-12-09",
+ "artist": "BTS",
+ "actor": "Cha Eun-woo",
  "posts": [
   {
    "time": "08:00",
-   "label": "카테고리: 韓国バラエティ",
-   "text": "😂韓国バラエティでいま見られているクリップ\n注目：ここはどこ、私は誰..?💭 長引くハン・ジミン × パク・ジョンスのショッピングにリアルタイムで老けていくイ・ソジ…\n▶ https://kreelz.com/jp/k/variety/\n#韓国バラエティ",
-   "len": 201
+   "label": "카테고리: Kビューティー",
+   "text": "💄Kビューティーでいま見られているクリップ\n注目：無料特講。キョンミン姉さんの高級メイクアップ\n▶ https://kreelz.com/jp/k/beauty/\n#韓国コスメ #Kビューティー",
+   "len": 146
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（12/8）\n1. ILLIT 원희「체포하겠어」直カム比較\n2. ILLIT「You're Under Arrest」ランニングマン共演\n3. 『グッドパートナー2』第6話 名場面\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 233
+   "text": "📰3分でわかる今日の韓国エンタメ（12/9）\n1. 警察官モカ、ついに登場\n2. ILLIT『逮捕します』ランニングマン編\n3. CORTIS『MM A』を持っていって\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 205
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "韓国に行ったら絶対食べたいもの、何ですか？🍜\n私はまずトッポッキ…！\n#韓国グルメ #韓国旅行",
-   "len": 89
+   "text": "チャ・ウヌの一番好きなビジュアルの瞬間は？✨\n#チャウヌ #韓国俳優",
+   "len": 64
   },
   {
    "time": "19:00",
-   "label": "아티스트: ILLIT",
-   "text": "🔥ILLIT（アイリット）の最新ショート・動画まとめ\nいま話題：I Want Youを逮捕します\n▶ https://kreelz.com/jp/k/illit/\n#ILLIT #アイリット #KPOP",
-   "len": 132
+   "label": "아티스트: BTS",
+   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：娘へのおもしろパパのドッキリ😂\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
+   "len": 136
   },
   {
    "time": "22:00",
-   "label": "배우: Ji Chang-wook",
-   "text": "🎬チ・チャンウクの最新動画まとめ\nいま話題：チ・チャンウクが詰まるとさりげなく助けるチャン・ウォニョン\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/ji-chang-wook/\n#チチャンウク #韓国俳優",
-   "len": 195
+   "label": "배우: Cha Eun-woo",
+   "text": "🎬チャ・ウヌの最新動画まとめ\nいま話題：私の可愛い人💕❤️😭戻ってきて //トゥルービューティー//\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/cha-eun-woo/\n#チャウヌ #韓国俳優",
+   "len": 184
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "ILLIT 최신 일본어 글",
-    "url": "https://x.com/search?q=%23ILLIT%20lang%3Aja&f=live"
+    "label": "BTS 최신 일본어 글",
+    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
    },
    {
-    "label": "チ・チャンウク 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%83%81%E3%83%81%E3%83%A3%E3%83%B3%E3%82%A6%E3%82%AF%20lang%3Aja&f=live"
+    "label": "チャ・ウヌ 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%83%81%E3%83%A3%E3%82%A6%E3%83%8C%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "12/8",
+  "date": "12/9",
   "rows": [
    {
-    "t": "LMAO edit",
-    "ch": "ꨄ",
-    "v": 18920995
+    "t": "娘へのおもしろパパのドッキリ😂",
+    "ch": "BeingChicken ",
+    "v": 11724802
    },
    {
-    "t": "I Want Youを逮捕します",
-    "ch": "ENHYPEN",
-    "v": 3419175
+    "t": "来韓プレゼントをもらって喜ぶハムシクの反応ㅋㅋㅋ",
+    "ch": "씨네플레이 CINEPLAY",
+    "v": 3871423
+   },
+   {
+    "t": "面白いプールテーブルゲームのドッキリ😂",
+    "ch": "BeingChicken ",
+    "v": 3565392
+   },
+   {
+    "t": "チ・チャンウクのNGに一番大笑いしたキム・ユジョン",
+    "ch": "결말뭐지",
+    "v": 3493580
    },
    {
     "t": "[ ATEEZ (エイティーズ) – 'UP + Drip + BAD'",
     "ch": "스타뉴스 STARNEWS",
-    "v": 2196194
-   },
-   {
-    "t": "いつでも駆けつけて ❤️🫂",
-    "ch": "TUIDE",
-    "v": 1925374
-   },
-   {
-    "t": "ビールの泡のように湧き上がったトンリョンの隠れた才能",
-    "ch": "스튜디오S",
-    "v": 1749635
+    "v": 2926671
    }
   ],
   "url": "kreelz.com/jp",
@@ -103,93 +103,93 @@
  "replies10": [
   {
    "time": "08:30",
-   "topic": "ILLIT 원희「체포하겠어」直カム比較",
+   "topic": "ILLIT『逮捕します』ランニングマン編",
    "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
    "q": "#アイリット",
-   "video": "https://www.youtube.com/watch?v=p1pxf3PzcXc",
-   "text": "韓国でも話題になってます👀 チェックシャツが可愛いという声や、ダンスの表現力を褒めるコメントが多い！",
-   "len": 99
+   "video": "https://www.youtube.com/watch?v=wLJGvcudf4s",
+   "text": "韓国のコメント欄を見たら、出演者たちの大げさなリアクションや、ウォニの存在感が話題になっている！ わかる…！",
+   "len": 107
   },
   {
    "time": "10:00",
-   "topic": "『グッドパートナー2』ジ・サンの活動中…",
+   "topic": "『グッドパートナー2』第6話の名場面",
    "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
    "q": "グッドパートナー2",
-   "video": "https://www.youtube.com/watch?v=5GA--_kY5kA",
-   "text": "韓国のコメント欄を見たら、謝罪が繰り返される展開を皮肉る笑いのコメントが多く、ドラマの流れを楽しんでいる！ わかる…！",
-   "len": 117
+   "video": "https://www.youtube.com/watch?v=ap22aOM7hog",
+   "text": "韓国でもすごく盛り上がってます！因果応報の展開にスカッとしたという声と、判事の登場に不安を感じる声が多い！",
+   "len": 106
   },
   {
    "time": "11:30",
-   "topic": "『新人監督キム・yeon-kyung2』椿のトス",
-   "search": "https://x.com/search?q=%E6%96%B0%E4%BA%BA%E7%9B%A3%E7%9D%A3%E3%82%AD%E3%83%A0%E3%83%BByeon-kyung2%20lang%3Aja&f=live",
-   "q": "新人監督キム・yeon-kyung2",
-   "video": "https://www.youtube.com/watch?v=LYlb2g6B5aU",
-   "text": "韓国でもすごく盛り上がってます！冷静な判断と大胆なトスを評価し、セッターとしての成長に感動する声が多い！",
-   "len": 104
-  },
-  {
-   "time": "13:00",
-   "topic": "アン・セヨン『冷蔵庫をお願い』出演回",
-   "search": "https://x.com/search?q=%E5%86%B7%E8%94%B5%E5%BA%AB%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%20lang%3Aja&f=live",
-   "q": "冷蔵庫をお願い",
-   "video": "https://www.youtube.com/watch?v=iXVM0flNjIs",
-   "text": "彼女の活躍を誇らしく思い、もっとテレビで見たいという声が多い！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "topic": "『白黒料理人：料理階級戦争』シーズン3…",
+   "search": "https://x.com/search?q=%E7%99%BD%E9%BB%92%E6%96%99%E7%90%86%E4%BA%BA%EF%BC%9A%E6%96%99%E7%90%86%E9%9A%8E%E7%B4%9A%E6%88%A6%E4%BA%89%20lang%3Aja&f=live",
+   "q": "白黒料理人：料理階級戦争",
+   "video": "https://www.youtube.com/watch?v=orboqg1oHnI",
+   "text": "香港飯店が審査員を務めるなど、意外な組み合わせに笑う声が多い！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
    "len": 101
   },
   {
+   "time": "13:00",
+   "topic": "Hearts2Hearts IANのバリ家族旅行VLOG",
+   "search": "https://x.com/search?q=%23Hearts2Hearts%20lang%3Aja&f=live",
+   "q": "#Hearts2Hearts",
+   "video": "https://www.youtube.com/watch?v=gQnB2BABrqI",
+   "text": "韓国のファンの反応も最高でした😂 IANとカルメンの仲の良さや、家族旅行の温かい雰囲気を褒める声が多い！",
+   "len": 100
+  },
+  {
    "time": "14:30",
-   "topic": "ソン・シギョン「食べてみたい」牛水産市場",
-   "search": "https://x.com/search?q=%E9%A3%9F%E3%81%B9%E3%81%A6%E3%81%BF%E3%81%9F%E3%81%84%20lang%3Aja&f=live",
-   "q": "食べてみたい",
-   "video": "https://www.youtube.com/watch?v=ATPFlMPPkDw",
-   "text": "韓国のファンの反応も最高でした😂 ソン・シギョンの人柄や歌声を称賛し、支えになったと語るコメントが多い！",
-   "len": 103
+   "topic": "『新人監督キム・ヨンギョン2』ツバキの…",
+   "search": "https://x.com/search?q=%E6%96%B0%E4%BA%BA%E7%9B%A3%E7%9D%A3%E3%82%AD%E3%83%A0%E3%83%BB%E3%83%A8%E3%83%B3%E3%82%AE%E3%83%A7%E3%83%B32%20lang%3Aja&f=live",
+   "q": "新人監督キム・ヨンギョン2",
+   "video": "https://www.youtube.com/watch?v=LYlb2g6B5aU",
+   "text": "韓国でも話題になってます👀 ツバキの冷静な判断力と、監督の指示をよく守る姿勢に感心する声が多い！",
+   "len": 95
   },
   {
    "time": "16:00",
-   "topic": "ドラマ『ギフト』 キム・ウビン 監督シーン",
-   "search": "https://x.com/search?q=%E3%82%AE%E3%83%95%E3%83%88%20lang%3Aja&f=live",
-   "q": "ギフト",
-   "video": "https://www.youtube.com/watch?v=mY3Ev4a88f0",
-   "text": "韓国でも話題になってます👀 キム・ウビンの指導者ぶりや、選手たちの活躍に笑いを見せるコメントが目立ちます！",
-   "len": 105
+   "topic": "『ランニングマン』キム・ジョングクと国…",
+   "search": "https://x.com/search?q=%23%E9%98%B2%E5%BC%BE%E5%B0%91%E5%B9%B4%E5%9B%A3%20lang%3Aja&f=live",
+   "q": "#防弾少年団",
+   "video": "https://www.youtube.com/watch?v=unFUafuL_0w",
+   "text": "韓国のコメント欄を見たら、ウォニとキム・ジョングクの仲の良い掛け合いや、ゲストらしい勝負への熱意が好評！ わかる…！",
+   "len": 115
   },
   {
    "time": "17:30",
-   "topic": "TWICE ナヨン うさぎ姿",
-   "search": "https://x.com/search?q=%23TWICE%20lang%3Aja&f=live",
-   "q": "#TWICE",
-   "video": "https://www.youtube.com/watch?v=O85rGergVLM",
-   "text": "韓国のコメント欄を見たら、ナヨンの可愛さや、ドレス姿の美しさを褒めるコメントが多いです！ わかる…！",
-   "len": 99
+   "topic": "ドラマ「ギフト」キム・ウビン監督の野球…",
+   "search": "https://x.com/search?q=%E3%82%AE%E3%83%95%E3%83%88%20lang%3Aja&f=live",
+   "q": "ギフト",
+   "video": "https://www.youtube.com/watch?v=mY3Ev4a88f0",
+   "text": "韓国でもすごく盛り上がってます！監督役の俳優の姿に好感を示し、ユーモラスな場面に笑うコメントが多い！",
+   "len": 100
   },
   {
    "time": "19:00",
-   "topic": "TOMORROW X TOGETHER ヒューニンカイ 映像",
-   "search": "https://x.com/search?q=%23%E3%83%88%E3%82%A5%E3%83%90%20lang%3Aja&f=live",
-   "q": "#トゥバ",
-   "video": "https://www.youtube.com/watch?v=Dj5eEMq4-3I",
-   "text": "韓国でもすごく盛り上がってます！ヒューニンカイが兄らしく見えると笑うコメントや、似た顔立ちへの驚きが見られます！",
-   "len": 112
+   "topic": "『遊んでいるところ』'95ソウル歌謡祭予告",
+   "search": "https://x.com/search?q=%E9%81%8A%E3%82%93%E3%81%A7%E3%81%84%E3%82%8B%E3%81%A8%E3%81%93%E3%82%8D%20lang%3Aja&f=live",
+   "q": "遊んでいるところ",
+   "video": "https://www.youtube.com/watch?v=f4cJzAHM60M",
+   "text": "Kim Hee-sunの美しさや、ヨンウの涙に関するコメントが目立つ。2000年代の歌謡祭を望む声もある！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 130
   },
   {
    "time": "20:30",
-   "topic": "新人監督キム・ヨンギョン2 ツバキ・ウォ…",
-   "search": "https://x.com/search?q=%E6%96%B0%E4%BA%BA%E7%9B%A3%E7%9D%A3%E3%82%AD%E3%83%A0%20lang%3Aja&f=live",
-   "q": "新人監督キム",
-   "video": "https://www.youtube.com/watch?v=mS7LetYmFt8",
-   "text": "ツバキのトスや存在感を評価し、試合の流れを変えた選手として称賛する声があります！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 119
+   "topic": "TWICE ナヨンの可愛らしい映像",
+   "search": "https://x.com/search?q=%23TWICE%20lang%3Aja&f=live",
+   "q": "#TWICE",
+   "video": "https://www.youtube.com/watch?v=O85rGergVLM",
+   "text": "韓国のファンの反応も最高でした😂 ナヨンの愛らしさを絶賛し、「天使」「可愛すぎる」といった声が多い！",
+   "len": 99
   },
   {
    "time": "22:00",
-   "topic": "キム・ジサン離婚シーン 굿파트너2 SBS",
-   "search": "https://x.com/search?q=%E3%82%AD%E3%83%A0%20lang%3Aja&f=live",
-   "q": "キム",
-   "video": "https://www.youtube.com/watch?v=sLxngzda2PU",
-   "text": "韓国のファンの反応も最高でした😂 張羅美の演技と、キム・ジサンへの怒りに共感する声が多いです！",
-   "len": 93
+   "topic": "Coupang Play『スマイルクリニック』メイ…",
+   "search": "https://x.com/search?q=%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20lang%3Aja&f=live",
+   "q": "スマイルクリニック",
+   "video": "https://www.youtube.com/watch?v=J5ZZSfNE0Gs",
+   "text": "韓国でも話題になってます👀 出演者が笑いをこらえられない場面に反応する声が多い！",
+   "len": 79
   }
  ]
 }
