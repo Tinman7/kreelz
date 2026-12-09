@@ -1,48 +1,48 @@
 {
- "date": "2026-12-09",
- "artist": "BTS",
- "actor": "Cha Eun-woo",
+ "date": "2026-12-10",
+ "artist": "ILLIT",
+ "actor": "Byeon Woo-seok",
  "posts": [
   {
    "time": "08:00",
-   "label": "카테고리: Kビューティー",
-   "text": "💄Kビューティーでいま見られているクリップ\n注目：無料特講。キョンミン姉さんの高級メイクアップ\n▶ https://kreelz.com/jp/k/beauty/\n#韓国コスメ #Kビューティー",
-   "len": 146
+   "label": "카테고리: Kトラベル＆フード",
+   "text": "🍜Kトラベル＆フードでいま見られているクリップ\n注目：[vlog] 人生初のバリ家族旅行！(w. ルメンピン) 🥥🌴| 月夜の水泳・シーフードレストラン・トウモロコシ焼き・ウォ…\n▶ https://kreelz.com/jp/k/food/\n#韓国グルメ #韓国旅行",
+   "len": 210
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（12/9）\n1. 警察官モカ、ついに登場\n2. ILLIT『逮捕します』ランニングマン編\n3. CORTIS『MM A』を持っていって\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 205
+   "text": "📰3分でわかる今日の韓国エンタメ（12/10）\n1. ILLIT×CUTIE STREET 神コラボ動画\n2. ILLIT 「左下を見ないで」チャレンジ\n3. ENHYPEN SUNGHOON 誕生日お祝い\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 215
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "チャ・ウヌの一番好きなビジュアルの瞬間は？✨\n#チャウヌ #韓国俳優",
-   "len": 64
+   "text": "ILLITの曲で、いま一番リピートしてるのは？🎧\nリプで教えてください！\n#ILLIT #アイリット",
+   "len": 85
   },
   {
    "time": "19:00",
-   "label": "아티스트: BTS",
-   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：娘へのおもしろパパのドッキリ😂\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
-   "len": 136
+   "label": "아티스트: ILLIT",
+   "text": "🔥ILLIT（アイリット）の最新ショート・動画まとめ\nいま話題：絶対に左下を見ないでください 😤\n▶ https://kreelz.com/jp/k/illit/\n#ILLIT #アイリット #KPOP",
+   "len": 141
   },
   {
    "time": "22:00",
-   "label": "배우: Cha Eun-woo",
-   "text": "🎬チャ・ウヌの最新動画まとめ\nいま話題：私の可愛い人💕❤️😭戻ってきて //トゥルービューティー//\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/cha-eun-woo/\n#チャウヌ #韓国俳優",
-   "len": 184
+   "label": "배우: Byeon Woo-seok",
+   "text": "🎬ビョン・ウソクの最新動画まとめ\nいま話題：ビョン・ウソク、まだソルが好きなんだね？\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/byeon-woo-seok/\n#ビョンウソク #韓国俳優",
+   "len": 177
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "BTS 최신 일본어 글",
-    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
+    "label": "ILLIT 최신 일본어 글",
+    "url": "https://x.com/search?q=%23ILLIT%20lang%3Aja&f=live"
    },
    {
-    "label": "チャ・ウヌ 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%83%81%E3%83%A3%E3%82%A6%E3%83%8C%20lang%3Aja&f=live"
+    "label": "ビョン・ウソク 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%83%93%E3%83%A7%E3%83%B3%E3%82%A6%E3%82%BD%E3%82%AF%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "12/9",
+  "date": "12/10",
   "rows": [
    {
-    "t": "娘へのおもしろパパのドッキリ😂",
+    "t": "絶対に左下を見ないでください 😤",
+    "ch": "ILLIT",
+    "v": 3807896
+   },
+   {
+    "t": "面白いアートクラスのドッキリ😂",
     "ch": "BeingChicken ",
-    "v": 11724802
+    "v": 1770693
    },
    {
-    "t": "来韓プレゼントをもらって喜ぶハムシクの反応ㅋㅋㅋ",
-    "ch": "씨네플레이 CINEPLAY",
-    "v": 3871423
+    "t": "[vlog] 人生初のバリ家族旅行！(w. ルメンピン) 🥥🌴",
+    "ch": "Hearts2Hearts",
+    "v": 1687950
    },
    {
-    "t": "面白いプールテーブルゲームのドッキリ😂",
-    "ch": "BeingChicken ",
-    "v": 3565392
+    "t": "ビョン・ウソク、まだソルが好きなんだね？",
+    "ch": "미남 천명 모으기",
+    "v": 1628038
    },
    {
-    "t": "チ・チャンウクのNGに一番大笑いしたキム・ユジョン",
-    "ch": "결말뭐지",
-    "v": 3493580
-   },
-   {
-    "t": "[ ATEEZ (エイティーズ) – 'UP + Drip + BAD'",
-    "ch": "스타뉴스 STARNEWS",
-    "v": 2926671
+    "t": "このイントロ部分",
+    "ch": "ILLIT",
+    "v": 1609073
    }
   ],
   "url": "kreelz.com/jp",
@@ -103,93 +103,93 @@
  "replies10": [
   {
    "time": "08:30",
-   "topic": "ILLIT『逮捕します』ランニングマン編",
+   "topic": "ILLIT 「左下を見ないで」チャレンジ",
    "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
    "q": "#アイリット",
-   "video": "https://www.youtube.com/watch?v=wLJGvcudf4s",
-   "text": "韓国のコメント欄を見たら、出演者たちの大げさなリアクションや、ウォニの存在感が話題になっている！ わかる…！",
-   "len": 107
+   "video": "https://www.youtube.com/watch?v=MgwKLQyjHjk",
+   "text": "韓国でもすごく盛り上がってます！ウォンヒの声や仕草の可愛さに心を奪われたという声が多いです！",
+   "len": 92
   },
   {
    "time": "10:00",
-   "topic": "『グッドパートナー2』第6話の名場面",
-   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
-   "q": "グッドパートナー2",
-   "video": "https://www.youtube.com/watch?v=ap22aOM7hog",
-   "text": "韓国でもすごく盛り上がってます！因果応報の展開にスカッとしたという声と、判事の登場に不安を感じる声が多い！",
-   "len": 106
+   "topic": "「同床異夢2」父・夫・息子あるある",
+   "search": "https://x.com/search?q=%E5%90%8C%E5%BA%8A%E7%95%B0%E5%A4%A22%20lang%3Aja&f=live",
+   "q": "同床異夢2",
+   "video": "https://www.youtube.com/watch?v=gxxdCrGWylU",
+   "text": "家庭での夫や息子の振る舞いを見て、理想の家庭像だと感心する声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 111
   },
   {
    "time": "11:30",
-   "topic": "『白黒料理人：料理階級戦争』シーズン3…",
-   "search": "https://x.com/search?q=%E7%99%BD%E9%BB%92%E6%96%99%E7%90%86%E4%BA%BA%EF%BC%9A%E6%96%99%E7%90%86%E9%9A%8E%E7%B4%9A%E6%88%A6%E4%BA%89%20lang%3Aja&f=live",
-   "q": "白黒料理人：料理階級戦争",
+   "topic": "白黒料理人 シーズン3 ティーザー",
+   "search": "https://x.com/search?q=%E7%99%BD%E9%BB%92%E6%96%99%E7%90%86%E4%BA%BA%20lang%3Aja&f=live",
+   "q": "白黒料理人",
    "video": "https://www.youtube.com/watch?v=orboqg1oHnI",
-   "text": "香港飯店が審査員を務めるなど、意外な組み合わせに笑う声が多い！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 101
+   "text": "韓国のファンの反応も最高でした😂 「紅棉を評価する香港飯店」など、出演者の組み合わせに笑う声が多いです！",
+   "len": 103
   },
   {
    "time": "13:00",
-   "topic": "Hearts2Hearts IANのバリ家族旅行VLOG",
+   "topic": "HearTs2Hearts イアン バリ家族旅行VLOG",
    "search": "https://x.com/search?q=%23Hearts2Hearts%20lang%3Aja&f=live",
    "q": "#Hearts2Hearts",
    "video": "https://www.youtube.com/watch?v=gQnB2BABrqI",
-   "text": "韓国のファンの反応も最高でした😂 IANとカルメンの仲の良さや、家族旅行の温かい雰囲気を褒める声が多い！",
-   "len": 100
+   "text": "韓国でも話題になってます👀 イアンとカルメンの仲の良さや、映像の美しさを褒める声が多いです！",
+   "len": 91
   },
   {
    "time": "14:30",
-   "topic": "『新人監督キム・ヨンギョン2』ツバキの…",
-   "search": "https://x.com/search?q=%E6%96%B0%E4%BA%BA%E7%9B%A3%E7%9D%A3%E3%82%AD%E3%83%A0%E3%83%BB%E3%83%A8%E3%83%B3%E3%82%AE%E3%83%A7%E3%83%B32%20lang%3Aja&f=live",
-   "q": "新人監督キム・ヨンギョン2",
-   "video": "https://www.youtube.com/watch?v=LYlb2g6B5aU",
-   "text": "韓国でも話題になってます👀 ツバキの冷静な判断力と、監督の指示をよく守る姿勢に感心する声が多い！",
-   "len": 95
+   "topic": "『놀토』シンドン27kg減量",
+   "search": "https://x.com/search?q=%EB%86%80%ED%86%A0%20lang%3Aja&f=live",
+   "q": "놀토",
+   "video": "https://www.youtube.com/watch?v=xJ5Bv10fZtQ",
+   "text": "韓国のコメント欄を見たら、減量後に老けて見えるという意見や、健康を気遣う声が多いです！ わかる…！",
+   "len": 97
   },
   {
    "time": "16:00",
-   "topic": "『ランニングマン』キム・ジョングクと国…",
-   "search": "https://x.com/search?q=%23%E9%98%B2%E5%BC%BE%E5%B0%91%E5%B9%B4%E5%9B%A3%20lang%3Aja&f=live",
-   "q": "#防弾少年団",
-   "video": "https://www.youtube.com/watch?v=unFUafuL_0w",
-   "text": "韓国のコメント欄を見たら、ウォニとキム・ジョングクの仲の良い掛け合いや、ゲストらしい勝負への熱意が好評！ わかる…！",
-   "len": 115
+   "topic": "『失恋した人のための7時朝食会』二つの…",
+   "search": "https://x.com/search?q=%E5%A4%B1%E6%81%8B%E3%81%97%E3%81%9F%E4%BA%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE7%E6%99%82%E6%9C%9D%E9%A3%9F%E4%BC%9A%20lang%3Aja&f=live",
+   "q": "失恋した人のための7時朝食会",
+   "video": "https://www.youtube.com/watch?v=kCJcesj45KI",
+   "text": "韓国でもすごく盛り上がってます！スジとイ・ジヌクの出演を喜び、映画の公開を待ちわびる声が多いです！",
+   "len": 98
   },
   {
    "time": "17:30",
-   "topic": "ドラマ「ギフト」キム・ウビン監督の野球…",
-   "search": "https://x.com/search?q=%E3%82%AE%E3%83%95%E3%83%88%20lang%3Aja&f=live",
-   "q": "ギフト",
-   "video": "https://www.youtube.com/watch?v=mY3Ev4a88f0",
-   "text": "韓国でもすごく盛り上がってます！監督役の俳優の姿に好感を示し、ユーモラスな場面に笑うコメントが多い！",
-   "len": 100
+   "topic": "同居3人の男性陣、母の一言で一斉に動く…",
+   "search": "https://x.com/search?q=%E5%90%8C%E5%B1%853%E4%BA%BA%E3%81%AE%E7%94%B7%E6%80%A7%E9%99%A3%E3%80%81%E6%AF%8D%E3%81%AE%E4%B8%80%E8%A8%80%E3%81%A7%E4%B8%80%E6%96%89%20lang%3Aja&f=live",
+   "q": "同居3人の男性陣、母の一言で一斉",
+   "video": "https://www.youtube.com/watch?v=mVfM9VlMkzg",
+   "text": "家庭での父親の役割に感心する声が多く、母親が体調を崩した時にすぐ動く姿が印象的だという反応です！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 135
   },
   {
    "time": "19:00",
-   "topic": "『遊んでいるところ』'95ソウル歌謡祭予告",
-   "search": "https://x.com/search?q=%E9%81%8A%E3%82%93%E3%81%A7%E3%81%84%E3%82%8B%E3%81%A8%E3%81%93%E3%82%8D%20lang%3Aja&f=live",
-   "q": "遊んでいるところ",
-   "video": "https://www.youtube.com/watch?v=f4cJzAHM60M",
-   "text": "Kim Hee-sunの美しさや、ヨンウの涙に関するコメントが目立つ。2000年代の歌謡祭を望む声もある！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 130
+   "topic": "LE SSERAFIM 、キム・ヨンギョンとお好み…",
+   "search": "https://x.com/search?q=%23%E3%83%AB%E3%82%BB%E3%83%A9%E3%83%95%E3%82%A3%E3%83%A0%20lang%3Aja&f=live",
+   "q": "#ルセラフィム",
+   "video": "https://www.youtube.com/watch?v=mzyR8B7JL70",
+   "text": "韓国のファンの反応も最高でした😂 身長差のある二人の並びにときめき、キム・ヨンギョンさんが加わったことを喜ぶ声が多いです！",
+   "len": 121
   },
   {
    "time": "20:30",
-   "topic": "TWICE ナヨンの可愛らしい映像",
-   "search": "https://x.com/search?q=%23TWICE%20lang%3Aja&f=live",
-   "q": "#TWICE",
-   "video": "https://www.youtube.com/watch?v=O85rGergVLM",
-   "text": "韓国のファンの反応も最高でした😂 ナヨンの愛らしさを絶賛し、「天使」「可愛すぎる」といった声が多い！",
-   "len": 99
+   "topic": "ATEEZ ヨンジュン×ホンジュン、かっこい…",
+   "search": "https://x.com/search?q=%23%E3%83%88%E3%82%A5%E3%83%90%20lang%3Aja&f=live",
+   "q": "#トゥバ",
+   "video": "https://www.youtube.com/watch?v=6uDgwJ7AviY",
+   "text": "韓国でも話題になってます👀 二人のダンスの相性の良さに感心し、片方が近くにいると相手も穏やかに見えるという反応が多いです！",
+   "len": 121
   },
   {
    "time": "22:00",
-   "topic": "Coupang Play『スマイルクリニック』メイ…",
-   "search": "https://x.com/search?q=%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20lang%3Aja&f=live",
-   "q": "スマイルクリニック",
-   "video": "https://www.youtube.com/watch?v=J5ZZSfNE0Gs",
-   "text": "韓国でも話題になってます👀 出演者が笑いをこらえられない場面に反応する声が多い！",
-   "len": 79
+   "topic": "tvN『ただの人間の友達』、ハン・ジミン…",
+   "search": "https://x.com/search?q=%23%E9%98%B2%E5%BC%BE%E5%B0%91%E5%B9%B4%E5%9B%A3%20lang%3Aja&f=live",
+   "q": "#防弾少年団",
+   "video": "https://www.youtube.com/watch?v=AsM26LEjTD0",
+   "text": "韓国のコメント欄を見たら、同じ映像が繰り返し投稿されていることに不満の声が多く、本放送を待つという反応が見られます！ わかる…！",
+   "len": 127
   }
  ]
 }
