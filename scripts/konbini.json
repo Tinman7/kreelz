@@ -11,9 +11,22 @@
    "ids": [
     "aYVxR95jyaw"
    ],
-   "queries": [],
-   "_note": "David sent this clip 2026-12-10: ILLIT on EA SPORTS FC Online ('아일릿의 얼렁뚱땅 스카우터') — on both editions.",
-   "done": true
+   "queries": [
+    "아일릿 FC온라인",
+    "ILLIT FC Online",
+    "아일릿 스카우터 FC온라인",
+    "FC온라인 아일릿 쇼츠"
+   ],
+   "_note": "David sent this clip 2026-12-10: ILLIT on EA SPORTS FC Online ('아일릿의 얼렁뚱땅 스카우터') — on both editions. David 2026-12-10 22:26: also any shorts of it, as separate shorts — searched every night (and by the 16:20 live run) until search_until.",
+   "done": false,
+   "per_night": 4,
+   "min_views": 500,
+   "shorts_only": true,
+   "require": [
+    "아일릿|ILLIT|アイリット|원희|윤아|민주|모카|이로하|wonhee|yunah|minju|moka|iroha",
+    "FC ?온라인|FC ?online|피파|EA ?SPORTS|스카우터|scouter"
+   ],
+   "not": "reaction|리액션|lyrics?|가사|playlist|1 ?hour|loop"
   },
   {
    "name": "wonhee_runningman",
