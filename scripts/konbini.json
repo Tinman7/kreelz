@@ -18,7 +18,7 @@
     "FC온라인 아일릿 쇼츠"
    ],
    "_note": "David sent this clip 2026-12-10: ILLIT on EA SPORTS FC Online ('아일릿의 얼렁뚱땅 스카우터') — on both editions. David 2026-12-10 22:26: also any shorts of it, as separate shorts — searched every night (and by the 16:20 live run) until search_until.",
-   "done": false,
+   "done": true,
    "per_night": 4,
    "min_views": 500,
    "shorts_only": true,
@@ -221,7 +221,8 @@
     "BTS concert moments",
     "防弾少年団 ワールドツアー ファンカム",
     "BTS ARIRANG tour moments"
-   ]
+   ],
+   "done": true
   },
   {
    "name": "hybe_fanedit",

@@ -1,35 +1,35 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-12",
  "updated": "2026-12-07T21:50:10.947Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UCtvnZga6nQyHc_x9_GRWxlA",
-    "UCvqf_bMKPn-gp9VIxMhp1Lg",
-    "UClGyxzSGvnO9TJQuRdb8BoQ"
+    "UCFZWYAHcqgd7TEJksEcx5xQ",
+    "UCOPUA2-WHiLDh-boTjwrFWw",
+    "UCD-FzA88zVVGer4diFcYBlg"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-10）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-12）",
     "rows": [
-     "1. ILLIT×CUTIE STREET 神コラボ動画\n   ILLITがCUTIE STREETとコラボした可愛らしい動画です。KPOPファンならぜひチェックしたい一本。",
-     "2. ILLIT 「左下を見ないで」チャレンジ\n   ILLITのメンバーが「左下を絶対見ないで」と呼びかける短い動画です。ウォンヒの声の可愛さが話題に。",
-     "3. ENHYPEN SUNGHOON 誕生日お祝い\n   ENHYPENの公式チャンネルによるSUNGHOONの誕生日を祝う投稿です。",
-     "4. 「同床異夢2」父・夫・息子あるある\n   SBSバラエティ『同床異夢2』から、家族の中の父、夫、息子の姿を切り取ったショート動画です。",
-     "5. CORTIS「MM A を持っていけ」\n   CORTISの楽曲「MM A を持っていけ」のMVまたは関連映像です。グループの公式チャンネルからの投稿です。",
-     "6. 白黒料理人 シーズン3 ティーザー\n   Netflixの料理サバイバル番組『白黒料理人』シーズン3の公式ティーザーです。今回は飲食店のプライドをかけた戦いが描かれます。",
-     "7. HearTs2Hearts イアン バリ家族旅行VLOG\n   HearTs2Heartsのイアンが初めての家族旅行でバリ島を訪れたVLOGです。カルメンも一緒に登場します。",
-     "8. 『グッドパートナー2』 キム・ジサン活動休止\n   SBSの金土ドラマ『グッドパートナー2』の要約クリップです。離婚を専門とする弁護士たちの爽快な展開が描かれます。",
-     "9. 『놀토』シンドン27kg減量\n   tvNの音楽バラエティ『놀라운토요일』で、シンドンが27kgの減量について語る場面です。",
-     "10. 『失恋した人のための7時朝食会』二つの別れ映像\n   映画『失恋した人のための7時朝食会』の「二つの別れ、二つの始まり」映像です。12月30日に劇場公開されます。"
+     "1. SOO GOOD？ダンスチャレンジ\n   KポップのランダムダンスチャレンジをMaryが踊る動画。ILLITのウォニ（원희）の名前も挙がっています。",
+     "2. ENHYPEN ニキの日おめでとう\n   ENHYPENの公式チャンネルによる「ニキの日」を祝う動画です。ニキ（NI-KI）メンバーの誕生日を祝うファン向けの内容です。",
+     "3. CORTIS「winter made me juhoonie」\n   CORTISの公式チャンネルによる動画で、タイトルにメンバーのジュフニ（juhoonie）の名前があります。内容の詳細は説明文にありません。",
+     "4. 『同床異夢2』家族それぞれの反応\n   韓国バラエティ『同床異夢2』の短い場面で、父親、夫、息子それぞれの反応が映されています。家族関係が好きなファンに向いた内容です。",
+     "5. ILLIT「絶対に左下を見ないで」\n   ILLITの公式チャンネルによるチャレンジ動画で、ウォニ（원희）が登場します。かわいらしい声や仕草が見どころです。",
+     "6. 映画『国際市場2』予告編\n   映画『国際市場2』のティーザー予告編で、2027年1月の劇場公開が決まっています。イ・ソンミン、カン・ハヌルらが出演します。",
+     "7. 『李浩善相談所』夫婦と家族の悩み\n   心理カウンセラーのイ・ホソンが家族の悩みを扱うテレビ番組『李浩善相談所』の一場面です。夫の自殺未遂と母娘の関係が取り上げられています。",
+     "8. 『グッドパートナー2』第7話先行公開\n   ドラマ『グッドパートナー2』第7話の先行公開映像で、チャン・ナラとユナの場面が含まれています。",
+     "9. キム・ウビン『ギフト』看護師のシーン\n   ドラマ『ギフト』の場面で、キム・ウビンが神経質な役を演じつつ、看護師役の俳優とのやり取りが笑いを誘う短い動画です。",
+     "10. 成時景『食べるはずなのに』新堂駅の牡蠣\n   歌手の成時景（ソン・シギョン）が、ソウル新堂駅近くで牡蠣料理を食べる食事企画です。ファンには親しみやすい食べ歩きの内容です。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-10）\n\n1. ILLIT×CUTIE STREET 神コラボ動画\n   ILLITがCUTIE STREETとコラボした可愛らしい動画です。KPOPファンならぜひチェックしたい一本。\n2. ILLIT 「左下を見ないで」チャレンジ\n   ILLITのメンバーが「左下を絶対見ないで」と呼びかける短い動画です。ウォンヒの声の可愛さが話題に。\n3. ENHYPEN SUNGHOON 誕生日お祝い\n   ENHYPENの公式チャンネルによるSUNGHOONの誕生日を祝う投稿です。\n4. 「同床異夢2」父・夫・息子あるある\n   SBSバラエティ『同床異夢2』から、家族の中の父、夫、息子の姿を切り取ったショート動画です。\n5. CORTIS「MM A を持っていけ」\n   CORTISの楽曲「MM A を持っていけ」のMVまたは関連映像です。グループの公式チャンネルからの投稿です。\n6. 白黒料理人 シーズン3 ティーザー\n   Netflixの料理サバイバル番組『白黒料理人』シーズン3の公式ティーザーです。今回は飲食店のプライドをかけた戦いが描かれます。\n7. HearTs2Hearts イアン バリ家族旅行VLOG\n   HearTs2Heartsのイアンが初めての家族旅行でバリ島を訪れたVLOGです。カルメンも一緒に登場します。\n8. 『グッドパートナー2』 キム・ジサン活動休止\n   SBSの金土ドラマ『グッドパートナー2』の要約クリップです。離婚を専門とする弁護士たちの爽快な展開が描かれます。\n9. 『놀토』シンドン27kg減量\n   tvNの音楽バラエティ『놀라운토요일』で、シンドンが27kgの減量について語る場面です。\n10. 『失恋した人のための7時朝食会』二つの別れ映像\n   映画『失恋した人のための7時朝食会』の「二つの別れ、二つの始まり」映像です。12月30日に劇場公開されます。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-12）\n\n1. SOO GOOD？ダンスチャレンジ\n   KポップのランダムダンスチャレンジをMaryが踊る動画。ILLITのウォニ（원희）の名前も挙がっています。\n2. ENHYPEN ニキの日おめでとう\n   ENHYPENの公式チャンネルによる「ニキの日」を祝う動画です。ニキ（NI-KI）メンバーの誕生日を祝うファン向けの内容です。\n3. CORTIS「winter made me juhoonie」\n   CORTISの公式チャンネルによる動画で、タイトルにメンバーのジュフニ（juhoonie）の名前があります。内容の詳細は説明文にありません。\n4. 『同床異夢2』家族それぞれの反応\n   韓国バラエティ『同床異夢2』の短い場面で、父親、夫、息子それぞれの反応が映されています。家族関係が好きなファンに向いた内容です。\n5. ILLIT「絶対に左下を見ないで」\n   ILLITの公式チャンネルによるチャレンジ動画で、ウォニ（원희）が登場します。かわいらしい声や仕草が見どころです。\n6. 映画『国際市場2』予告編\n   映画『国際市場2』のティーザー予告編で、2027年1月の劇場公開が決まっています。イ・ソンミン、カン・ハヌルらが出演します。\n7. 『李浩善相談所』夫婦と家族の悩み\n   心理カウンセラーのイ・ホソンが家族の悩みを扱うテレビ番組『李浩善相談所』の一場面です。夫の自殺未遂と母娘の関係が取り上げられています。\n8. 『グッドパートナー2』第7話先行公開\n   ドラマ『グッドパートナー2』第7話の先行公開映像で、チャン・ナラとユナの場面が含まれています。\n9. キム・ウビン『ギフト』看護師のシーン\n   ドラマ『ギフト』の場面で、キム・ウビンが神経質な役を演じつつ、看護師役の俳優とのやり取りが笑いを誘う短い動画です。\n10. 成時景『食べるはずなのに』新堂駅の牡蠣\n   歌手の成時景（ソン・シギョン）が、ソウル新堂駅近くで牡蠣料理を食べる食事企画です。ファンには親しみやすい食べ歩きの内容です。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-12-10)",
+    "title": "🔥 Top 10 clips Korea is watching today (2026-12-12)",
     "rows": [
-     "1. ILLIT \"Don't Look Bottom Left\" Challenge\n   A short ILLIT clip in which they tell viewers never to look at the bottom left. Viewers are charmed by the members' cute voices.",
-     "2. Happy Birthday SUNGHOON from ENHYPEN\n   ENHYPEN's official channel marks SUNGHOON's birthday with a celebratory post.",
-     "3. Dong Sang I Mong 2 Short: Dad, Husband, Son\n   A short clip from SBS variety show Dong Sang I Mong 2 capturing the father, husband and son roles in one family.",
-     "4. CORTIS \"MM A Take It\"\n   A music video or related video for CORTIS's song \"MM A Take It\" from the group's official channel.",
-     "5. Culinary Class Wars Season 3 Teaser\n   The official teaser for Netflix's Culinary Class Wars Season 3, where restaurants compete for pride. It premieres January 5, 2027.",
-     "6. HearTs2Hearts IAN's First Bali Family Trip VLOG\n   HearTs2Hearts member IAN's VLOG of her first family vacation in Bali, with CARMEN joining the trip.",
-     "7. Good Partner 2 Clip: Kim Ji-sang Steps Back\n   A recap clip from SBS's Good Partner 2, a drama about divorce lawyers whose partnership drives the story forward.",
-     "8. Shin Dong Talks 27kg Weight Loss\n   A clip from tvN's music variety show Amazing Saturday in which Shin Dong talks about losing 27kg.",
-     "9. Breakfast Club for the Heartbroken: Two Partings\n   A video titled \"Two Partings, Two Beginnings\" from the film Breakfast Club for the Heartbroken, opening in theaters December 30.",
-     "10. ILLIT on Running Man: \"You're Under Arrest\"\n   ILLIT appears on Running Man and performs \"You're Under Arrest\" with the cast."
+     "1. ENHYPEN celebrates NI-KI Day\n   ENHYPEN's official channel posts a celebration video for \"NI-KI Day\" in honor of member NI-KI.",
+     "2. CORTIS: \"winter made me juhoonie\"\n   An official CORTIS video whose title references member juhoonie. The description gives no further details.",
+     "3. Dong Sang E Mong 2: family reactions\n   A short clip from the Korean variety show \"Dong Sang E Mong 2\" showing reactions from the father, husband and sons. Fans of family-focused shows may enjoy it.",
+     "4. ILLIT: \"Never look at the bottom left\"\n   An ILLIT challenge video featuring Wonhee. Fans watch for her cute voice and playful moves.",
+     "5. International Market 2: teaser trailer\n   The teaser trailer for the film \"International Market 2,\" set for theatrical release in January 2027 with Lee Sung-min and Kang Ha-neul.",
+     "6. Lee Ho-seon Counseling Center: family crisis\n   A clip from the counseling show \"Lee Ho-seon Counseling Center\" about a husband who jumped from a 13th floor after a hurtful remark and a mother clinging to her daughter due to trauma.",
+     "7. Good Partner 2 Ep. 7 preview\n   An early preview of episode 7 of the drama \"Good Partner 2,\" featuring Jang Nara and Yuna in a tense exchange.",
+     "8. Kim Woo-bin in GIFT: nurse scene\n   A short clip from the drama \"GIFT\" where Kim Woo-bin plays a jumpy, sensitive character, with a nurse scene providing comic moments.",
+     "9. Sung Si-kyung: oysters near Sindang Station\n   Singer Sung Si-kyung visits a restaurant near Sindang Station in Seoul to eat oyster dishes in his food series \"Eat, I Guess.\"",
+     "10. Just Makeup Season 2: judges' balance game\n   From Coupang Play's \"Just Makeup\" Season 2, the judges answer extreme balance-game questions about their beauty preferences."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-12-10)\n\n1. ILLIT \"Don't Look Bottom Left\" Challenge\n   A short ILLIT clip in which they tell viewers never to look at the bottom left. Viewers are charmed by the members' cute voices.\n2. Happy Birthday SUNGHOON from ENHYPEN\n   ENHYPEN's official channel marks SUNGHOON's birthday with a celebratory post.\n3. Dong Sang I Mong 2 Short: Dad, Husband, Son\n   A short clip from SBS variety show Dong Sang I Mong 2 capturing the father, husband and son roles in one family.\n4. CORTIS \"MM A Take It\"\n   A music video or related video for CORTIS's song \"MM A Take It\" from the group's official channel.\n5. Culinary Class Wars Season 3 Teaser\n   The official teaser for Netflix's Culinary Class Wars Season 3, where restaurants compete for pride. It premieres January 5, 2027.\n6. HearTs2Hearts IAN's First Bali Family Trip VLOG\n   HearTs2Hearts member IAN's VLOG of her first family vacation in Bali, with CARMEN joining the trip.\n7. Good Partner 2 Clip: Kim Ji-sang Steps Back\n   A recap clip from SBS's Good Partner 2, a drama about divorce lawyers whose partnership drives the story forward.\n8. Shin Dong Talks 27kg Weight Loss\n   A clip from tvN's music variety show Amazing Saturday in which Shin Dong talks about losing 27kg.\n9. Breakfast Club for the Heartbroken: Two Partings\n   A video titled \"Two Partings, Two Beginnings\" from the film Breakfast Club for the Heartbroken, opening in theaters December 30.\n10. ILLIT on Running Man: \"You're Under Arrest\"\n   ILLIT appears on Running Man and performs \"You're Under Arrest\" with the cast.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2026-12-12)\n\n1. ENHYPEN celebrates NI-KI Day\n   ENHYPEN's official channel posts a celebration video for \"NI-KI Day\" in honor of member NI-KI.\n2. CORTIS: \"winter made me juhoonie\"\n   An official CORTIS video whose title references member juhoonie. The description gives no further details.\n3. Dong Sang E Mong 2: family reactions\n   A short clip from the Korean variety show \"Dong Sang E Mong 2\" showing reactions from the father, husband and sons. Fans of family-focused shows may enjoy it.\n4. ILLIT: \"Never look at the bottom left\"\n   An ILLIT challenge video featuring Wonhee. Fans watch for her cute voice and playful moves.\n5. International Market 2: teaser trailer\n   The teaser trailer for the film \"International Market 2,\" set for theatrical release in January 2027 with Lee Sung-min and Kang Ha-neul.\n6. Lee Ho-seon Counseling Center: family crisis\n   A clip from the counseling show \"Lee Ho-seon Counseling Center\" about a husband who jumped from a 13th floor after a hurtful remark and a mother clinging to her daughter due to trauma.\n7. Good Partner 2 Ep. 7 preview\n   An early preview of episode 7 of the drama \"Good Partner 2,\" featuring Jang Nara and Yuna in a tense exchange.\n8. Kim Woo-bin in GIFT: nurse scene\n   A short clip from the drama \"GIFT\" where Kim Woo-bin plays a jumpy, sensitive character, with a nurse scene providing comic moments.\n9. Sung Si-kyung: oysters near Sindang Station\n   Singer Sung Si-kyung visits a restaurant near Sindang Station in Seoul to eat oyster dishes in his food series \"Eat, I Guess.\"\n10. Just Makeup Season 2: judges' balance game\n   From Coupang Play's \"Just Makeup\" Season 2, the judges answer extreme balance-game questions about their beauty preferences.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-10)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-12)",
     "rows": [
-     "1. ILLIT \"Don't Look Bottom Left\" Challenge",
-     "2. Happy Birthday SUNGHOON from ENHYPEN",
-     "3. Dong Sang I Mong 2 Short: Dad, Husband, Son",
-     "4. CORTIS \"MM A Take It\"",
-     "5. Culinary Class Wars Season 3 Teaser",
-     "6. HearTs2Hearts IAN's First Bali Family Trip VLOG",
-     "7. Good Partner 2 Clip: Kim Ji-sang Steps Back",
-     "8. Shin Dong Talks 27kg Weight Loss",
-     "9. Breakfast Club for the Heartbroken: Two Partings",
-     "10. ILLIT on Running Man: \"You're Under Arrest\""
+     "1. ENHYPEN celebrates NI-KI Day",
+     "2. CORTIS: \"winter made me juhoonie\"",
+     "3. Dong Sang E Mong 2: family reactions",
+     "4. ILLIT: \"Never look at the bottom left\"",
+     "5. International Market 2: teaser trailer",
+     "6. Lee Ho-seon Counseling Center: family crisis",
+     "7. Good Partner 2 Ep. 7 preview",
+     "8. Kim Woo-bin in GIFT: nurse scene",
+     "9. Sung Si-kyung: oysters near Sindang Station",
+     "10. Just Makeup Season 2: judges' balance game"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-10)\n\n1. ILLIT \"Don't Look Bottom Left\" Challenge\n2. Happy Birthday SUNGHOON from ENHYPEN\n3. Dong Sang I Mong 2 Short: Dad, Husband, Son\n4. CORTIS \"MM A Take It\"\n5. Culinary Class Wars Season 3 Teaser\n6. HearTs2Hearts IAN's First Bali Family Trip VLOG\n7. Good Partner 2 Clip: Kim Ji-sang Steps Back\n8. Shin Dong Talks 27kg Weight Loss\n9. Breakfast Club for the Heartbroken: Two Partings\n10. ILLIT on Running Man: \"You're Under Arrest\"\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-12)\n\n1. ENHYPEN celebrates NI-KI Day\n2. CORTIS: \"winter made me juhoonie\"\n3. Dong Sang E Mong 2: family reactions\n4. ILLIT: \"Never look at the bottom left\"\n5. International Market 2: teaser trailer\n6. Lee Ho-seon Counseling Center: family crisis\n7. Good Partner 2 Ep. 7 preview\n8. Kim Woo-bin in GIFT: nurse scene\n9. Sung Si-kyung: oysters near Sindang Station\n10. Just Makeup Season 2: judges' balance game\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }
