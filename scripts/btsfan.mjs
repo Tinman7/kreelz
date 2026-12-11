@@ -2,7 +2,7 @@
 //   첫 화면들 … 한 2개씩 정도는 배치해. 비하인드도 괜찮고 자기네들끼리 라이브 방송도 괜찮고"):
 //   node scripts/btsfan.mjs index.html — the BTS clips on the site that are tour / concert fancams, clips of fan accounts,
 //   behind-the-scenes or their own live broadcasts (Weverse live …), most viewed first → const PRIO_BTSFAN (ids).
-//   The app (btsUp) puts 2 of them on the first screen of All and Music — the first 12 shorts and the first 6 videos —
+//   The app (btsUp) puts them at the top of All and Music (shorts places 1, 3, 6, 9; videos 1, 3, 5), ahead of every other pin —
 //   both editions, a different pair each day from the best ones. New ones come in every night through the konbini group
 //   "bts_tour_fan" (and during the day through live.js; the app spots those by title).
 import fs from "node:fs";

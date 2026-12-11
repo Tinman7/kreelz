@@ -2449,7 +2449,7 @@ const trendUp=l=>{ if(!TREND.size || state.q.trim()) return l;
   const lead=l.slice(0,14).filter(v=>FRONT.has(v.id)||PINS.has(v.id)), ls=new Set(lead);
   const tr=l.filter(v=>TREND.has(v.id)&&!ls.has(v)).sort((a,b)=>TREND.get(a.id)-TREND.get(b.id)).slice(0,6); if(!tr.length) return l;
   const t=new Set([...lead,...tr]); return lead.concat(tr,l.filter(v=>!t.has(v))) };
-function feedList(){ return btsUp(mustUp(showX(lastJP(focusUp(trendUp(capUp(smCap(pinUp(memoList("f",feedList0)))))))),6),6,[1,4]) }   // pinUp reads titles (/jp: Japanese clips first), so it runs every time
+function feedList(){ return btsUp(mustUp(showX(lastJP(focusUp(trendUp(capUp(smCap(pinUp(memoList("f",feedList0)))))))),6),[0,2,4]) }   // pinUp reads titles (/jp: Japanese clips first), so it runs every time
 function feedList0(){
   const q=state.q.trim().toLowerCase();
   let l=FV.filter(v=>inCat(v)&&(!fstate.official||v.ok)&&(!fstate.cc||CAPSET.has(v.id)));
@@ -2694,7 +2694,7 @@ const mustUp=(l,n)=>{ if(state.cat!=="all" || state.q.trim()) return l;
     [l[t],l[j]]=[l[j],l[t]]; keep.add(t) }
   return l };
 /* BTS up front (per David 2026-12-11: "BTS 해외 투어 직캠이나 그 팬 계정에서 뷰수 높은 것들 … 첫 화면에 2개씩 정도"; behind-the-scenes
-   and their own live broadcasts too): 2 such clips in the first 12 shorts and the first 6 videos of All and Music, both editions,
+   and their own live broadcasts too): 2 such clips at the top of All and Music — shorts places 1, 3, 6, 9 and videos 1, 3, 5 — ahead of every other pin (2026-12-11), both editions,
    a different pair each day from the most viewed. PRIO_BTSFAN by scripts/btsfan.mjs (best first), clips found during the day by title */
 const PRIO_BTSFAN = "Vhp44SaW8tIG3nBZv5WFdcSPw-Q_OB1HUFAhZ7QGpuzEIkckJjAIoAk_zYr4thWjUwXG1-WufcILQjF4r8_NKdZE1IgJq3m67HQqI3sd7doKG40PcFndSWE4E_Xa4PrWnalMP9xwobaci_8iXLlYzzEeFcWyJ-j_zJ5VACSq_-fCUbMYzacK-TFoklEKiGoszQkm98j5t4ucgqXyw18viIHQsjAAxLVq5VfsXwEUfzjrPfeh28SduJDntiMakZ-FI6uud7kQk9lPu33erlsb43wNWMwCjE3kgCOOXxWNkZfLDJe2jQTUT-sfm9yySHoonlRjZC9Z28UxbeSFfOuZ0m3ICyaJALVwbntB8dcjaTo-Mgp6H4NYKABd6EuFM2_3YqHxXB0gPliM6Icxy0kUdOkm52B8I77j2QtZyAWv9P_qgKsCIuSwNvi8qhB30FChG18HDu9XC9xiJsGyJS58cAN94_-ezOAQghvw1Vhd4z5hum4xnfSjN6bBg8flxMZDu38NgiGlS99t6kF0D8MKy5Aax6UKG_fYGOUgiop0nPyE-dv9Q8jS_NPS4FhUuiCVLDRWKhgY7do-6qV5Dw0JN60GMrjB8fhRWagUZd8oXVPuCeBQyfw0Ayy-ZiB_fA_KxnMrs4x7kviL7-wDUk0cX4uBZwZkjmwThn47sTsq3Y6L3H1sjBgRoyYC_U2atiE828rXG7HoY48f0GdhOGQsdU1PyqFrhrre41SLzkJ0-MJMLQyYfLa7Vvgr3nTufPi86o0ewOp8iftBsYTeVQvRieWIKl_736ul4GQIFkzu22iyeYr36yFDmbDlA8fzY0bVxEvkFhpyHitrFzEiw70Lwf6DEsJmb2Za1E4T4TNET3bl1ops";
 const BTSFAN=new Map(); (function(){ const s=kzUnpack(PRIO_BTSFAN); for(let i=0;i+11<=s.length;i+=11) if(!BTSFAN.has(s.slice(i,i+11))) BTSFAN.set(s.slice(i,i+11),BTSFAN.size) })();
@@ -2702,13 +2702,11 @@ const BTS_RX=/방탄소년단|\bbts\b|bangtan|防弾|バンタン|정국|jung ?k
   BTS_KIND=/직캠|직찍|fan ?cam|콘서트|concert|\btour\b|투어|arirang|stadium|soundcheck|encore|앵콜|ファンカム|ツアー|behind|비하인드|making|bangtan ?bomb|vlog|weverse|위버스|라이브 ?방송|ライブ配信/i,
   BTS_NOT=/뉴스|news|논란|reaction|리액션|lyrics?|가사|\bmv\b|m\/v|music video|audio\b|full ?(ver|version)|풀버전|\bai\b/i;
 const isBtsFan=v=>BTSFAN.has(v.id)||(LIVEIDS.has(v.id)&&!!meta[v.id]&&BTS_RX.test(meta[v.id].t)&&BTS_KIND.test(meta[v.id].t)&&!BTS_NOT.test(meta[v.id].t));
-const btsUp=(l,n,at)=>{ if(!(state.cat==="all"||state.cat==="music") || state.q.trim()) return l;
-  const head=l.slice(0,n), need=2-head.filter(isBtsFan).length; if(need<=0) return l;
-  const pool=l.slice(n).filter(isBtsFan).sort((a,b)=>(BTSFAN.has(a.id)?BTSFAN.get(a.id):-1)-(BTSFAN.has(b.id)?BTSFAN.get(b.id):-1)).slice(0,20);   // the day's new finds, then the most viewed
+const btsUp=(l,at)=>{ if(!(state.cat==="all"||state.cat==="music") || state.q.trim()) return l;   // 2026-12-11 (per David "BTS를 더 우선해서"): ahead of every other pin; "BTS가 항상 상단에, 잘 노출": shorts places 1,3,6,9, videos 1,3,5
+  const pool=l.filter(isBtsFan).sort((a,b)=>(BTSFAN.has(a.id)?BTSFAN.get(a.id):-1)-(BTSFAN.has(b.id)?BTSFAN.get(b.id):-1)).slice(0,20);   // the day's new finds, then the most viewed
   if(!pool.length) return l;
-  const d=(Math.floor(Date.now()/864e5)*2)%pool.length, P=pool.slice(d).concat(pool.slice(0,d)).slice(0,need), ps=new Set(P);
-  const out=l.filter(v=>!ps.has(v)), free=at.filter(i=>!head.slice(i,i+1).some(isBtsFan));
-  P.forEach((v,k)=>out.splice(Math.min(free[k]??at[k],out.length),0,v)); return out };
+  const d=(Math.floor(Date.now()/864e5)*2)%pool.length, P=pool.slice(d).concat(pool.slice(0,d)).slice(0,at.length), ps=new Set(P);
+  const out=l.filter(v=>!ps.has(v)); P.forEach((v,k)=>out.splice(Math.min(at[k],out.length),0,v)); return out };
 /* "spot": a few clips at set places on the first screen of All shorts for a while (live.js spot = {until, ids, at}) —
    e.g. ILLIT Wonhee on Running Man at places 5, 8, 11 until 12/13 (per David 2026-12-09: 2-3 on the first screen, no flooding) */
 const SPOT=(function(){ const s=(window.LIVE||{}).spot; return s&&s.until>=kstDay()&&Array.isArray(s.ids)?s:null })();
@@ -2731,7 +2729,7 @@ const editMix=l=>{ if(!EDITSET.size || !(state.cat==="all"||state.cat==="music")
   const d=(Math.floor(Date.now()/864e5)*6)%e.length, E=e.slice(d).concat(e.slice(0,d)), out=[]; let i=0;
   r.forEach((v,k)=>{ out.push(v); if(k%5===4 && i<E.length) out.push(E[i++]) });
   return out.concat(E.slice(i)) };
-function shortsList(){ return spotUp(btsUp(mustUp(top12(showX(lastJP(focusUp(trendUp(capUp(smCap(ncMix(editMix(hotMix(memoList("s",shortsList0))))))))))),12),12,[2,7])) }   // hotMix reads titles, so it runs every time
+function shortsList(){ return btsUp(spotUp(mustUp(top12(showX(lastJP(focusUp(trendUp(capUp(smCap(ncMix(editMix(hotMix(memoList("s",shortsList0))))))))))),12)),[0,2,5,8]) }   // hotMix reads titles, so it runs every time
 function shortsList0(){
   const q=state.q.trim().toLowerCase();
   let l=SV.filter(v=>inCat(v)&&(!fstate.official||v.ok)&&!BAD.has(v.id)&&(!fstate.cc||CAPSET.has(v.id)));
