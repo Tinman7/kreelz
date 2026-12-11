@@ -193,6 +193,37 @@
    "done": true
   },
   {
+   "name": "bts_tour_fan",
+   "topic": "hot",
+   "cat": "m",
+   "since_days": 30,
+   "until": "2099-12-31",
+   "per_night": 3,
+   "rotate": true,
+   "min_views": 30000,
+   "_note": "Per David 2026-12-11 (until he says otherwise): BTS overseas tour fancams and high-view clips of fan accounts, behind-the-scenes and their own live broadcasts (Weverse live) — 2 of them on the first screen of All and Music (first 12 shorts, first 6 videos), both editions. scripts/btsfan.mjs picks them, the app (btsUp) places them. 3 queries a night, in turn.",
+   "require": [
+    "방탄|BTS|bangtan|防弾少年団|バンタン|정국|jungkook|지민|jimin|태형|taehyung|제이홉|j-?hope|슈가|suga"
+   ],
+   "not": "full ?(ver|version|concert)|풀버전|풀영상|lyrics?|가사|playlist|1 ?hour|loop|reaction|리액션|news|뉴스|prank|\\bai\\b",
+   "queries": [
+    "BTS ARIRANG tour fancam",
+    "BTS world tour fancam 4K",
+    "방탄소년단 월드투어 직캠",
+    "BTS concert fancam",
+    "방탄소년단 콘서트 직캠",
+    "BTS soundcheck fancam",
+    "BTS weverse live",
+    "방탄소년단 위버스 라이브",
+    "BTS live funny moments",
+    "BTS behind the scenes tour",
+    "방탄소년단 비하인드",
+    "BTS concert moments",
+    "防弾少年団 ワールドツアー ファンカム",
+    "BTS ARIRANG tour moments"
+   ]
+  },
+  {
    "name": "hybe_fanedit",
    "topic": "hot",
    "cat": "m",

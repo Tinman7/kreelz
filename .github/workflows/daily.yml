@@ -241,6 +241,7 @@ jobs:
           node scripts/focus.mjs index.html || echo "focus skipped"   # the focus artist leads All / Music / Shows (scripts/focus.json, per David 2026-11-12)
           node scripts/fanedit.mjs index.html || echo "fan edits skipped"   # fun fan-made shorts of the HYBE artists, 1 in 6 of the shorts in All / Music (per David 2026-11-25)
           node scripts/smtag.mjs index.html || echo "sm tag skipped"   # SM groups ~1 in 8 of K-pop in All / Music (per David 2026-11-27)
+          node scripts/btsfan.mjs index.html || echo "bts first screen skipped"   # 2 BTS tour fancams / fan-account / behind / live clips on the first screen of All / Music (per David 2026-12-11)
           node scripts/tving.mjs apply index.html || echo "TVING originals skipped"   # badge + 2 of the first 12 in Screen/Shows (per David 2026-11-03)
           node scripts/viral.mjs index.html || echo "viral ranking skipped"   # first screen = what gained the most views in a day (per David 2026-11-02)
           node scripts/captions.mjs index.html || echo "subtitles check skipped"   # 字幕/CC badge + "with subtitles" filter (per David 2026-10-30)
