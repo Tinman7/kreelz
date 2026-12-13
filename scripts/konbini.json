@@ -2,6 +2,21 @@
  "_note": "K-Food tab searches (both editions), one group per theme; each group runs first_run searches on its first night, then per_night in rotation (100 YouTube API units each). topic \"hot\" = a viral moment: runs every night until \"until\", before the rotation (not counted in KF_SEARCHES), category \"cat\", both regexes in \"require\" must match; node scripts/konbini.mjs out.json --hot runs only these. pin = also pinned at the top of All and Music until \"until\" (scripts/prio.mjs PRIO_PIN; live.js pin).",
  "groups": [
   {
+   "name": "illit_kbrand_ad",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-12-01",
+   "search_until": "2026-12-13",
+   "until": "2026-12-20",
+   "ids": [
+    "XmditghXbdQ",
+    "AecqyNW2eBM"
+   ],
+   "queries": [],
+   "_note": "David sent XmditghXbdQ 2026-12-13: ILLIT's K-Brand government certification ad (지식재산처, 20M views) — on both editions, on the front of All and Music until 12/20 (live.js front). Related short: SBS News on ILLIT's 'It's Me' ad series winning silver at the Korea Advertising Awards (AecqyNW2eBM), place 5 of the All shorts first screen until 12/20 (live.js spot).",
+   "done": true
+  },
+  {
    "name": "illit_fconline",
    "topic": "hot",
    "cat": "m",
