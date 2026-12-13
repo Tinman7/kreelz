@@ -1,35 +1,35 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "updated": "2026-12-07T21:50:10.947Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UCn3hCkj3xMnOkVEkw3G5CLQ",
-    "UCFQ5D7fQAHZ4AsfSal4AgIA",
-    "UCnRQgLid_0ePEXlrSQPNHrg"
+    "UCsnDrary1zSkV9RFyZ11K7w",
+    "UCi8WDd6UlZLAaQzdyqD6B-w",
+    "UCgl55m7e8ulMedEJGEWonMg"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-13）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-14）",
     "rows": [
-     "1. ILLIT 원희・모카 おもしろ編集動画\n   ILLITのウォニとモカが登場する面白い編集動画です。KポップファンのSNS向けショート。",
-     "2. ENHYPEN ニキ お誕生日おめでとう\n   ENHYPENのニキの誕生日を祝うお祝い動画です。ファンなら見逃せない一本。",
-     "3. CORTIS「winter made me juhoonie」\n   CORTISのジュフニをテーマにした動画です。ファンが楽しめるコンテンツ。",
-     "4. ILLIT「体を逮捕します」ファンの日常動画\n   ILLITの『逮捕します』関連の、内向的な日常を描いたユーモア動画です。",
-     "5. グッドパートナー2 第7話 予告\n   SBS金土ドラマ『グッドパートナー2』の第7話の名場面を紹介する動画です。",
-     "6. 『国際市場2』ティーザー予告編\n   映画『国際市場2』のティーザー予告編です。2027年1月の公開が決定しています。",
-     "7. ドギョンス、イ・グァンスと行く韓国グルメ旅\n   イ・グァンス、ド・ギョンス、ナ・ヨンソクが食べ歩く旅番組の第2話です。",
-     "8. 『ただの人間友達』イ・ソジン×ハン・ジミン\n   tvNの旅番組『ただの人間友達』の一場面です。イ・ソジンとハン・ジミンの掛け合いが見どころです。",
-     "9. グッドパートナー2 第7話エンディング\n   『グッドパートナー2』第7話のエンディングです。娘を置いて渡米しようとする父親の場面が描かれます。",
-     "10. 『ただの人間友達』イ・ソジン×ハン・ジミン 列車旅\n   tvNの旅番組の一場面です。イ・ソジンとハン・ジミンが列車旅で掛け合いを見せます。"
+     "1. ILLIT すっぴん公開のリアクション\n   ILLITのメンバーがメイクなしの素顔を見せるクリップです。素の表情を見たいファンに向いています。",
+     "2. ENHYPEN ニキの誕生日を祝う動画\n   ENHYPENのニキの誕生日を祝うお祝い動画です。メンバーとファンの温かい雰囲気を楽しめます。",
+     "3. CORTIS「winter made me juhoonie」\n   CORTISのクリップ「winter made me juhoonie」です。ジュンホにまつわる内容として、メンバーのファンが見たい映像です。",
+     "4. ILLIT 街歩きのOOTD動画\n   ILLITが「OOTD撮りたいけど内向的すぎる時」をテーマにした動画です。普段のメンバーの姿が楽しめます。",
+     "5. 「우리지금떠Na」2話 美食旅行\n   イ・グァンス、ド・ギョンス、ナ・ヨンソクPDが出演する旅番組の第2話です。食べ歩きの様子を楽しめます。",
+     "6. 「グッドパートナー2」第7話予告\n   SBSドラマ「グッドパートナー2」第7話の場面を紹介する動画です。ジャン・ナラとキム・ヘユンが主演しています。",
+     "7. 「その辺の友達」イ・ソジンの世話をするハン・ジミン\n   tvNの旅バラエティ「そのへんの友達」の一場面です。イ・ソジンとハン・ジミンの掛け合いが楽しめます。",
+     "8. 「ゆっくり、強烈に」ミンジャに夢を与えるヤンジャ\n   Netflixドラマ「ゆっくり、強烈に」の場面です。妹を気遣う姉妹の関係と、夢を語る少女の姿が描かれます。",
+     "9. 映画「国際市場2」ティーザー予告編\n   映画「国際市場2」のティーザー予告編です。イ・ソンミンとカン・ハヌルが出演し、2027年1月の公開が決まっています。",
+     "10. 「その辺の友達」パン食べながら鉄道旅行\n   tvNの旅バラエティ「そのへんの友達」の場面です。イ・ソジンとハン・ジミンの鉄道旅行の様子が楽しめます。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-13）\n\n1. ILLIT 원희・모카 おもしろ編集動画\n   ILLITのウォニとモカが登場する面白い編集動画です。KポップファンのSNS向けショート。\n2. ENHYPEN ニキ お誕生日おめでとう\n   ENHYPENのニキの誕生日を祝うお祝い動画です。ファンなら見逃せない一本。\n3. CORTIS「winter made me juhoonie」\n   CORTISのジュフニをテーマにした動画です。ファンが楽しめるコンテンツ。\n4. ILLIT「体を逮捕します」ファンの日常動画\n   ILLITの『逮捕します』関連の、内向的な日常を描いたユーモア動画です。\n5. グッドパートナー2 第7話 予告\n   SBS金土ドラマ『グッドパートナー2』の第7話の名場面を紹介する動画です。\n6. 『国際市場2』ティーザー予告編\n   映画『国際市場2』のティーザー予告編です。2027年1月の公開が決定しています。\n7. ドギョンス、イ・グァンスと行く韓国グルメ旅\n   イ・グァンス、ド・ギョンス、ナ・ヨンソクが食べ歩く旅番組の第2話です。\n8. 『ただの人間友達』イ・ソジン×ハン・ジミン\n   tvNの旅番組『ただの人間友達』の一場面です。イ・ソジンとハン・ジミンの掛け合いが見どころです。\n9. グッドパートナー2 第7話エンディング\n   『グッドパートナー2』第7話のエンディングです。娘を置いて渡米しようとする父親の場面が描かれます。\n10. 『ただの人間友達』イ・ソジン×ハン・ジミン 列車旅\n   tvNの旅番組の一場面です。イ・ソジンとハン・ジミンが列車旅で掛け合いを見せます。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-14）\n\n1. ILLIT すっぴん公開のリアクション\n   ILLITのメンバーがメイクなしの素顔を見せるクリップです。素の表情を見たいファンに向いています。\n2. ENHYPEN ニキの誕生日を祝う動画\n   ENHYPENのニキの誕生日を祝うお祝い動画です。メンバーとファンの温かい雰囲気を楽しめます。\n3. CORTIS「winter made me juhoonie」\n   CORTISのクリップ「winter made me juhoonie」です。ジュンホにまつわる内容として、メンバーのファンが見たい映像です。\n4. ILLIT 街歩きのOOTD動画\n   ILLITが「OOTD撮りたいけど内向的すぎる時」をテーマにした動画です。普段のメンバーの姿が楽しめます。\n5. 「우리지금떠Na」2話 美食旅行\n   イ・グァンス、ド・ギョンス、ナ・ヨンソクPDが出演する旅番組の第2話です。食べ歩きの様子を楽しめます。\n6. 「グッドパートナー2」第7話予告\n   SBSドラマ「グッドパートナー2」第7話の場面を紹介する動画です。ジャン・ナラとキム・ヘユンが主演しています。\n7. 「その辺の友達」イ・ソジンの世話をするハン・ジミン\n   tvNの旅バラエティ「そのへんの友達」の一場面です。イ・ソジンとハン・ジミンの掛け合いが楽しめます。\n8. 「ゆっくり、強烈に」ミンジャに夢を与えるヤンジャ\n   Netflixドラマ「ゆっくり、強烈に」の場面です。妹を気遣う姉妹の関係と、夢を語る少女の姿が描かれます。\n9. 映画「国際市場2」ティーザー予告編\n   映画「国際市場2」のティーザー予告編です。イ・ソンミンとカン・ハヌルが出演し、2027年1月の公開が決まっています。\n10. 「その辺の友達」パン食べながら鉄道旅行\n   tvNの旅バラエティ「そのへんの友達」の場面です。イ・ソジンとハン・ジミンの鉄道旅行の様子が楽しめます。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-12-13)",
+    "title": "🔥 Top 10 clips Korea is watching today (2026-12-14)",
     "rows": [
-     "1. Happy birthday to ENHYPEN's Ni-ki\n   ENHYPEN's official birthday greeting video celebrating member Ni-ki.",
-     "2. CORTIS \"winter made me juhoonie\"\n   A CORTIS video themed around member Juhoon, shared on the group's channel.",
-     "3. ILLIT \"You're Under Arrest\" introverted OOTD clip\n   A playful ILLIT clip about wanting to film an outfit-of-the-day while feeling very introverted, tied to the You're Under Arrest title.",
-     "4. Good Partner 2 Ep. 7 favorite scene clip\n   SBS drama clip highlighting a key scene from episode 7 of Good Partner 2, where Ji-sang betrays again.",
-     "5. Ode to My Father 2 teaser trailer\n   Official teaser for the film sequel Ode to My Father 2, starring Lee Sung-min and Kang Ha-neul, with a January release set.",
-     "6. Ep. 2 food trip with Lee Kwang-soo and Do Kyung-soo\n   Episode 2 of a food travel show where Lee Kwang-soo, Do Kyung-soo and Na Young-seok eat their way through local spots. Paid ad included.",
-     "7. Just Friends clip: Lee Seo-jin and Han Ji-min\n   A tvN travel show clip from Just Friends where Lee Seo-jin and Han Ji-min trade playful jabs during a trip with old friends.",
-     "8. Good Partner 2 Ep. 7 ending\n   Ending of episode 7 of Good Partner 2, where Ji-sang plans to leave for the US and leaves his daughter behind.",
-     "9. Just Friends clip: train trip with Lee Seo-jin and Han Ji-min\n   A tvN show clip where Lee Seo-jin and Han Ji-min bicker and joke during a rough train trip.",
-     "10. Just Makeup Season 2: rookie lead and veteran artist\n   Coupang Play makeup show season 2 featuring a young team lead paired with a veteran makeup artist."
+     "1. ENHYPEN celebrates Ni-ki's birthday\n   ENHYPEN's video celebrating member Ni-ki's birthday. Fans can enjoy the warm atmosphere shared with the group.",
+     "2. CORTIS \"winter made me juhoonie\" clip\n   A CORTIS clip titled \"winter made me juhoonie.\" Fans of member Juhoon may want to watch it.",
+     "3. ILLIT's OOTD clip on being too introverted\n   An ILLIT video themed around wanting to film an outfit of the day while feeling very introverted. It shows the members' everyday personalities.",
+     "4. \"Uri Jigeum Tteona\" Ep. 2 food trip\n   Episode 2 of a travel show featuring Lee Kwang-soo, Do Kyung-soo and PD Na Young-seok, following their food journey.",
+     "5. \"Good Partner 2\" Ep. 7 clip\n   A clip from episode 7 of SBS drama \"Good Partner 2\", starring Jang Nara and Kim Hye-yoon, featuring a scene where a character betrays again.",
+     "6. \"Just Friends\" Lee Seo-jin and Han Ji-min moment\n   A scene from the tvN travel variety show \"Just Friends,\" showing Han Ji-min keeping an eye on Lee Seo-jin during the trip.",
+     "7. \"Slow Burn\" Yangja inspires Minja's dreams\n   A scene from the Netflix drama \"Slow Burn\" in which Yangja looks after her younger sister and inspires her to dream.",
+     "8. \"Ode to My Father 2\" teaser trailer\n   The teaser trailer for the film \"Ode to My Father 2,\" starring Lee Sung-min and Kang Ha-neul, set for January 2027 release.",
+     "9. \"Just Friends\" train trip with Lee Seo-jin and Han Ji-min\n   A scene from the tvN travel show \"Just Friends\" featuring a rowdy train trip between Lee Seo-jin and Han Ji-min.",
+     "10. \"Just Makeup\" Season 2, young leader and veteran\n   A clip from Coupang Play's variety show \"Just Makeup\" Season 2, featuring a young team leader working with an experienced veteran."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-12-13)\n\n1. Happy birthday to ENHYPEN's Ni-ki\n   ENHYPEN's official birthday greeting video celebrating member Ni-ki.\n2. CORTIS \"winter made me juhoonie\"\n   A CORTIS video themed around member Juhoon, shared on the group's channel.\n3. ILLIT \"You're Under Arrest\" introverted OOTD clip\n   A playful ILLIT clip about wanting to film an outfit-of-the-day while feeling very introverted, tied to the You're Under Arrest title.\n4. Good Partner 2 Ep. 7 favorite scene clip\n   SBS drama clip highlighting a key scene from episode 7 of Good Partner 2, where Ji-sang betrays again.\n5. Ode to My Father 2 teaser trailer\n   Official teaser for the film sequel Ode to My Father 2, starring Lee Sung-min and Kang Ha-neul, with a January release set.\n6. Ep. 2 food trip with Lee Kwang-soo and Do Kyung-soo\n   Episode 2 of a food travel show where Lee Kwang-soo, Do Kyung-soo and Na Young-seok eat their way through local spots. Paid ad included.\n7. Just Friends clip: Lee Seo-jin and Han Ji-min\n   A tvN travel show clip from Just Friends where Lee Seo-jin and Han Ji-min trade playful jabs during a trip with old friends.\n8. Good Partner 2 Ep. 7 ending\n   Ending of episode 7 of Good Partner 2, where Ji-sang plans to leave for the US and leaves his daughter behind.\n9. Just Friends clip: train trip with Lee Seo-jin and Han Ji-min\n   A tvN show clip where Lee Seo-jin and Han Ji-min bicker and joke during a rough train trip.\n10. Just Makeup Season 2: rookie lead and veteran artist\n   Coupang Play makeup show season 2 featuring a young team lead paired with a veteran makeup artist.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2026-12-14)\n\n1. ENHYPEN celebrates Ni-ki's birthday\n   ENHYPEN's video celebrating member Ni-ki's birthday. Fans can enjoy the warm atmosphere shared with the group.\n2. CORTIS \"winter made me juhoonie\" clip\n   A CORTIS clip titled \"winter made me juhoonie.\" Fans of member Juhoon may want to watch it.\n3. ILLIT's OOTD clip on being too introverted\n   An ILLIT video themed around wanting to film an outfit of the day while feeling very introverted. It shows the members' everyday personalities.\n4. \"Uri Jigeum Tteona\" Ep. 2 food trip\n   Episode 2 of a travel show featuring Lee Kwang-soo, Do Kyung-soo and PD Na Young-seok, following their food journey.\n5. \"Good Partner 2\" Ep. 7 clip\n   A clip from episode 7 of SBS drama \"Good Partner 2\", starring Jang Nara and Kim Hye-yoon, featuring a scene where a character betrays again.\n6. \"Just Friends\" Lee Seo-jin and Han Ji-min moment\n   A scene from the tvN travel variety show \"Just Friends,\" showing Han Ji-min keeping an eye on Lee Seo-jin during the trip.\n7. \"Slow Burn\" Yangja inspires Minja's dreams\n   A scene from the Netflix drama \"Slow Burn\" in which Yangja looks after her younger sister and inspires her to dream.\n8. \"Ode to My Father 2\" teaser trailer\n   The teaser trailer for the film \"Ode to My Father 2,\" starring Lee Sung-min and Kang Ha-neul, set for January 2027 release.\n9. \"Just Friends\" train trip with Lee Seo-jin and Han Ji-min\n   A scene from the tvN travel show \"Just Friends\" featuring a rowdy train trip between Lee Seo-jin and Han Ji-min.\n10. \"Just Makeup\" Season 2, young leader and veteran\n   A clip from Coupang Play's variety show \"Just Makeup\" Season 2, featuring a young team leader working with an experienced veteran.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-13)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-14)",
     "rows": [
-     "1. Happy birthday to ENHYPEN's Ni-ki",
-     "2. CORTIS \"winter made me juhoonie\"",
-     "3. ILLIT \"You're Under Arrest\" introverted OOTD clip",
-     "4. Good Partner 2 Ep. 7 favorite scene clip",
-     "5. Ode to My Father 2 teaser trailer",
-     "6. Ep. 2 food trip with Lee Kwang-soo and Do Kyung-soo",
-     "7. Just Friends clip: Lee Seo-jin and Han Ji-min",
-     "8. Good Partner 2 Ep. 7 ending",
-     "9. Just Friends clip: train trip with Lee Seo-jin and Han Ji-min",
-     "10. Just Makeup Season 2: rookie lead and veteran artist"
+     "1. ENHYPEN celebrates Ni-ki's birthday",
+     "2. CORTIS \"winter made me juhoonie\" clip",
+     "3. ILLIT's OOTD clip on being too introverted",
+     "4. \"Uri Jigeum Tteona\" Ep. 2 food trip",
+     "5. \"Good Partner 2\" Ep. 7 clip",
+     "6. \"Just Friends\" Lee Seo-jin and Han Ji-min moment",
+     "7. \"Slow Burn\" Yangja inspires Minja's dreams",
+     "8. \"Ode to My Father 2\" teaser trailer",
+     "9. \"Just Friends\" train trip with Lee Seo-jin and Han Ji-min",
+     "10. \"Just Makeup\" Season 2, young leader and veteran"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-13)\n\n1. Happy birthday to ENHYPEN's Ni-ki\n2. CORTIS \"winter made me juhoonie\"\n3. ILLIT \"You're Under Arrest\" introverted OOTD clip\n4. Good Partner 2 Ep. 7 favorite scene clip\n5. Ode to My Father 2 teaser trailer\n6. Ep. 2 food trip with Lee Kwang-soo and Do Kyung-soo\n7. Just Friends clip: Lee Seo-jin and Han Ji-min\n8. Good Partner 2 Ep. 7 ending\n9. Just Friends clip: train trip with Lee Seo-jin and Han Ji-min\n10. Just Makeup Season 2: rookie lead and veteran artist\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-14)\n\n1. ENHYPEN celebrates Ni-ki's birthday\n2. CORTIS \"winter made me juhoonie\" clip\n3. ILLIT's OOTD clip on being too introverted\n4. \"Uri Jigeum Tteona\" Ep. 2 food trip\n5. \"Good Partner 2\" Ep. 7 clip\n6. \"Just Friends\" Lee Seo-jin and Han Ji-min moment\n7. \"Slow Burn\" Yangja inspires Minja's dreams\n8. \"Ode to My Father 2\" teaser trailer\n9. \"Just Friends\" train trip with Lee Seo-jin and Han Ji-min\n10. \"Just Makeup\" Season 2, young leader and veteran\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }

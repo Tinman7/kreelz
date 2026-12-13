@@ -1,48 +1,48 @@
 {
- "date": "2026-12-13",
- "artist": "CORTIS",
- "actor": "Gong Yoo",
+ "date": "2026-12-14",
+ "artist": "BTS",
+ "actor": "Byeon Woo-seok",
  "posts": [
   {
    "time": "08:00",
    "label": "카테고리: 韓国ドラマ",
-   "text": "📺韓国ドラマでいま見られているクリップ\n注目：離婚訴訟の取り下げに続き、またも裏切ったジ・スンヒョンと言葉を失ったチャン・ナラ🤬\n▶ https://kreelz.com/jp/k/drama/\n#韓国ドラマ",
-   "len": 166
+   "text": "📺韓国ドラマでいま見られているクリップ\n注目：バン・ヤンジャの長所だけ受け継いだキム・ミニ、ソン・ヘギョ、ソル・ヒョン、ゴン・ユ、イ・ハニ、チャ・スンウォ…\n▶ https://kreelz.com/jp/k/drama/\n#韓国ドラマ",
+   "len": 194
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（12/13）\n1. ILLIT 원희・모카 おもしろ編集動画\n2. ENHYPEN ニキ お誕生日おめでとう\n3. CORTIS「winter made me juhoonie」\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 218
+   "text": "📰3分でわかる今日の韓国エンタメ（12/14）\n1. ILLIT すっぴん公開のリアクション\n2. ENHYPEN ニキの誕生日を祝う動画\n3. CORTIS「winter made me juhoonie」\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 216
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "今期見てる韓国ドラマ、教えてください！📺\nおすすめも大歓迎です🙌\n#韓国ドラマ #韓ドラ好きさんと繋がりたい",
-   "len": 103
+   "text": "最近ハマってるK-POPの曲は？🎧\n1曲だけ選ぶなら？リプで教えてください！\n#KPOP #KPOP好きさんと繋がりたい",
+   "len": 101
   },
   {
    "time": "19:00",
-   "label": "아티스트: CORTIS",
-   "text": "🔥CORTIS（コルティス）の最新ショート・動画まとめ\nいま話題：so cuteeee!\n▶ https://kreelz.com/jp/k/cortis/\n#CORTIS #KPOP",
-   "len": 111
+   "label": "아티스트: BTS",
+   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：BTS vs 実際のシーン✨️|| ハリー・ポッター編集\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
+   "len": 152
   },
   {
    "time": "22:00",
-   "label": "배우: Gong Yoo",
-   "text": "🎬コン・ユの最新動画まとめ\nいま話題：[先行公開] コン・ユに差し出したソン・ヘギョの意外な提案 | ゆっくり強烈に | Netflix\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/gong-yoo/\n#コンユ #韓国俳優",
-   "len": 207
+   "label": "배우: Byeon Woo-seok",
+   "text": "🎬ビョン・ウソクの最新動画まとめ\nいま話題：[From. ビョン・ウソク] tvN 20周年のお祝いメッセージが届きました！💌\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/byeon-woo-seok/\n#ビョンウソク #韓国俳優",
+   "len": 204
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "CORTIS 최신 일본어 글",
-    "url": "https://x.com/search?q=%23CORTIS%20lang%3Aja&f=live"
+    "label": "BTS 최신 일본어 글",
+    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
    },
    {
-    "label": "コン・ユ 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%82%B3%E3%83%B3%E3%83%A6%20lang%3Aja&f=live"
+    "label": "ビョン・ウソク 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%83%93%E3%83%A7%E3%83%B3%E3%82%A6%E3%82%BD%E3%82%AF%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "12/13",
+  "date": "12/14",
   "rows": [
    {
     "t": "BTS vs 実際のシーン✨️",
     "ch": "Lumos fx",
-    "v": 14717321
+    "v": 14983826
    },
    {
     "t": "winter made me juhoonie",
     "ch": "CORTIS",
-    "v": 2840429
-   },
-   {
-    "t": "ILLITを撮る日本のカメラマンが本気すぎる",
-    "ch": "行き着く先は日本",
-    "v": 2627908
-   },
-   {
-    "t": "[国際市場2] ティーザー予告編",
-    "ch": "CJ ENM Movie",
-    "v": 2402373
+    "v": 3278955
    },
    {
     "t": "ootd 찍고 싶은데 내가 너무 내향형일 때",
     "ch": "ILLIT",
-    "v": 2081081
+    "v": 2331581
+   },
+   {
+    "t": "[2話] 餅を半分ずつ分け合うのにエナジードリンクは飲めない美食旅行",
+    "ch": "채널십오야",
+    "v": 1792006
+   },
+   {
+    "t": "新人スカウター アイリットの登場",
+    "ch": "EA SPORTS FC 온라인",
+    "v": 1708266
    }
   ],
   "url": "kreelz.com/jp",
@@ -103,93 +103,93 @@
  "replies10": [
   {
    "time": "08:30",
-   "topic": "ENHYPEN ニキ お誕生日おめでとう",
+   "topic": "ENHYPEN ニキの誕生日を祝う動画",
    "search": "https://x.com/search?q=%23ENHYPEN%20lang%3Aja&f=live",
    "q": "#ENHYPEN",
    "video": "https://www.youtube.com/watch?v=VniDmFvbWSI",
-   "text": "韓国でも話題になってます👀 ニキの誕生日を祝うコメントが並び、ニキのかわいさを受け入れた、と笑う声が多いです！",
-   "len": 109
+   "text": "韓国のコメント欄を見たら、ニキの誕生日を祝うコメントが多く、ニキの可愛らしさを認める声が目立ちます！ わかる…！",
+   "len": 111
   },
   {
    "time": "10:00",
-   "topic": "ILLIT「体を逮捕します」ファンの日常動画",
+   "topic": "ILLIT 街歩きのOOTD動画",
    "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
    "q": "#アイリット",
    "video": "https://www.youtube.com/watch?v=wch0s9BY-c8",
-   "text": "韓国のコメント欄を見たら、メンバーが自然に歩く姿もかわいいと、かわいさを褒める声が多いです！ わかる…！",
-   "len": 103
+   "text": "韓国でもすごく盛り上がってます！歩く姿さえ可愛いと褒める声や、ミンジの美しさを称える声が多く、自然体の姿が好評です！",
+   "len": 116
   },
   {
    "time": "11:30",
-   "topic": "グッドパートナー2 第7話 予告",
-   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
-   "q": "グッドパートナー2",
-   "video": "https://www.youtube.com/watch?v=Rdqj8s8wC0A",
-   "text": "韓国でもすごく盛り上がってます！また裏切った父親に怒りや呆れの声が多く、ドラマの展開に対する不満が目立ちます！",
-   "len": 110
+   "topic": "「우리지금떠Na」2話 美食旅行",
+   "search": "https://x.com/search?q=%EC%9A%B0%EB%A6%AC%EC%A7%80%EA%B8%88%EB%96%A0Na%20lang%3Aja&f=live",
+   "q": "우리지금떠Na",
+   "video": "https://www.youtube.com/watch?v=vTbdr7zMEOg",
+   "text": "ド・ギョンスの気配りやガイド役ぶりを称賛する声が多く、三人の相性の良さも好評です！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 121
   },
   {
    "time": "13:00",
-   "topic": "『国際市場2』ティーザー予告編",
-   "search": "https://x.com/search?q=%E5%9B%BD%E9%9A%9B%E5%B8%82%E5%A0%B42%20lang%3Aja&f=live",
-   "q": "国際市場2",
-   "video": "https://www.youtube.com/watch?v=4bGeW5ellD4",
-   "text": "家族の物語に感動したという声や、涙を誘う王道の作品だという反応が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "topic": "「グッドパートナー2」第7話予告",
+   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
+   "q": "グッドパートナー2",
+   "video": "https://www.youtube.com/watch?v=Rdqj8s8wC0A",
+   "text": "韓国のファンの反応も最高でした😂 父親の行動への怒りや、不満を述べるコメントが多く、ドラマへの没入感が伝わります！",
    "len": 113
   },
   {
    "time": "14:30",
-   "topic": "ドギョンス、イ・グァンスと行く韓国グル…",
-   "search": "https://x.com/search?q=%E3%83%89%E3%82%AE%E3%83%A7%E3%83%B3%E3%82%B9%E3%80%81%E3%82%A4%20lang%3Aja&f=live",
-   "q": "ドギョンス、イ",
-   "video": "https://www.youtube.com/watch?v=vTbdr7zMEOg",
-   "text": "韓国のファンの反応も最高でした😂 ドギョンスの気遣いや見た目を褒める声が多く、三人の相性の良さも人気です！",
-   "len": 105
-  },
-  {
-   "time": "16:00",
-   "topic": "『ただの人間友達』イ・ソジン×ハン・ジ…",
+   "topic": "「その辺の友達」イ・ソジンの世話をする…",
    "search": "https://x.com/search?q=%23%E9%98%B2%E5%BC%BE%E5%B0%91%E5%B9%B4%E5%9B%A3%20lang%3Aja&f=live",
    "q": "#防弾少年団",
    "video": "https://www.youtube.com/watch?v=B6xcUhD2Me4",
-   "text": "韓国でも話題になってます👀 イ・ソジンとハン・ジミンの相性の良さや、二人のやり取りが面白いという声が多いです！",
-   "len": 109
+   "text": "韓国でも話題になってます👀 イ・ソジンとハン・ジミンの相性の良さを褒める声や、イ・ソジンの体力に驚く声が目立ちます！",
+   "len": 115
+  },
+  {
+   "time": "16:00",
+   "topic": "「ゆっくり、強烈に」ミンジャに夢を与え…",
+   "search": "https://x.com/search?q=%E3%82%86%E3%81%A3%E3%81%8F%E3%82%8A%E3%80%81%E5%BC%B7%E7%83%88%E3%81%AB%20lang%3Aja&f=live",
+   "q": "ゆっくり、強烈に",
+   "video": "https://www.youtube.com/watch?v=zJcUZl3IOSo",
+   "text": "韓国のコメント欄を見たら、子役たちの演技を絶賛する声が多く、特に子役の演技力に感動する意見が目立ちます！ わかる…！",
+   "len": 115
   },
   {
    "time": "17:30",
-   "topic": "TOMORROW X TOGETHER 特別編EP.1",
-   "search": "https://x.com/search?q=%23%E3%83%88%E3%82%A5%E3%83%90%20lang%3Aja&f=live",
-   "q": "#トゥバ",
-   "video": "https://www.youtube.com/watch?v=xTJz0067DhM",
-   "text": "韓国のコメント欄を見たら、視聴者はゲストの豪華さや、メンバーのかわいらしさに笑いと喜びを示しています！ わかる…！",
-   "len": 113
-  },
-  {
-   "time": "19:00",
-   "topic": "Hearts2Hearts「love me?」MV",
-   "search": "https://x.com/search?q=%23Hearts2Hearts%20lang%3Aja&f=live",
-   "q": "#Hearts2Hearts",
-   "video": "https://www.youtube.com/watch?v=BtvgjCGeC1g",
-   "text": "韓国でもすごく盛り上がってます！IANの美しさを称賛する声が多く、Hearts2Heartsの更新を心配するコメントもある！",
+   "topic": "映画「国際市場2」ティーザー予告編",
+   "search": "https://x.com/search?q=%E5%9B%BD%E9%9A%9B%E5%B8%82%E5%A0%B42%20lang%3Aja&f=live",
+   "q": "国際市場2",
+   "video": "https://www.youtube.com/watch?v=MMFy7QxYmrw",
+   "text": "韓国でもすごく盛り上がってます！感動路線への懸念や、AI映像ではないかと疑う声が見られ、反応は分かれています！",
    "len": 108
   },
   {
+   "time": "19:00",
+   "topic": "「その辺の友達」パン食べながら鉄道旅行",
+   "search": "https://x.com/search?q=%E3%81%9D%E3%81%AE%E8%BE%BA%E3%81%AE%E5%8F%8B%E9%81%94%20lang%3Aja&f=live",
+   "q": "その辺の友達",
+   "video": "https://www.youtube.com/watch?v=xiT63QTyXy0",
+   "text": "イ・ソジンとハン・ジミンの組み合わせを楽しむ声や、番組を支える相性への称賛が多く見られます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 131
+  },
+  {
    "time": "20:30",
-   "topic": "『千天千年』ミン・ジャが夢を抱く場面",
-   "search": "https://x.com/search?q=%E5%8D%83%E5%A4%A9%E5%8D%83%E5%B9%B4%20lang%3Aja&f=live",
-   "q": "千天千年",
-   "video": "https://www.youtube.com/watch?v=zJcUZl3IOSo",
-   "text": "子役俳優たちの演技力を絶賛する声が多く、時代劇としての完成度にも期待が寄せられている！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 125
+   "topic": "IVE 安有眞・張員瑛の",
+   "search": "https://x.com/search?q=%23IVE%20lang%3Aja&f=live",
+   "q": "#IVE",
+   "video": "https://www.youtube.com/watch?v=kzKdw6bE8Sc",
+   "text": "韓国のファンの反応も最高でした😂 「안녕즈」の可愛さと面白さに笑う声が多く、ファンの愛情が溢れています！",
+   "len": 103
   },
   {
    "time": "22:00",
-   "topic": "ギフト 第3話先公開 キム・ウビン、落選…",
-   "search": "https://x.com/search?q=%E3%82%AE%E3%83%95%E3%83%88%20lang%3Aja&f=live",
-   "q": "ギフト",
-   "video": "https://www.youtube.com/watch?v=2f4QKe3V_So",
-   "text": "韓国のファンの反応も最高でした😂 現実的な言葉に納得するという声が多く、キム・ウビンの演技に笑う反応もある！",
-   "len": 107
+   "topic": "Hearts2Hearts「love me?」IAN出演",
+   "search": "https://x.com/search?q=%23Hearts2Hearts%20lang%3Aja&f=live",
+   "q": "#Hearts2Hearts",
+   "video": "https://www.youtube.com/watch?v=BtvgjCGeC1g",
+   "text": "韓国でも話題になってます👀 IANの美しさと格好良さを称えるコメントが多く、ファンの愛情が目立ちます！",
+   "len": 98
   }
  ]
 }
