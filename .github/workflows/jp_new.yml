@@ -54,6 +54,7 @@ jobs:
           node scripts/jpvariety.mjs index.html || true   # /jp Shows tab = variety only
           node scripts/korfilm.mjs index.html || true   # Film tab: Korean films only (per David 2026-10-30)
           node scripts/nowdrama.mjs index.html || true   # Screen tab: dramas airing now first
+          node scripts/screenmix.mjs index.html || echo "screen mix skipped"   # Screen tab first screen: 100 Days of Deception, Remarried Empress, then Sacred Jewel / Blue Road (per David 2026-12-13)
           node scripts/region.mjs index.html
           git add index.html data jp scripts/jp_channels.json
           [ -d t ] && git add t

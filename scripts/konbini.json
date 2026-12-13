@@ -487,6 +487,74 @@
    "done": true
   },
   {
+   "name": "deception_100days",
+   "topic": "hot",
+   "cat": "d",
+   "since_days": 120,
+   "search_until": "2026-12-31",
+   "until": "2026-12-31",
+   "per_night": 2,
+   "rotate": true,
+   "min_views": 20000,
+   "not": "lyrics?|가사|playlist|1 ?hour|loop|full ?episode|풀버전|reaction|리액션|요약|결말|몰아보기",
+   "_note": "Both editions, Screen tab first screen (per David 2026-12-13, scripts/screenmix.json): 100 Days of Deception (100일의 거짓말, tvN/Netflix) — the talked-about, most-viewed clips and shorts. Searched every night (2 queries in turn).",
+   "require": [
+    "100일의 ?거짓말|100 ?days ?of ?deception|100日の嘘"
+   ],
+   "queries": [
+    "100일의 거짓말 명장면",
+    "100 Days of Deception",
+    "100일의 거짓말 김유정 박진영",
+    "100 Days of Deception Kim Yoo-jung Park Jin-young",
+    "100일의 거짓말 쇼츠",
+    "100日の嘘 キム・ユジョン"
+   ]
+  },
+  {
+   "name": "sacred_jewel",
+   "topic": "hot",
+   "cat": "d",
+   "since_days": 120,
+   "search_until": "2026-12-31",
+   "until": "2026-12-31",
+   "per_night": 2,
+   "rotate": true,
+   "min_views": 20000,
+   "not": "lyrics?|가사|playlist|1 ?hour|loop|full ?episode|풀버전|reaction|리액션|요약|결말|몰아보기",
+   "_note": "Both editions, Screen tab (per David 2026-12-13 18:31, scripts/screenmix.json tier 2): The Sacred Jewel (신의 구슬, JTBC) — the most-viewed clips and shorts.",
+   "require": [
+    "신의 ?구슬|sacred ?jewel|神の珠"
+   ],
+   "queries": [
+    "신의 구슬 하이라이트",
+    "Sacred Jewel JTBC",
+    "신의 구슬 안보현",
+    "신의 구슬 쇼츠"
+   ]
+  },
+  {
+   "name": "blue_road",
+   "topic": "hot",
+   "cat": "d",
+   "since_days": 120,
+   "search_until": "2026-12-31",
+   "until": "2026-12-31",
+   "per_night": 2,
+   "rotate": true,
+   "min_views": 20000,
+   "not": "lyrics?|가사|playlist|1 ?hour|loop|full ?episode|풀버전|reaction|리액션|요약|결말|몰아보기",
+   "_note": "Both editions, Screen tab (per David 2026-12-13, scripts/screenmix.json tier 2): The Blue Road (푸른길, Netflix, Son Suk-ku × Eita Nagayama) — the most-viewed clips and shorts.",
+   "require": [
+    "푸른길|blue ?road|プルンギル|青の道"
+   ],
+   "queries": [
+    "푸른길 손석구",
+    "The Blue Road Netflix Son Suk-ku",
+    "푸른길 넷플릭스",
+    "プルンギル 永山瑛太"
+   ]
+  },
+  {
    "name": "undercover_chef",
    "topic": "hot",
    "cat": "e",

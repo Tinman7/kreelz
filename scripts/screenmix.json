@@ -1,0 +1,30 @@
+{
+ "_note": "Per David 2026-12-13: the first screen of the Screen tab (both editions) = the talked-about, most-viewed clips of these dramas. 100 Days of Deception and The Remarried Empress weigh more (tier 1); The Sacred Jewel (신의 구슬, added 18:31) and The Blue Road come next (tier 2). Order: tier-1 dramas in turn, then one tier-2 drama (taking turns), repeated — 100 Days, Remarried, Sacred Jewel, 100 Days, Remarried, Blue Road… scripts/screenmix.mjs writes PRIO_MIX nightly; index.html spinUp puts them first. To stop: set \"on\" to false.",
+ "on": true,
+ "until": "2026-12-31",
+ "first": 18,
+ "per_drama": 30,
+ "not": "lyrics?|가사|playlist|1 ?hour|loop|reaction|리액션|요약|결말|몰아보기|recap|루시 ?2|lucy ?2",
+ "dramas": [
+  {
+   "name": "100 Days of Deception (100일의 거짓말)",
+   "rx": "100일의 ?거짓말|100 ?days ?of ?deception|100日の嘘",
+   "tier": 1
+  },
+  {
+   "name": "The Remarried Empress (재혼황후)",
+   "rx": "재혼 ?황후|remarried ?emp(r|)ess|再婚承認|再婚皇后",
+   "tier": 1
+  },
+  {
+   "name": "The Sacred Jewel (신의 구슬)",
+   "rx": "신의 ?구슬|sacred ?jewel|神の珠|神の玉",
+   "tier": 2
+  },
+  {
+   "name": "The Blue Road (푸른길)",
+   "rx": "푸른길|blue ?road|プルンギル|青の道",
+   "tier": 2
+  }
+ ]
+}
