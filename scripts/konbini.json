@@ -949,6 +949,24 @@
    "fresh_days": 21,
    "min_views_fresh": 3000,
    "done": true
+  },
+  {
+   "name": "illit_wonhee_iroha_jp_variety_en",
+   "topic": "hot",
+   "cat": "e",
+   "region": "en",
+   "since": "2026-12-15",
+   "search_until": "2026-12-15",
+   "until": "2026-12-31",
+   "ids": [
+    "-lG2YWGUoj4",
+    "CcPXzWjrr8s",
+    "pG3wDAe3Mys",
+    "03FMN6qplVc"
+   ],
+   "queries": [],
+   "_note": "David 2026-12-15: ILLIT Wonhee (and Iroha) on Japanese variety shows went down well — Wonhee playing games with / flustering a Japanese comedian. Easy to find in Japan, so English (global) edition only: All shorts places 3, 7, 10, 13 via live.js spot_en until 12/31, each with an English note under the player (data/vnotes.json). YouTube search quota ran out that morning after 2 searches; Iroha's 30-second dance clip not identified yet.",
+   "done": true
   }
  ]
 }
