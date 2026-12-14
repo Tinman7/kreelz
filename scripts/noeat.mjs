@@ -4,6 +4,7 @@
 //        and from live.js and nclip.js). Other scripts import { eatBlocked } to keep them out at collection time.
 import fs from "fs";
 import zlib from "zlib";
+import { idolBlocked } from "./noidol.mjs";   // Lisa / Rosé kept off too (per David 2026-12-14)
 
 // eating-show channels, by channel name as YouTube / NAVER shows it
 export const EAT_CH = new Set([
@@ -39,6 +40,7 @@ export const MUK_T = /먹방|モッパン|mukbang|mokbang|meokbang/i;
 // 爆食 / 食べまくる trips, 시장 털기, 배 터지는, N kg 찐, 1박9끼, 완뽕 도전, 무한리필, 식사량·식성 TV clips …
 export const OVEREAT = /爆食|食べ尽く|食べまく|食い倒れ|大食|食べ放題|限界まで.{0,6}食|食べて食べて|お腹いっぱい食べ|たくさん食べた|食べたいもの全部|何品食べ|배\s*터[지져질졌]|배터[지져질졌]|털기|털어\s*봤|다\s*털어\s*봤|섬멸|완뽕|완식\s*도전|\d+\s*(kg|킬로|キロ)\s*(찐|증가|쪘|増)|\+\s*\d+\s*kg|kg\s*増加|\d+\s*kg\s*[^|]{0,8}먹었|인생\s*최고\s*몸무게|\d+\s*박\s*\d+\s*끼|십\s*끼|먹다\s*지친|무한\s*리필|뷔페\s*(털|뿌|격파)|식사량|식성|한\s*끼에\s*[^|]{0,6}그릇|유명한\s*건\s*다\s*먹|다\s*먹고\s*(왔|도)|먹는\s*게\s*너무\s*많|고도\s*비만|먹고\s*먹고|24\s*hours?\s*eating|eating\s*only|\d+\s*(개|봉지|그릇|인분|접시)\s*(에|을|를|로)?\s*[^|]{0,12}(섬멸|흡입|클리어|해치|순삭)/i;
 export function eatBlocked(title, channel, cat) {
+  if (idolBlocked(title, channel)) return true;
   const c = norm(channel);
   if (EAT_CHN.has(c)) return true;
   if ((!cat || /^(k|mukbang)$/i.test(cat)) && MUK_T.test(String(title || ""))) return true;
