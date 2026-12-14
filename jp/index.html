@@ -713,6 +713,19 @@ dialog.sp.sp-prep:not([open]){display:block;position:fixed;inset:0;margin:auto;o
 @media (max-width:640px){.origbtn span{display:none}.origbtn{padding:9px 11px}}
 @media (min-width:641px){ .bar-r .search{width:220px} }
 @media (min-width:641px) and (max-width:1279px){ .origbtn span{display:none} }
+/* phones (per David 2026-12-14): the categories move from the bottom bar to the top, as a row of pills under the logo that
+   stays in view while scrolling; the bottom bar is gone */
+@media (max-width:640px){
+  body{padding-bottom:env(safe-area-inset-bottom,0px)}
+  .bnav{display:none!important}
+  .toast{bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+  .bar{flex-wrap:wrap;gap:8px;padding-block:6px 10px;border-bottom:1px solid var(--line)}
+  .bar .tabs{display:flex;order:0;width:100%;gap:8px;margin-inline:-16px;padding-inline:16px;width:calc(100% + 32px)}
+  .bar .bar-r{order:1}
+  .bar .tab{padding:8px 15px;border-radius:999px;background:#F1F2F4;color:var(--ink);font-size:14px;font-weight:700;box-shadow:none}
+  .bar .tab .n{display:none}
+  .bar .tab[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:none}
+}
 </style>
 </head>
 <body>
@@ -1291,7 +1304,7 @@ en:{
   view:"View", opt_note:"Optional items are not required to join. You can change them anytime in My page.",
   legal_note:"Legal documents are provided in English.",
   share:"Share", copied:"Link copied",
-  ja_badge:"Japanese", ko_badge:"Korea-only", tvo_badge:"TVING Original", tvo_where:"The TVING app works only in Korea. Outside Korea, some TVING titles stream on HBO Max (Asia-Pacific) and Disney+ (Japan); it depends on the title.", cc_badge:"CC", cc_only:"With subtitles", cc_on:"Turn on subtitles", dg_bar:"Today in K-entertainment, in 3 minutes", dg_sub:"The 10 clips Korea is watching most, each explained in one line", dg_go:"Read", inst_btn:"Install app", inst_ios:"To install: tap the Share button ⬆︎, then “Add to Home Screen”", inst_done:"Installed — find KREELZ on your home screen", inst_android:"To install: open the browser menu ⋮, then “Install app” or “Add to Home screen”", inst_desktop:"To install: click the install icon at the right end of the address bar (or menu ⋮ → “Install KREELZ”)", inst_inapp:"Open this page in Chrome or Safari to install the app", push_btn:"Daily alert", push_on:"Alert on", push_ok:"Done — today's top clips will arrive every morning (08:00)", push_off:"Daily alert turned off", push_denied:"Notifications are blocked for this site in your browser settings", push_ios:"On iPhone: add KREELZ to your Home Screen first (Share ⬆︎ → Add to Home Screen), then turn on the alert in the app", push_err:"Couldn't turn on the alert — please try again", lang_note:"Menus and video titles are shown in your language (titles are machine-translated). Videos keep their original audio and subtitles, so many have no Japanese subtitles. Videos marked \u0001 come from Japanese official channels and Japanese creators and are in Japanese.",
+  ja_badge:"Japanese", ko_badge:"Korea-only", nav_music:"K-pop", tvo_badge:"TVING Original", tvo_where:"The TVING app works only in Korea. Outside Korea, some TVING titles stream on HBO Max (Asia-Pacific) and Disney+ (Japan); it depends on the title.", cc_badge:"CC", cc_only:"With subtitles", cc_on:"Turn on subtitles", dg_bar:"Today in K-entertainment, in 3 minutes", dg_sub:"The 10 clips Korea is watching most, each explained in one line", dg_go:"Read", inst_btn:"Install app", inst_ios:"To install: tap the Share button ⬆︎, then “Add to Home Screen”", inst_done:"Installed — find KREELZ on your home screen", inst_android:"To install: open the browser menu ⋮, then “Install app” or “Add to Home screen”", inst_desktop:"To install: click the install icon at the right end of the address bar (or menu ⋮ → “Install KREELZ”)", inst_inapp:"Open this page in Chrome or Safari to install the app", push_btn:"Daily alert", push_on:"Alert on", push_ok:"Done — today's top clips will arrive every morning (08:00)", push_off:"Daily alert turned off", push_denied:"Notifications are blocked for this site in your browser settings", push_ios:"On iPhone: add KREELZ to your Home Screen first (Share ⬆︎ → Add to Home Screen), then turn on the alert in the app", push_err:"Couldn't turn on the alert — please try again", lang_note:"Menus and video titles are shown in your language (titles are machine-translated). Videos keep their original audio and subtitles, so many have no Japanese subtitles. Videos marked \u0001 come from Japanese official channels and Japanese creators and are in Japanese.",
   lg_terms:"Terms of Service", lg_privacy:"Privacy Notice", lg_mkt:"Marketing consent", lg_email:"Promotional email consent",
   btn_signup:"Create account", to_login:"Already have an account? Log in", to_signup:"New to KREELZ? Sign up free",
   err_req:"Please agree to all required items.", err_name:"Enter your name.", err_email:"Enter a valid email address.",
@@ -2047,7 +2060,7 @@ function renderTabs(){
   const count = id => id==="events" ? CONTENT.filter(i=>i.cat===id).length : (id==="all" ? FV.length+SV.length : (FBYCAT[id]||0)+(SBYCAT[id]||0));
   const cats = CATS.filter(c=>c.id!=="ent" || count("ent")>0);   // a category only shows once it has videos
   $("#bnav").style.gridTemplateColumns = `repeat(${cats.length},1fr)`;
-  $("#tabs").innerHTML = cats.map(c=>`<button class="tab" type="button" data-id="${c.id}" aria-pressed="${state.cat===c.id}">${esc(catLabel(c.id))}<span class="n">${num(count(c.id))}</span></button>`).join("");
+  $("#tabs").innerHTML = cats.map(c=>`<button class="tab" type="button" data-id="${c.id}" aria-pressed="${state.cat===c.id}">${esc(navLabel(c.id))}<span class="n">${num(count(c.id))}</span></button>`).join("");
   $("#bnav").innerHTML = cats.map(c=>`<button type="button" data-id="${c.id}" aria-pressed="${state.cat===c.id}">${ICONS[c.id]}<span>${esc(navLabel(c.id))}</span></button>`).join("");
 }
 
