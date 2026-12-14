@@ -23,7 +23,8 @@ async function call(ep, params, cost) {
     const d = await r.json().catch(() => ({}));
     if (!d.error) return d;
     const reason = (d.error.errors || [])[0]?.reason || "";
-    if (/quota/i.test(reason)) throw new Error("QUOTA: " + d.error.message);
+    // the daily unit quota and the separate "Search Queries per day" limit (it comes back as 429 rateLimitExceeded)
+    if (/quota/i.test(reason) || /quota/i.test(d.error.message || "")) throw new Error("QUOTA: " + d.error.message);
     if (r.status >= 500 && tries < 2) { await new Promise(s => setTimeout(s, 3000)); continue; }
     throw new Error(ep + " " + r.status + " " + reason + ": " + d.error.message);
   }
@@ -33,7 +34,9 @@ const dur = s => { const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(s || "")
 async function details(ids) {
   const out = {};
   for (let i = 0; i < ids.length; i += 50) {
-    const d = await call("videos", { part: "snippet,statistics,contentDetails,status,topicDetails", id: ids.slice(i, i + 50).join(","), maxResults: 50 }, 1);
+    let d;   // quota gone part-way: keep the details already fetched (per David 2026-12-14)
+    try { d = await call("videos", { part: "snippet,statistics,contentDetails,status,topicDetails", id: ids.slice(i, i + 50).join(","), maxResults: 50 }, 1); }
+    catch (e) { if (!String(e.message).startsWith("QUOTA")) throw e; stopped.push("details " + i + "/" + ids.length); break; }
     for (const v of d.items || []) out[v.id] = {
       views: +((v.statistics || {}).viewCount ?? -1),
       days: Math.max(0, Math.floor((Date.now() - new Date(v.snippet.publishedAt)) / DAY)),
@@ -59,18 +62,28 @@ const catOf = Object.fromEntries(channels.map(c => [c.id, CATC[c.cat] || "m"]));
 const creator = new Set(channels.filter(c => c.cat === "beauty" || c.cat === "mukbang").map(c => c.id));
 const longIds = new Set(), shortIds = new Set(), searchCat = {};
 let failed = 0;
+// Partial runs (per David 2026-12-14): on 12/13 the search limit was used up by daytime re-runs, the nightly's first
+// search threw, and the whole night published 0 new videos. Now a quota or search-limit error only stops that step;
+// everything collected so far still goes out, and "stopped" in the log says what was cut short.
+const stopped = [];
 
 for (const c of channels) {
   if (!/^UC[\w-]{22}$/.test(c.id)) continue;
+  if (stopped.length) break;
   const tail = c.id.slice(2);
-  const up = await playlist("UU" + tail);   // all uploads, newest first
-  const sh = await playlist("UUSH" + tail); // the channel's shorts
+  let up = [], sh = [];
+  try { up = await playlist("UU" + tail);   // all uploads, newest first
+        sh = await playlist("UUSH" + tail); // the channel's shorts
+  } catch (e) { stopped.push("channels at " + c.id + ": " + e.message.slice(0, 80)); }
   if (!up.length && !sh.length) failed++;
   up.forEach(id => longIds.add(id)); sh.forEach(id => shortIds.add(id));
 }
 const since = new Date(Date.now() - MAX_AGE * DAY).toISOString();
-for (const [qs, c] of [[beautyQ, "b"], [mukbangQ, "k"]]) for (const q of qs) {
-  const d = await call("search", { part: "id", q, type: "video", order: "date", regionCode: "KR", relevanceLanguage: "ko", publishedAfter: since, maxResults: 50 }, 100);
+searches: for (const [qs, c] of [[beautyQ, "b"], [mukbangQ, "k"]]) for (const q of qs) {
+  if (stopped.length) break searches;
+  let d;
+  try { d = await call("search", { part: "id", q, type: "video", order: "date", regionCode: "KR", relevanceLanguage: "ko", publishedAfter: since, maxResults: 50 }, 100); }
+  catch (e) { stopped.push("search at " + JSON.stringify(q) + ": " + e.message.slice(0, 80)); break searches; }
   for (const x of d.items || []) if (x.id?.videoId) searchCat[x.id.videoId] = c;
 }
 const all = [...new Set([...longIds, ...shortIds, ...Object.keys(searchCat)])];
@@ -108,4 +121,4 @@ out.used = used;
 fs.mkdirSync("data", { recursive: true }); fs.writeFileSync(VMETA, zlib.gzipSync(JSON.stringify(vmeta)));
 fs.writeFileSync(outPath, JSON.stringify(out));
 console.log(JSON.stringify({ channels: channels.length, empty_channels: failed, candidates: all.length,
-  videos: Object.keys(out.videos).length, shorts: Object.keys(out.shorts).length, no_thumbnail_dropped: dropped, recategorised: recat, dropped_off_topic: offTopic, quota_used: used }));
+  videos: Object.keys(out.videos).length, shorts: Object.keys(out.shorts).length, no_thumbnail_dropped: dropped, recategorised: recat, dropped_off_topic: offTopic, quota_used: used, stopped }));
