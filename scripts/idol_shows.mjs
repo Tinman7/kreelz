@@ -14,6 +14,11 @@ const MIN_VIEWS = +(process.env.IDOL_SHOW_MIN_VIEWS || 30000);
 const SINCE = +(process.env.IDOL_SHOW_SINCE_DAYS || 0);   // only the last n days (what is taking off now, per David 2026-11-02); 0 = any time
 const KO = { "BTS": "방탄소년단", "CORTIS": "코르티스", "LE SSERAFIM": "르세라핌", "ILLIT": "아일릿", "Stray Kids": "스트레이키즈", "TWICE": "트와이스", "TUIDE": "튜이드",
   "TXT": "투모로우바이투게더", "TWS": "투어스", "ENHYPEN": "엔하이픈", "ATEEZ": "에이티즈", "KATSEYE": "캣츠아이", "SEVENTEEN": "세븐틴" };
+// Lisa: Korean-only searches only (per David 2026-12-15) — Korean TV / variety / Korean-titled clips that fans in the
+// Philippines and abroad can't find by searching in English; her English fan re-uploads stay off (scripts/noidol.mjs)
+const KO_ONLY = [["Lisa", [], /리사|lisa|lalisa/i]];
+KO["Lisa"] = "블랙핑크 리사";
+const ARTS = [...ACTORS, ...KO_ONLY];
 const KINDS = [a => `${a[0]} interview`, a => `${KO[a[0]] || a[0]} 인터뷰`, a => `${KO[a[0]] || a[0]} 예능`,
                a => `${KO[a[0]] || a[0]} 시상식`, a => `${a[0]} award show`, a => `${a[0]} talk show`, a => `${KO[a[0]] || a[0]} 출연`];
 // Korean-only clips (per David 2026-12-14): Korean broadcasters' idol variety clips, behind-the-scenes, the idols' own live
@@ -39,7 +44,7 @@ async function call(ep, params, cost) {
 const dur = s => { const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(s || ""); return m ? (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0) : 0; };
 // every (query type x artist) pair, rotated by day so all of them get their turn
 const jobs = [], kjobs = []; KINDS.forEach(k => ACTORS.forEach((a, ai) => jobs.push({ q: k(a), artist: ai })));
-KO_KINDS.forEach(k => ACTORS.forEach((a, ai) => kjobs.push({ q: k(a), artist: ai, ko: true })));
+KO_KINDS.forEach(k => ARTS.forEach((a, ai) => kjobs.push({ q: k(a), artist: ai, ko: true })));
 // half of the night's searches are the Korean-only ones (per David 2026-12-14)
 const day = Math.floor(Date.now() / DAY), nk = Math.ceil(SEARCHES / 2), no = SEARCHES - nk;
 const today = [...Array.from({ length: Math.min(nk, kjobs.length) }, (_, i) => kjobs[(day * nk + i) % kjobs.length]),
@@ -66,7 +71,7 @@ for (let i = 0; i < ids.length; i += 50) {
     const s = v.snippet || {}, st = v.status || {}, secs = dur((v.contentDetails || {}).duration), views = +((v.statistics || {}).viewCount || 0);
     const meta = [s.title || "", s.channelId || "", s.channelTitle || "", s.categoryId || "", ((v.topicDetails || {}).topicCategories || []).map(u => u.split("/").pop()), (s.tags || []).slice(0, 12), secs];
     const text = meta[0] + " " + meta[5].join(" ");
-    const a = ACTORS[found[v.id]];
+    const a = ARTS[found[v.id]];
     const ok = st.uploadStatus === "processed" && st.privacyStatus === "public" && st.embeddable !== false && (s.liveBroadcastContent || "none") === "none"
       && views >= MIN_VIEWS && secs > 0 && secs <= 40 * 60 && (a[1].includes(meta[1]) || a[2].test(text)) && !EXCLUDE.test(meta[0])
       && (AWARD.test(text) || SHOW.test(text) || BEHIND.test(text)) && (!koJob[v.id] || /[가-힣]/.test(meta[0]));   // Korean-only searches: Korean titles only
