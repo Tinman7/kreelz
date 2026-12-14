@@ -16,6 +16,11 @@ const KO = { "BTS": "방탄소년단", "CORTIS": "코르티스", "LE SSERAFIM": 
   "TXT": "투모로우바이투게더", "TWS": "투어스", "ENHYPEN": "엔하이픈", "ATEEZ": "에이티즈", "KATSEYE": "캣츠아이", "SEVENTEEN": "세븐틴" };
 const KINDS = [a => `${a[0]} interview`, a => `${KO[a[0]] || a[0]} 인터뷰`, a => `${KO[a[0]] || a[0]} 예능`,
                a => `${KO[a[0]] || a[0]} 시상식`, a => `${a[0]} award show`, a => `${a[0]} talk show`, a => `${KO[a[0]] || a[0]} 출연`];
+// Korean-only clips (per David 2026-12-14): Korean broadcasters' idol variety clips, behind-the-scenes, the idols' own live
+// broadcasts and their own content, searched in Korean from Korea, Korean titles only — the clips English searches don't find
+const KO_KINDS = [a => `${KO[a[0]] || a[0]} 비하인드`, a => `${KO[a[0]] || a[0]} 라이브 방송`, a => `${KO[a[0]] || a[0]} 자컨`,
+                  a => `${KO[a[0]] || a[0]} 예능 레전드`, a => `${KO[a[0]] || a[0]} 대기실`];
+const BEHIND = /비하인드|behind|라이브 ?방송|위버스 ?라이브|weverse ?live|자컨|자체 ?콘텐츠|브이로그|vlog|대기실|메이킹|making|bangtan ?bomb|it'?s ?live|본보야지|bon voyage|달려라|run ?bts|고잉 ?세븐틴|going ?seventeen|슼즈|skz ?code/i;
 const AWARD = /시상식|award|어워즈|어워드|\bmama\b|골든디스크|golden ?disc|\bmma\b|melon music|\baaa\b|asia artist|seoul music|서울가요대상|grammy|\bvma\b|\bama\b|billboard music|대상|daesang|수상|wins?\b|winner|acceptance/i;
 const SHOW = /인터뷰|interview|예능|토크|talk ?show|tonight show|late show|fallon|corden|kimmel|ellen|zach sang|billboard|good morning america|\bgma\b|today show|radio|라디오|방송|출연|아는 ?형님|런닝맨|놀라운 ?토요일|유퀴즈|유 ?퀴즈|전지적|나 혼자|주간아이돌|weekly idol|knowing bros|running man|\bshow\b|variety|behind|비하인드|reaction|q&a|vlive|라이브|live/i;
 const EXCLUDE = /full ?(ver|version|episode|ep|show|movie)|풀버전|풀영상|전편|다시보기|eng ?sub|1080p|\[?mv\]?\b|m\/v|music video|lyrics?|가사|\b1 ?hour|1시간|playlist|karaoke|노래방/i;
@@ -33,15 +38,20 @@ async function call(ep, params, cost) {
 }
 const dur = s => { const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(s || ""); return m ? (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0) : 0; };
 // every (query type x artist) pair, rotated by day so all of them get their turn
-const jobs = []; KINDS.forEach(k => ACTORS.forEach((a, ai) => jobs.push({ q: k(a), artist: ai })));
-const start = (Math.floor(Date.now() / DAY) * SEARCHES + 3) % jobs.length;
-const today = Array.from({ length: Math.min(SEARCHES, jobs.length) }, (_, i) => jobs[(start + i) % jobs.length]);
+const jobs = [], kjobs = []; KINDS.forEach(k => ACTORS.forEach((a, ai) => jobs.push({ q: k(a), artist: ai })));
+KO_KINDS.forEach(k => ACTORS.forEach((a, ai) => kjobs.push({ q: k(a), artist: ai, ko: true })));
+// half of the night's searches are the Korean-only ones (per David 2026-12-14)
+const day = Math.floor(Date.now() / DAY), nk = Math.ceil(SEARCHES / 2), no = SEARCHES - nk;
+const today = [...Array.from({ length: Math.min(nk, kjobs.length) }, (_, i) => kjobs[(day * nk + i) % kjobs.length]),
+               ...Array.from({ length: Math.min(no, jobs.length) }, (_, i) => jobs[(day * no + 3 + i) % jobs.length])];
+const koJob = {};
 const found = {};   // id -> artist index
 try {
   for (const j of today) {
     const d = await call("search", { part: "id", q: j.q, type: "video", order: "viewCount", videoEmbeddable: "true", maxResults: 50,
+      ...(j.ko ? { relevanceLanguage: "ko", regionCode: "KR" } : {}),
       ...(SINCE ? { publishedAfter: new Date(Date.now() - SINCE * DAY).toISOString() } : {}) }, 100);
-    for (const x of d.items || []) if (x.id?.videoId && !(x.id.videoId in found)) found[x.id.videoId] = j.artist;
+    for (const x of d.items || []) if (x.id?.videoId && !(x.id.videoId in found)) { found[x.id.videoId] = j.artist; if (j.ko) koJob[x.id.videoId] = 1; }
   }
 } catch (e) { console.log("search stopped:", e.message); }
 const h = fs.readFileSync("index.html", "utf8");
@@ -59,7 +69,7 @@ for (let i = 0; i < ids.length; i += 50) {
     const a = ACTORS[found[v.id]];
     const ok = st.uploadStatus === "processed" && st.privacyStatus === "public" && st.embeddable !== false && (s.liveBroadcastContent || "none") === "none"
       && views >= MIN_VIEWS && secs > 0 && secs <= 40 * 60 && (a[1].includes(meta[1]) || a[2].test(text)) && !EXCLUDE.test(meta[0])
-      && (AWARD.test(text) || SHOW.test(text));
+      && (AWARD.test(text) || SHOW.test(text) || BEHIND.test(text)) && (!koJob[v.id] || /[가-힣]/.test(meta[0]));   // Korean-only searches: Korean titles only
     if (!ok) continue;
     vmeta[v.id] = meta;
     keep.push({ id: v.id, meta, views, days: Math.max(0, Math.floor((Date.now() - new Date(s.publishedAt)) / DAY)), short: secs <= 180 && (/#shorts?\b/i.test(text) || secs <= 60) });
@@ -73,7 +83,7 @@ for (const k of keep) {
   if (!good.has(k.id)) continue;
   // overseas interviews are in English, so no Korean-only filter here: the priority idol's name is already required
   const text = k.meta[0] + " " + k.meta[5].join(" ");
-  const cat = AWARD.test(text) ? "m" : "e";
+  const cat = AWARD.test(text) || (BEHIND.test(text) && !SHOW.test(text)) ? "m" : "e";   // behind-the-scenes and live broadcasts go to K-pop, variety to Shows
   if (k.short) out.shorts[k.id] = [cat, k.views, 0, k.days]; else out.videos[k.id] = [cat, k.views, k.days, 0];
 }
 fs.writeFileSync(VMETA, zlib.gzipSync(JSON.stringify(vmeta)));

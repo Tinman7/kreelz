@@ -50,6 +50,7 @@ const found = {}, camJob = {};   // id -> artist index; id found by a boy-group 
 try {
   for (const j of today) {
     const d = await call("search", { part: "id", q: j.q, type: "video", order: "viewCount", videoEmbeddable: "true", maxResults: 50,
+      ...(/[가-힣]/.test(j.q) ? { relevanceLanguage: "ko", regionCode: "KR" } : {}),   // Korean fan accounts' clips (per David 2026-12-14)
       ...((j.since || SINCE) ? { publishedAfter: new Date(Date.now() - (j.since || SINCE) * DAY).toISOString() } : {}) }, 100);
     for (const x of d.items || []) if (x.id?.videoId && !(x.id.videoId in found)) { found[x.id.videoId] = j.artist; if (j.cam) camJob[x.id.videoId] = 1; }
   }

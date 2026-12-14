@@ -97,7 +97,7 @@ jobs:
         continue-on-error: true
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
-          IDOL_SHOW_SEARCHES: "8"
+          IDOL_SHOW_SEARCHES: "12"     # was 8; half of them Korean-only searches (per David 2026-12-14)
           IDOL_SHOW_SINCE_DAYS: "14"
         run: node scripts/idol_shows.mjs idol_shows.json
 
