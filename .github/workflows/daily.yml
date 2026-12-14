@@ -232,6 +232,7 @@ jobs:
         run: |
           git config user.name "kreelz-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node scripts/dupshorts.mjs index.html || echo "re-upload check skipped"   # one clip per re-posted compilation (per David 2026-12-15)
           node scripts/noidol.mjs index.html || echo "Lisa/Rosé filter skipped"   # no Lisa / Rosé clips on either edition (per David 2026-12-14)
           node scripts/noeat.mjs index.html || echo "eating-show filter skipped"   # no big-eating mukbang on either edition (per David 2026-10-29)
           node scripts/catgate.mjs index.html || echo "category gate skipped"   # every clip in the tab it belongs to: Beauty, K-Travel & Food (Korean food and trips only), Shows / Screen (per David 2026-11-12)

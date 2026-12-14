@@ -1,5 +1,5 @@
 // Idols kept off the site (per David 2026-12-14: "리사는 빼줘. 리사나 로제 이런 애들은 빼주기 바래"):
-// BLACKPINK Lisa and Rosé. Any clip whose title or channel is about either of them is dropped from both editions,
+// BLACKPINK Lisa and Rosé. Any clip (Lisa: Korean-made clips excepted, 2026-12-15) whose title or channel is about either of them is dropped from both editions,
 // including Lisa clips that also show BTS. Jennie, Jisoo and BLACKPINK group clips are not touched.
 // usage: node scripts/noidol.mjs index.html [--dry]   (drops matching ids from FEED and SHORTS using the t/o title shards,
 //        and from live.js and nclip.js). noeat.mjs calls idolBlocked() inside eatBlocked(), so every collector that
@@ -22,7 +22,11 @@ export function idolBlocked(title, channel) {
   const t = String(title || ""), c = String(channel || "").trim();
   if (IDOL_CH.test(c.replace(/\s+/g, ""))) return true;
   const text = t + " " + c;
-  if (LISA.test(text) && !LISA_NOT.test(text) && !(LISA_JP.test(t) && !/\blisa\b/.test(t) && !/\bLISA\b/.test(t) && !/\bLisa\b/.test(t))) return true;
+  // Korean-made Lisa clips stay (per David 2026-12-15): Korean TV clips, Korean-titled fancams — what English searches don't find.
+  // Off: the English fan re-uploads. "Korean" = Hangul is most of the title's Hangul + Latin letters.
+  const ko = (t.match(/[가-힣]/g) || []).length, la = (t.match(/[A-Za-z]/g) || []).length;
+  const koreanMade = ko >= 4 && ko >= la;
+  if (LISA.test(text) && !LISA_NOT.test(text) && !koreanMade && !(LISA_JP.test(t) && !/\blisa\b/.test(t) && !/\bLISA\b/.test(t) && !/\bLisa\b/.test(t))) return true;
   // other idols covering her songs stay (BOYNEXTDOOR, ifeye ... "toxic till the end - ROSÉ | Covered by ...")
   if (/cover(ed)?\b|커버/i.test(t) && !IDOL_CH.test(c.replace(/\s+/g, ""))) return false;
   // Rosé: title only (a fan channel named 로제🌹 posting other stars' fancams stays)
