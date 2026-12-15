@@ -3675,7 +3675,7 @@ function applyStatic(){
   $("#ft4p").innerHTML = esc(t("ft4_p",{addr:"\u0000"})).replace("\u0000",'<a class="addr" href="mailto:kreelzkorea@gmail.com">kreelzkorea@gmail.com</a>');
   $("#langSel").value = state.lang;
   $("#lgExt").hidden = state.lang!=="ja";
-  const ln=$("#langNote"); if(ln){ ln.hidden = REGION!=="jp"; if(REGION==="jp") ln.innerHTML = esc(t("lang_note")).replace("\u0001",`<b>${esc(t("ja_badge"))}</b>`) }
+  const ln=$("#langNote"); if(ln) ln.hidden = true;   // the "titles are machine-translated…" notice above the shorts is off (per David 2026-12-15)
 }
 function setLang(l){
   if(!langOK(l)) return;
