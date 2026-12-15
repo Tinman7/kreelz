@@ -1,10 +1,10 @@
 {
- "_note": "Per David 2026-12-13: the first screen of the Screen tab (both editions) = the talked-about, most-viewed clips of these dramas. 100 Days of Deception and The Remarried Empress weigh more (tier 1); The Sacred Jewel (신의 구슬, added 18:31) and The Blue Road come next (tier 2). Order: tier-1 dramas in turn, then one tier-2 drama (taking turns), repeated — 100 Days, Remarried, Sacred Jewel, 100 Days, Remarried, Blue Road… scripts/screenmix.mjs writes PRIO_MIX nightly; index.html spinUp puts them first. To stop: set \"on\" to false.",
+ "_note": "Per David 2026-12-13: the first screen of the Screen tab (both editions) = the talked-about, most-viewed clips of these dramas. 100 Days of Deception and The Remarried Empress weigh more (tier 1); The Sacred Jewel (신의 구슬, added 18:31) and The Blue Road come next (tier 2). Order: tier-1 dramas in turn, then one tier-2 drama (taking turns), repeated — 100 Days, Remarried, Sacred Jewel, 100 Days, Remarried, Blue Road… scripts/screenmix.mjs writes PRIO_MIX nightly; index.html spinUp puts them first. To stop: set \"on\" to false. Per David 2026-12-15: 나의 유죄인간 and 참교육 (Netflix) added to the Screen tab mix (tier 2), Screen tab only — not pushed onto the All first screen.",
  "on": true,
  "until": "2026-12-31",
  "first": 18,
  "per_drama": 30,
- "not": "lyrics?|가사|playlist|1 ?hour|loop|reaction|리액션|요약|결말|몰아보기|recap|루시 ?2|lucy ?2",
+ "not": "lyrics?|가사|playlist|1 ?hour|loop|reaction|리액션|요약|결말|몰아보기|recap|루시 ?2|lucy ?2|제이슨 ?스타뎀|jason ?statham",
  "dramas": [
   {
    "name": "100 Days of Deception (100일의 거짓말)",
@@ -24,6 +24,16 @@
   {
    "name": "The Blue Road (푸른길)",
    "rx": "푸른길|blue ?road|プルンギル|青の道",
+   "tier": 2
+  },
+  {
+   "name": "My Guilty Man (나의 유죄인간)",
+   "rx": "나의 ?유죄 ?인간|#나의유죄인간|my ?guilty ?(man|human)|私の有罪人間",
+   "tier": 2
+  },
+  {
+   "name": "참교육 (Netflix)",
+   "rx": "[|｜] ?참교육 ?[|｜]|《참교육》|[‘'\"]참교육[’'\"]|나화진|교권보호국|임한림|봉근대|get ?schooled",
    "tier": 2
   }
  ]
