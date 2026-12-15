@@ -276,13 +276,22 @@ jobs:
           # the hourly daytime job also rewrites the hot pages (11/18 the night's work was lost on a data/hot.json conflict):
           # for those generated files the night's version wins; any other conflict still stops the publish
           git status --short | head -20   # anything left uncommitted is shown here and set aside instead of stopping the publish
+          # 12/14 the night's work was lost on an index.html conflict (the page was also pushed during the day, per David 2026-12-15):
+          # index.html takes the night's data lines and main's code (scripts/resolve_index.py); /jp and its lists are rebuilt from it
           if ! git pull --rebase --autostash -q; then
+            regen=0
             for f in $(git diff --name-only --diff-filter=U); do
               case "$f" in
                 data/hot.json|sitemap-hot.xml|hot/*|jp/hot/*|es/hot/*|live.js) git checkout --theirs -- "$f" && git add "$f" ;;
+                index.html) python3 scripts/resolve_index.py index.html && grep -q 'const SHORTS = "' index.html && git add index.html && regen=1 || { echo "conflict in $f"; git rebase --abort; exit 1; } ;;
+                jp/index.html|data/lists.json.gz) regen=1 ;;
                 *) echo "conflict in $f"; git rebase --abort; exit 1 ;;
               esac
             done
+            if [ "$regen" = 1 ]; then
+              [ -z "$(git diff --name-only --diff-filter=U -- index.html)" ] || { echo "index.html still in conflict"; git rebase --abort; exit 1; }
+              node scripts/region.mjs index.html && git add jp/index.html data/lists.json.gz || { git rebase --abort; exit 1; }
+            fi
             GIT_EDITOR=true git rebase --continue
           fi
           git push
