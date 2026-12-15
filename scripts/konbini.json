@@ -2,6 +2,79 @@
  "_note": "K-Food tab searches (both editions), one group per theme; each group runs first_run searches on its first night, then per_night in rotation (100 YouTube API units each). topic \"hot\" = a viral moment: runs every night until \"until\", before the rotation (not counted in KF_SEARCHES), category \"cat\", both regexes in \"require\" must match; node scripts/konbini.mjs out.json --hot runs only these. pin = also pinned at the top of All and Music until \"until\" (scripts/prio.mjs PRIO_PIN; live.js pin).",
  "groups": [
   {
+   "name": "tws_loveoptions_2",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-12-15",
+   "search_until": "2026-12-22",
+   "until": "2026-12-22",
+   "ids": [
+    "SMwdcuPJn68",
+    "gIR_dYEpG8o"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-15: TWS 'Love Options' cover — KBS choreography fancam on the front of All / Music until 12/22; Shinyu short in the first 12 of All shorts until 12/21, both editions.",
+   "done": true
+  },
+  {
+   "name": "illit_1215",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-12-15",
+   "search_until": "2026-12-22",
+   "until": "2026-12-22",
+   "ids": [
+    "Ez4sK3-0flU"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-15: ILLIT 4-split close-ups on Music Bank, first 12 of All shorts until 12/22, both editions.",
+   "done": true
+  },
+  {
+   "name": "illit_wonhee_iroha_1215",
+   "topic": "hot",
+   "cat": "e",
+   "since": "2026-12-15",
+   "search_until": "2026-12-22",
+   "until": "2026-12-22",
+   "ids": [
+    "VmhZdtRFs-I"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-15: Wonhee & Iroha short; /jp first 12 until 12/18; global after place 12 until 12/18, then first 12 from 12/19 to 12/22.",
+   "done": true
+  },
+  {
+   "name": "wonhee_jp_variety_1215",
+   "topic": "hot",
+   "cat": "e",
+   "region": "en",
+   "since": "2026-12-15",
+   "search_until": "2026-12-18",
+   "until": "2026-12-18",
+   "ids": [
+    "MSfmi6aTvQQ"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-15: Wonhee on a Japanese variety show — global edition only, first 12 of All shorts until 12/18 (live.js spot_en)",
+   "done": true
+  },
+  {
+   "name": "bestie_love_options",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-12-15",
+   "search_until": "2026-12-22",
+   "until": "2026-12-22",
+   "ids": [
+    "o6KvKuSviA0",
+    "9I1IgKT053Q"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-15: BESTie (Love Options, the original of the TWS cover) — MBC stage on the front of All / Music until 12/22, Yu Quiz short in the first 12 of All shorts until 12/19, both editions.",
+   "done": true
+  },
+  {
    "name": "lesserafim_musicbank_couture",
    "topic": "hot",
    "cat": "m",
