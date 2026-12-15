@@ -283,18 +283,18 @@ jobs:
             for f in $(git diff --name-only --diff-filter=U); do
               case "$f" in
                 data/hot.json|sitemap-hot.xml|hot/*|jp/hot/*|es/hot/*|live.js) git checkout --theirs -- "$f" && git add "$f" ;;
-                index.html) python3 scripts/resolve_index.py index.html && grep -q 'const SHORTS = "' index.html && git add index.html && regen=1 || { echo "conflict in $f"; git rebase --abort; exit 1; } ;;
+                index.html) python3 scripts/resolve_index.py index.html && grep -q 'const SHORTS = "' index.html && git add index.html && regen=1 || { echo "conflict in $f"; git rebase --abort; git push -f origin HEAD:refs/heads/night-${{ steps.day.outputs.build }} || true; exit 1; } ;;
                 jp/index.html|data/lists.json.gz) regen=1 ;;
-                *) echo "conflict in $f"; git rebase --abort; exit 1 ;;
+                *) echo "conflict in $f"; git rebase --abort; git push -f origin HEAD:refs/heads/night-${{ steps.day.outputs.build }} || true; exit 1 ;;
               esac
             done
             if [ "$regen" = 1 ]; then
-              [ -z "$(git diff --name-only --diff-filter=U -- index.html)" ] || { echo "index.html still in conflict"; git rebase --abort; exit 1; }
-              node scripts/region.mjs index.html && git add jp/index.html data/lists.json.gz || { git rebase --abort; exit 1; }
+              [ -z "$(git diff --name-only --diff-filter=U -- index.html)" ] || { echo "index.html still in conflict"; git rebase --abort; git push -f origin HEAD:refs/heads/night-${{ steps.day.outputs.build }} || true; exit 1; }
+              node scripts/region.mjs index.html && git add jp/index.html data/lists.json.gz || { git rebase --abort; git push -f origin HEAD:refs/heads/night-${{ steps.day.outputs.build }} || true; exit 1; }
             fi
             GIT_EDITOR=true git rebase --continue
           fi
-          git push
+          git push || { git push -f origin HEAD:refs/heads/night-${{ steps.day.outputs.build }} || true; exit 1; }   # a failed publish keeps the night's work on a branch to recover from
           gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
           echo "published at $(TZ=Asia/Seoul date '+%F %T') KST"
 
