@@ -2,6 +2,51 @@
  "_note": "K-Food tab searches (both editions), one group per theme; each group runs first_run searches on its first night, then per_night in rotation (100 YouTube API units each). topic \"hot\" = a viral moment: runs every night until \"until\", before the rotation (not counted in KF_SEARCHES), category \"cat\", both regexes in \"require\" must match; node scripts/konbini.mjs out.json --hot runs only these. pin = also pinned at the top of All and Music until \"until\" (scripts/prio.mjs PRIO_PIN; live.js pin).",
  "groups": [
   {
+   "name": "illit_pop",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-10-15",
+   "search_until": "2026-12-22",
+   "until": "2026-12-22",
+   "ids": [
+    "sM5qxK5aukg",
+    "KYWuL4PdyXs",
+    "jrdans_ucwE"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-17: ILLIT 'Pop' — one full video (LILNOTE's fan-made MV, 8.6M) on the front of All / Music until 12/22, and the two members' shorts (ILLIT 'pop x LGS', ENHYPEN Ni-ki x Iroha) right after the first 12 of All shorts until 12/22, both editions. RAzyThhGhGA not added: a non-label 'Official MV' uploaded before the album came out.",
+   "done": true
+  },
+  {
+   "name": "cortis_boyinluv_kbs",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-12-12",
+   "search_until": "2026-12-22",
+   "until": "2026-12-22",
+   "ids": [
+    "GheX4dEtXvs",
+    "doPe_HcOsAE"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-16: KBS's own 4K videos of CORTIS 'Boy In Luv' instead of the fan-shot full videos (a2FAgh0K6Rc, 6phcITCu32g, dUWDMYi3A28: off the site); GheX4dEtXvs (4:10) on the front of All / Music until 12/22, the 1:22 bonus cam doPe_HcOsAE only in its tab. Shorts stay. Both editions.",
+   "done": true
+  },
+  {
+   "name": "tws_loveoptions_lyrics",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-12-12",
+   "search_until": "2026-12-22",
+   "until": "2026-12-22",
+   "ids": [
+    "eCdn7UuAPt4"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-16: TWS 'Love Options' with rewritten lyrics, short, first 12 of All shorts until 12/22 (gIR_dYEpG8o moved after place 12, 8mZYK9rqOcs unpinned), note on the lyric change in ja/en/es. Both editions.",
+   "done": true
+  },
+  {
    "name": "tws_loveoptions_2",
    "topic": "hot",
    "cat": "m",
@@ -145,8 +190,7 @@
    "search_until": "2026-12-13",
    "until": "2026-12-20",
    "ids": [
-    "iVW5siISfWk",
-    "a2FAgh0K6Rc"
+    "iVW5siISfWk"
    ],
    "queries": [],
    "_note": "David sent 4dZHIoY0Hx8 2026-12-13 (CORTIS 'Boy In Luv' cover, 2026 Music Bank Global Festival in Japan) but its embedding is off (oEmbed 401), so the site can't play it; replaced with the most-viewed embeddable clips of the same stage: short iVW5siISfWk (All shorts place 2, live.js spot) + full-stage video a2FAgh0K6Rc, until 12/20, both editions.",

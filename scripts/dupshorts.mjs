@@ -11,6 +11,9 @@ export const REUPLOADERS = [
   // a Brazilian cover team's many near-identical covers of one song: only the 2 most viewed stay (per David 2026-12-16)
   { ch: "Moonrise Dance Group", re: /bloody ?paradise/i, keep: 2 },
   { ch: "Moonrise Dance Group", re: /sun ?kiss/i, keep: 2 },
+  // ILLIT 'Pop' dance covers by two overseas dancers: only the 2 most viewed each stay (per David 2026-12-17)
+  { ch: "Mai Linhi", re: /^(?=.*illit)(?!.*tick.?tack).*(?<!k[- ]?)\bpop\b/i, keep: 2 },
+  { ch: "lislax", re: /^(?=.*illit)(?!.*tick.?tack).*(?<!k[- ]?)\bpop\b/i, keep: 2 },
 ];
 const site = process.argv[2] || "index.html", dry = process.argv.includes("--dry");
 let h = fs.readFileSync(site, "utf8");
