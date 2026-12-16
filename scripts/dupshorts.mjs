@@ -10,6 +10,7 @@ export const REUPLOADERS = [
   { ch: "Jungkook Vibes", min: 40, max: 60 },
   // a Brazilian cover team's many near-identical covers of one song: only the 2 most viewed stay (per David 2026-12-16)
   { ch: "Moonrise Dance Group", re: /bloody ?paradise/i, keep: 2 },
+  { ch: "Moonrise Dance Group", re: /sun ?kiss/i, keep: 2 },
 ];
 const site = process.argv[2] || "index.html", dry = process.argv.includes("--dry");
 let h = fs.readFileSync(site, "utf8");
