@@ -1,48 +1,48 @@
 {
- "date": "2026-12-16",
- "artist": "CORTIS",
- "actor": "Gong Yoo",
+ "date": "2026-12-17",
+ "artist": "ILLIT",
+ "actor": "Park Bo-gum",
  "posts": [
   {
    "time": "08:00",
-   "label": "카테고리: Kビューティー",
-   "text": "💄Kビューティーでいま見られているクリップ\n注目：お兄ちゃんが仕上げてくれる妹の10分デイリーメイクアップ\n▶ https://kreelz.com/jp/k/beauty/\n#韓国コスメ #Kビューティー",
-   "len": 156
+   "label": "카테고리: Kトラベル＆フード",
+   "text": "🍜Kトラベル＆フードでいま見られているクリップ\n注目：疲れた時に食べる大容量のお肉たち\n▶ https://kreelz.com/jp/k/food/\n#韓国グルメ #韓国旅行",
+   "len": 133
   },
   {
    "time": "12:00",
-   "label": "오늘의 인기 TOP3",
-   "text": "📈今日の韓国エンタメ人気クリップ（12/16）\n1. 兄さん200cmもあるじゃん\n2. 面白いソウル体外離脱ドッキリ😂\n3. お前は逮捕されたんだ\n▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 173
+   "label": "오늘의 3분 요약 TOP3",
+   "text": "📰3分でわかる今日の韓国エンタメ（12/17）\n1. ILLIT PEEKのファンカム風edit\n2. CORTISソンヒョンの可愛さ話題\n3. TWS「연애의 조건」8K直撮り\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 203
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "コン・ユの一番好きなビジュアルの瞬間は？✨\n#コンユ #韓国俳優",
-   "len": 60
+   "text": "ILLITの曲で、いま一番リピートしてるのは？🎧\nリプで教えてください！\n#ILLIT #アイリット",
+   "len": 85
   },
   {
    "time": "19:00",
-   "label": "아티스트: CORTIS",
-   "text": "🔥CORTIS（コルティス）の最新ショート・動画まとめ\nいま話題：兄さん200cmもあるじゃん\n▶ https://kreelz.com/jp/k/cortis/\n#CORTIS #KPOP",
-   "len": 123
+   "label": "아티스트: ILLIT",
+   "text": "🔥ILLIT（アイリット）の最新ショート・動画まとめ\nいま話題：お前は逮捕されたんだ\n▶ https://kreelz.com/jp/k/illit/\n#ILLIT #アイリット #KPOP",
+   "len": 130
   },
   {
    "time": "22:00",
-   "label": "배우: Gong Yoo",
-   "text": "🎬コン・ユの最新動画まとめ\nいま話題：[ネタバレ注意] ミンジャ＆トング本編とパート1を一緒に見る👀 with. ソン・ヘギョ、コン・ユ｜ゆっくり…\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/gong-yoo/\n#コンユ #韓国俳優",
-   "len": 224
+   "label": "배우: Park Bo-gum",
+   "text": "🎬パク・ボゴムの最新動画まとめ\nいま話題：パク・ボゴムの迫力ある一口ww\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/park-bo-gum/\n#パクボゴム #韓国俳優",
+   "len": 161
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "CORTIS 최신 일본어 글",
-    "url": "https://x.com/search?q=%23CORTIS%20lang%3Aja&f=live"
+    "label": "ILLIT 최신 일본어 글",
+    "url": "https://x.com/search?q=%23ILLIT%20lang%3Aja&f=live"
    },
    {
-    "label": "コン・ユ 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%82%B3%E3%83%B3%E3%83%A6%20lang%3Aja&f=live"
+    "label": "パク・ボゴム 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%83%91%E3%82%AF%E3%83%9C%E3%82%B4%E3%83%A0%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,36 +69,127 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "12/16",
+  "date": "12/17",
   "rows": [
    {
     "t": "兄さん200cmもあるじゃん",
     "ch": "CORTIS",
-    "v": 4115843
+    "v": 4395787
    },
    {
-    "t": "面白いソウル体外離脱ドッキリ😂",
-    "ch": "BeingChicken ",
-    "v": 3501977
+    "t": "[先公開] K-Choreo 8K TWS 直キャム「연애의 조건」(TWS Choreography) ミュージックバ",
+    "ch": "KBS Kpop",
+    "v": 3259399
    },
    {
     "t": "お前は逮捕されたんだ",
     "ch": "ILLIT",
-    "v": 2345571
-   },
-   {
-    "t": "大半がビジュアルで見逃したダンスのディテール",
-    "ch": "말랑만두 MRMD",
-    "v": 2183096
+    "v": 2675495
    },
    {
     "t": "RUDEできません🥺",
     "ch": "Hearts2Hearts",
-    "v": 1891129
+    "v": 2081081
+   },
+   {
+    "t": "二人は同い年なんですか???😮",
+    "ch": "KBS 한국방송",
+    "v": 1887265
    }
   ],
   "url": "kreelz.com/jp",
   "foot": "出典：KREELZ JAPAN ・ リアルタイム更新"
  },
- "replies10": []
+ "replies10": [
+  {
+   "time": "08:30",
+   "topic": "Hearts2Hearts ナヨンとイアンのRUDE未完…",
+   "search": "https://x.com/search?q=%23TWICE%20lang%3Aja&f=live",
+   "q": "#TWICE",
+   "video": "https://www.youtube.com/watch?v=gze0psDlOmM",
+   "text": "韓国のファンの反応も最高でした😂 イアンの表情やナヨンへの接し方が可愛いと笑いながら褒めるコメントが多いです！",
+   "len": 109
+  },
+  {
+   "time": "10:00",
+   "topic": "TWS「연애의 조건」4K 選公開ボーナスカム",
+   "search": "https://x.com/search?q=%23TWS%20lang%3Aja&f=live",
+   "q": "#TWS",
+   "video": "https://www.youtube.com/watch?v=5uCJP9vjCZA",
+   "text": "韓国でも話題になってます👀 先行公開を大胆に決めたKBSの判断を喜び、TWSの1年ごとの盛り上がりを話題にするコメントが多いです！",
+   "len": 122
+  },
+  {
+   "time": "11:30",
+   "topic": "ILLIT「モギ注意」",
+   "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
+   "q": "#アイリット",
+   "video": "https://www.youtube.com/watch?v=CaFbRvElbKM",
+   "text": "韓国のコメント欄を見たら、モギを捕まえるミンジュが可愛くてたまらないという、ミンジュへの愛情あふれる声が多いです！ わかる…！",
+   "len": 125
+  },
+  {
+   "time": "13:00",
+   "topic": "Netflix「ゆっくり、強烈に」先行公開",
+   "search": "https://x.com/search?q=%E3%82%86%E3%81%A3%E3%81%8F%E3%82%8A%E3%80%81%E5%BC%B7%E7%83%88%E3%81%AB%20lang%3Aja&f=live",
+   "q": "ゆっくり、強烈に",
+   "video": "https://www.youtube.com/watch?v=vtxfMG1x9ck",
+   "text": "韓国でもすごく盛り上がってます！作品の完成度や没入感を高く評価し、残りのエピソードを待ち望む声が多いです！",
+   "len": 106
+  },
+  {
+   "time": "14:30",
+   "topic": "TUIDE「흥」ダンス映像",
+   "search": "https://x.com/search?q=%23TUIDE%20lang%3Aja&f=live",
+   "q": "#TUIDE",
+   "video": "https://www.youtube.com/watch?v=D2o6GhAKaCY",
+   "text": "SEOYEONのかわいらしさと、デビューを祝う声が目立ちます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 94
+  },
+  {
+   "time": "16:00",
+   "topic": "IU「B-movie」MVティーザー",
+   "search": "https://x.com/search?q=%23IU%20lang%3Aja&f=live",
+   "q": "#IU",
+   "video": "https://www.youtube.com/watch?v=cuX6_hAKaIc",
+   "text": "韓国のファンの反応も最高でした😂 新しい雰囲気のコンセプトと、短い映像でも引き込まれるという感想が多いです！",
+   "len": 107
+  },
+  {
+   "time": "17:30",
+   "topic": "ドラマ「スマイルクリニック」第3話予告",
+   "search": "https://x.com/search?q=%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20lang%3Aja&f=live",
+   "q": "スマイルクリニック",
+   "video": "https://www.youtube.com/watch?v=-rSPxefz9IA",
+   "text": "韓国でも話題になってます👀 キャラクターの掛け合いの面白さに笑う声や、次の展開への期待が見られます！",
+   "len": 99
+  },
+  {
+   "time": "19:00",
+   "topic": "ドラマ「幻惑」メイン予告編",
+   "search": "https://x.com/search?q=%E5%B9%BB%E6%83%91%20lang%3Aja&f=live",
+   "q": "幻惑",
+   "video": "https://www.youtube.com/watch?v=8OKj5R-9u_c",
+   "text": "韓国のコメント欄を見たら、原作ウェブトゥーンの雰囲気の再現度や、スジの役へのはまり具合を褒める声が多いです！ わかる…！",
+   "len": 119
+  },
+  {
+   "time": "20:30",
+   "topic": "「グッドパートナー2」第8話エンディング",
+   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
+   "q": "グッドパートナー2",
+   "video": "https://www.youtube.com/watch?v=nrhFOoz43kw",
+   "text": "韓国でもすごく盛り上がってます！ドラマの衝撃的な展開に驚く声と、登場人物への批判が多く見られます！",
+   "len": 98
+  },
+  {
+   "time": "22:00",
+   "topic": "「僕らのバラード2」優勝者キム・ソヨン",
+   "search": "https://x.com/search?q=%E5%83%95%E3%82%89%E3%81%AE%E3%83%90%E3%83%A9%E3%83%BC%E3%83%892%20lang%3Aja&f=live",
+   "q": "僕らのバラード2",
+   "video": "https://www.youtube.com/watch?v=CC-VQkHwVLo",
+   "text": "感情豊かな歌声と、選曲や歌い方への感動の声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 93
+  }
+ ]
 }
