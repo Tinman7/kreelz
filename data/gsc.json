@@ -1,16 +1,9 @@
 {
- "updated": "2026-12-16T11:37:15.002Z",
+ "updated": "2026-12-17T11:36:20.190Z",
  "site": "https://kreelz.com/",
- "from": "2026-11-16",
- "to": "2026-12-15",
+ "from": "2026-11-17",
+ "to": "2026-12-16",
  "days": [
-  {
-   "k": "2026-11-16",
-   "imp": 98,
-   "clk": 2,
-   "ctr": 2,
-   "pos": 23.7
-  },
   {
    "k": "2026-11-17",
    "imp": 107,
@@ -206,16 +199,16 @@
    "clk": 5,
    "ctr": 4.6,
    "pos": 11.6
+  },
+  {
+   "k": "2026-12-15",
+   "imp": 140,
+   "clk": 8,
+   "ctr": 5.7,
+   "pos": 13.4
   }
  ],
  "jpDays": [
-  {
-   "k": "2026-11-16",
-   "imp": 83,
-   "clk": 2,
-   "ctr": 2.4,
-   "pos": 23
-  },
   {
    "k": "2026-11-17",
    "imp": 77,
@@ -411,50 +404,57 @@
    "clk": 3,
    "ctr": 6.1,
    "pos": 15.6
+  },
+  {
+   "k": "2026-12-15",
+   "imp": 32,
+   "clk": 0,
+   "ctr": 0,
+   "pos": 30.6
   }
  ],
  "pages": [
   {
    "k": "https://kreelz.com/k/cortis/",
-   "imp": 1177,
-   "clk": 42,
-   "ctr": 3.6,
-   "pos": 6.8
+   "imp": 1217,
+   "clk": 45,
+   "ctr": 3.7,
+   "pos": 6.9
   },
   {
    "k": "https://kreelz.com/",
-   "imp": 98,
-   "clk": 28,
-   "ctr": 28.6,
+   "imp": 105,
+   "clk": 29,
+   "ctr": 27.6,
    "pos": 5.2
   },
   {
    "k": "https://kreelz.com/k/illit/",
-   "imp": 1062,
-   "clk": 27,
-   "ctr": 2.5,
+   "imp": 1092,
+   "clk": 28,
+   "ctr": 2.6,
    "pos": 6.5
   },
   {
    "k": "https://kreelz.com/k/enhypen/",
-   "imp": 257,
-   "clk": 13,
-   "ctr": 5.1,
-   "pos": 8.2
+   "imp": 260,
+   "clk": 14,
+   "ctr": 5.4,
+   "pos": 8.1
   },
   {
    "k": "https://kreelz.com/jp/k/illit/",
-   "imp": 1064,
+   "imp": 1055,
    "clk": 11,
    "ctr": 1,
    "pos": 7.1
   },
   {
    "k": "https://kreelz.com/k/cha-eun-woo/",
-   "imp": 158,
+   "imp": 159,
    "clk": 6,
    "ctr": 3.8,
-   "pos": 15.6
+   "pos": 15.5
   },
   {
    "k": "https://kreelz.com/k/hwang-in-youp/",
@@ -465,17 +465,17 @@
   },
   {
    "k": "https://kreelz.com/jp/k/boynextdoor/",
-   "imp": 73,
+   "imp": 75,
    "clk": 5,
-   "ctr": 6.8,
-   "pos": 8.3
+   "ctr": 6.7,
+   "pos": 8.2
   },
   {
    "k": "https://kreelz.com/jp/k/txt/",
-   "imp": 79,
+   "imp": 78,
    "clk": 4,
    "ctr": 5.1,
-   "pos": 9
+   "pos": 9.1
   },
   {
    "k": "https://kreelz.com/k/",
@@ -485,88 +485,74 @@
    "pos": 10.9
   },
   {
+   "k": "https://kreelz.com/k/park-bo-gum/",
+   "imp": 68,
+   "clk": 4,
+   "ctr": 5.9,
+   "pos": 11.9
+  },
+  {
    "k": "https://kreelz.com/jp/k/ahn-hyo-seop/",
-   "imp": 44,
+   "imp": 39,
    "clk": 3,
-   "ctr": 6.8,
-   "pos": 42.3
+   "ctr": 7.7,
+   "pos": 39.6
   },
   {
    "k": "https://kreelz.com/jp/k/kim-nam-gil/",
    "imp": 199,
    "clk": 3,
    "ctr": 1.5,
-   "pos": 13.8
+   "pos": 13.9
   },
   {
    "k": "https://kreelz.com/jp/k/music/",
-   "imp": 102,
+   "imp": 100,
    "clk": 3,
-   "ctr": 2.9,
+   "ctr": 3,
    "pos": 7.1
   },
   {
-   "k": "https://kreelz.com/k/park-bo-gum/",
-   "imp": 66,
+   "k": "https://kreelz.com/k/boynextdoor/",
+   "imp": 79,
    "clk": 3,
-   "ctr": 4.5,
-   "pos": 12.1
-  },
-  {
-   "k": "https://kreelz.com/jp/",
-   "imp": 60,
-   "clk": 2,
-   "ctr": 3.3,
-   "pos": 7.7
+   "ctr": 3.8,
+   "pos": 12.5
   },
   {
    "k": "https://kreelz.com/jp/k/aespa/",
-   "imp": 27,
+   "imp": 26,
    "clk": 2,
-   "ctr": 7.4,
+   "ctr": 7.7,
    "pos": 7.6
   },
   {
-   "k": "https://kreelz.com/jp/k/cortis/",
-   "imp": 146,
-   "clk": 2,
-   "ctr": 1.4,
-   "pos": 8
-  },
-  {
    "k": "https://kreelz.com/jp/k/stray-kids/",
-   "imp": 358,
+   "imp": 354,
    "clk": 2,
    "ctr": 0.6,
    "pos": 8.3
   },
   {
    "k": "https://kreelz.com/jp/k/tws/",
-   "imp": 63,
+   "imp": 64,
    "clk": 2,
-   "ctr": 3.2,
+   "ctr": 3.1,
    "pos": 8.3
   },
   {
-   "k": "https://kreelz.com/k/boynextdoor/",
-   "imp": 71,
+   "k": "https://kreelz.com/k/lee-do-hyun/",
+   "imp": 47,
    "clk": 2,
-   "ctr": 2.8,
+   "ctr": 4.3,
    "pos": 13.4
   },
   {
-   "k": "https://kreelz.com/k/lee-do-hyun/",
-   "imp": 46,
-   "clk": 2,
-   "ctr": 4.3,
-   "pos": 13.6
-  },
-  {
    "k": "https://kreelz.com/k/lomon/",
-   "imp": 17,
+   "imp": 18,
    "clk": 2,
-   "ctr": 11.8,
-   "pos": 35.9
+   "ctr": 11.1,
+   "pos": 34.3
   },
   {
    "k": "https://kreelz.com/k/song-kang/",
@@ -577,10 +563,10 @@
   },
   {
    "k": "https://kreelz.com/k/twice/",
-   "imp": 58,
+   "imp": 64,
    "clk": 2,
-   "ctr": 3.4,
-   "pos": 11.5
+   "ctr": 3.1,
+   "pos": 12
   },
   {
    "k": "https://kreelz.com/hot/illit-1st-win/",
@@ -588,15 +574,29 @@
    "clk": 1,
    "ctr": 7.1,
    "pos": 6.9
+  },
+  {
+   "k": "https://kreelz.com/jp/",
+   "imp": 60,
+   "clk": 1,
+   "ctr": 1.7,
+   "pos": 7.8
+  },
+  {
+   "k": "https://kreelz.com/jp/k/cortis/",
+   "imp": 143,
+   "clk": 1,
+   "ctr": 0.7,
+   "pos": 7.6
   }
  ],
  "queries": [
   {
    "k": "cortis clips",
-   "imp": 37,
+   "imp": 40,
    "clk": 2,
-   "ctr": 5.4,
-   "pos": 4.5
+   "ctr": 5,
+   "pos": 4.7
   },
   {
    "k": "cortis videos",
@@ -607,24 +607,31 @@
   },
   {
    "k": "illit clips",
-   "imp": 45,
+   "imp": 48,
    "clk": 2,
-   "ctr": 4.4,
+   "ctr": 4.2,
    "pos": 4.2
   },
   {
-   "k": "アイリット動画",
-   "imp": 101,
+   "k": "kreelz",
+   "imp": 2,
    "clk": 2,
-   "ctr": 2,
+   "ctr": 100,
+   "pos": 5
+  },
+  {
+   "k": "アイリット動画",
+   "imp": 97,
+   "clk": 2,
+   "ctr": 2.1,
    "pos": 6.3
   },
   {
    "k": "アンヒョソプ",
-   "imp": 12,
+   "imp": 11,
    "clk": 2,
-   "ctr": 16.7,
-   "pos": 69.5
+   "ctr": 18.2,
+   "pos": 69.8
   },
   {
    "k": "clip illit",
@@ -635,9 +642,9 @@
   },
   {
    "k": "cortis shorts",
-   "imp": 68,
+   "imp": 69,
    "clk": 1,
-   "ctr": 1.5,
+   "ctr": 1.4,
    "pos": 6.1
   },
   {
@@ -649,16 +656,16 @@
   },
   {
    "k": "illit shorts",
-   "imp": 58,
+   "imp": 64,
    "clk": 1,
-   "ctr": 1.7,
-   "pos": 7.4
+   "ctr": 1.6,
+   "pos": 7.5
   },
   {
    "k": "illit video",
-   "imp": 25,
+   "imp": 26,
    "clk": 1,
-   "ctr": 4,
+   "ctr": 3.8,
    "pos": 7.7
   },
   {
@@ -676,13 +683,6 @@
    "pos": 2
   },
   {
-   "k": "kreelz",
-   "imp": 1,
-   "clk": 1,
-   "ctr": 100,
-   "pos": 1
-  },
-  {
    "k": "more links",
    "imp": 1,
    "clk": 1,
@@ -691,10 +691,10 @@
   },
   {
    "k": "video cortis",
-   "imp": 9,
+   "imp": 10,
    "clk": 1,
-   "ctr": 11.1,
-   "pos": 7.9
+   "ctr": 10,
+   "pos": 8
   },
   {
    "k": "viral scene",
@@ -740,10 +740,10 @@
   },
   {
    "k": "キムナムギル",
-   "imp": 21,
+   "imp": 20,
    "clk": 1,
-   "ctr": 4.8,
-   "pos": 45.5
+   "ctr": 5,
+   "pos": 45
   },
   {
    "k": "キムナムギル ツイッター リアルタイム",
@@ -770,17 +770,17 @@
  "jpQueries": [
   {
    "k": "アイリット動画",
-   "imp": 101,
+   "imp": 97,
    "clk": 2,
-   "ctr": 2,
+   "ctr": 2.1,
    "pos": 6.3
   },
   {
    "k": "アンヒョソプ",
-   "imp": 12,
+   "imp": 11,
    "clk": 2,
-   "ctr": 16.7,
-   "pos": 69.5
+   "ctr": 18.2,
+   "pos": 69.8
   },
   {
    "k": "その他は",
@@ -812,10 +812,10 @@
   },
   {
    "k": "キムナムギル",
-   "imp": 21,
+   "imp": 20,
    "clk": 1,
-   "ctr": 4.8,
-   "pos": 45.5
+   "ctr": 5,
+   "pos": 45
   },
   {
    "k": "キムナムギル ツイッター リアルタイム",
@@ -877,91 +877,91 @@
  "countries": [
   {
    "k": "jpn",
-   "imp": 4318,
-   "clk": 39,
+   "imp": 4272,
+   "clk": 38,
    "ctr": 0.9,
-   "pos": 11.1
+   "pos": 11
   },
   {
    "k": "ind",
-   "imp": 254,
-   "clk": 14,
-   "ctr": 5.5,
+   "imp": 260,
+   "clk": 16,
+   "ctr": 6.2,
    "pos": 6.5
   },
   {
    "k": "usa",
-   "imp": 723,
+   "imp": 750,
    "clk": 14,
    "ctr": 1.9,
    "pos": 8.9
   },
   {
    "k": "fra",
-   "imp": 86,
+   "imp": 88,
    "clk": 13,
-   "ctr": 15.1,
-   "pos": 6.1
+   "ctr": 14.8,
+   "pos": 7
   },
   {
    "k": "idn",
-   "imp": 96,
+   "imp": 98,
    "clk": 8,
-   "ctr": 8.3,
-   "pos": 7.1
-  },
-  {
-   "k": "kor",
-   "imp": 126,
-   "clk": 8,
-   "ctr": 6.3,
-   "pos": 16.7
+   "ctr": 8.2,
+   "pos": 7.3
   },
   {
    "k": "mys",
-   "imp": 70,
+   "imp": 72,
    "clk": 8,
-   "ctr": 11.4,
+   "ctr": 11.1,
    "pos": 8.5
   },
   {
    "k": "gbr",
-   "imp": 120,
+   "imp": 125,
    "clk": 7,
-   "ctr": 5.8,
+   "ctr": 5.6,
    "pos": 6.4
   },
   {
    "k": "irn",
-   "imp": 24,
+   "imp": 27,
    "clk": 7,
-   "ctr": 29.2,
-   "pos": 4.9
+   "ctr": 25.9,
+   "pos": 5.3
+  },
+  {
+   "k": "kor",
+   "imp": 121,
+   "clk": 7,
+   "ctr": 5.8,
+   "pos": 15.6
   },
   {
    "k": "mex",
-   "imp": 80,
+   "imp": 83,
    "clk": 7,
-   "ctr": 8.8,
+   "ctr": 8.4,
    "pos": 8.5
   },
   {
-   "k": "vnm",
-   "imp": 96,
+   "k": "bra",
+   "imp": 242,
    "clk": 5,
-   "ctr": 5.2,
-   "pos": 10.9
+   "ctr": 2.1,
+   "pos": 9.8
   },
   {
-   "k": "bra",
-   "imp": 237,
-   "clk": 4,
-   "ctr": 1.7,
-   "pos": 9.9
+   "k": "vnm",
+   "imp": 99,
+   "clk": 5,
+   "ctr": 5.1,
+   "pos": 10.8
   },
   {
    "k": "can",
-   "imp": 83,
+   "imp": 84,
    "clk": 4,
    "ctr": 4.8,
    "pos": 8.7
@@ -975,9 +975,9 @@
   },
   {
    "k": "pak",
-   "imp": 62,
+   "imp": 61,
    "clk": 3,
-   "ctr": 4.8,
+   "ctr": 4.9,
    "pos": 12.3
   }
  ]

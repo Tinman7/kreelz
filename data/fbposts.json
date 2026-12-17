@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "page": "https://www.facebook.com/profile.php?id=61595710154104",
  "posts": [
   {
@@ -7,7 +7,7 @@
    "pht": "12:00",
    "label": "오늘의 TOP 5 (카드 이미지와 함께)",
    "card": true,
-   "text": "🔥 Today's Top 5 K-Clips (Dec 17)\n\n1. Hyung is 200cm, you know\n2. [Early Release] K-Choreo 8K TWS Fancam '연애의 조건' (TWS Choreo…\n3. You're under arrest\n4. Can't do RUDE🥺\n5. You two are the same age???😮 | KBS 261214 Broadcast\n\nAlin ang fave mo? Comment below! 👇\n\n#KPop #KDrama #Kreelz",
+   "text": "🔥 Today's Top 5 K-Clips (Dec 18)\n\n1. Hyung is 200cm, you know\n2. [Early Release] K-Choreo 8K TWS Fancam '연애의 조건' (TWS Choreo…\n3. Ordinary part-timers dancing to 'NEON' lol\n4. You're under arrest\n5. Stray Kids \"Irreplaceable\" M/V\n\nAlin ang fave mo? Comment below! 👇\n\n#KPop #KDrama #Kreelz",
    "comment": "Panoorin lahat dito 👉 https://kreelz.com/k/today/"
   },
   {
@@ -20,57 +20,57 @@
   {
    "kst": "21:00",
    "pht": "20:00",
-   "label": "메인 글: ILLIT",
-   "text": "🚨 ILLIT is trending today!\n\nLatest: “You're under arrest”\n\nAll the newest ILLIT shorts & videos in one place — updated in real time 🇰🇷\nLink sa comments 👇\n\n#ILLIT #KPop #Kreelz",
-   "comment": "Watch here 👉 https://kreelz.com/k/illit/"
+   "label": "메인 글: CORTIS",
+   "text": "🚨 CORTIS is trending today!\n\nLatest: “Hyung is 200cm, you know”\n\nAll the newest CORTIS shorts & videos in one place — updated in real time 🇰🇷\nLink sa comments 👇\n\n#CORTIS #KPop #Kreelz",
+   "comment": "Watch here 👉 https://kreelz.com/k/cortis/"
   },
   {
    "kst": "22:30",
    "pht": "21:30",
    "label": "질문 글 (링크 없음)",
-   "text": "Kung pupunta ka sa Korea, ano ang unang kakainin mo? 🍜🇰🇷\n\n#KFood #Korea"
+   "text": "Top 3 K-pop songs mo this week? 🎧\nShare mo sa comments! 👇\n\n#KPop #Kreelz"
   }
  ],
  "card": {
   "title": "TODAY'S TOP 5 K-CLIPS",
-  "date": "Dec 17",
+  "date": "Dec 18",
   "rows": [
    {
     "t": "Hyung is 200cm, you know",
     "ch": "CORTIS",
-    "v": 4395787
+    "v": 4611269
    },
    {
     "t": "[Early Release] K-Choreo 8K TWS Fancam '연애의 조건' (TWS Choreography) MU…",
     "ch": "KBS Kpop",
-    "v": 3259399
+    "v": 4422161
+   },
+   {
+    "t": "Ordinary part-timers dancing to 'NEON' lol",
+    "ch": "플러티 [FLIRTY]",
+    "v": 3353257
    },
    {
     "t": "You're under arrest",
     "ch": "ILLIT",
-    "v": 2675495
+    "v": 3070137
    },
    {
-    "t": "Can't do RUDE🥺",
-    "ch": "Hearts2Hearts",
-    "v": 2081081
-   },
-   {
-    "t": "You two are the same age???😮 | KBS 261214 Broadcast",
-    "ch": "KBS 한국방송",
-    "v": 1887265
+    "t": "Stray Kids \"Irreplaceable\" M/V",
+    "ch": "JYP Entertainment",
+    "v": 2840429
    }
   ],
   "url": "kreelz.com/k/today"
  },
  "group": {
   "label": "팬 그룹용 (관리자 허락받은 그룹에만, 그룹당 주 1~2회)",
-  "text": "Hi K-fam! 👋 We made a free site that collects the latest K-pop & K-drama shorts in one place, updated in real time — no sign-up.\n\nHere's today's ILLIT page: https://kreelz.com/k/illit/\n\nFeedback welcome! 💜"
+  "text": "Hi K-fam! 👋 We made a free site that collects the latest K-pop & K-drama shorts in one place, updated in real time — no sign-up.\n\nHere's today's CORTIS page: https://kreelz.com/k/cortis/\n\nFeedback welcome! 💜"
  },
  "groupId": {
   "label": "인도네시아 그룹용 (Bahasa Indonesia)",
-  "text": "Halo K-fam! 👋 Kami bikin situs gratis yang ngumpulin shorts & video K-pop dan K-drama terbaru di satu tempat, update secara real-time — tanpa daftar, bisa pilih Bahasa Indonesia.\n\nHalaman ILLIT hari ini: https://kreelz.com/k/illit/\n\nMasukan kalian sangat berarti! 💜"
+  "text": "Halo K-fam! 👋 Kami bikin situs gratis yang ngumpulin shorts & video K-pop dan K-drama terbaru di satu tempat, update secara real-time — tanpa daftar, bisa pilih Bahasa Indonesia.\n\nHalaman CORTIS hari ini: https://kreelz.com/k/cortis/\n\nMasukan kalian sangat berarti! 💜"
  },
- "artist": "ILLIT",
+ "artist": "CORTIS",
  "actor": "Park Bo-gum"
 }
