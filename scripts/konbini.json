@@ -1098,6 +1098,20 @@
    "queries": [],
    "_note": "David 2026-12-15: ILLIT Wonhee (and Iroha) on Japanese variety shows went down well — Wonhee playing games with / flustering a Japanese comedian. Easy to find in Japan, so English (global) edition only: All shorts places 3, 7, 10, 13 via live.js spot_en until 12/31, each with an English note under the player (data/vnotes.json). YouTube search quota ran out that morning after 2 searches; Iroha's 30-second dance clip not identified yet.",
    "done": true
+  },
+  {
+   "name": "illit_jp_live_camerawork",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-12-17",
+   "search_until": "2026-12-24",
+   "until": "2026-12-24",
+   "ids": [
+    "RTLTmjA9f04"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-18: ILLIT camerawork on a Japanese live broadcast (NatInSep short, ~500K views). Japanese broadcast, so global edition only (live.js en_only), All shorts place 18 until 12/24.",
+   "done": true
   }
  ]
 }
