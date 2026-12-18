@@ -34,6 +34,8 @@ let budget = +(process.env.KF_SEARCHES || 5);
 // "hot" groups (a viral moment David points at, e.g. a new MV): every night until their end date, before the rotation,
 // all their queries, newest-first window from their start date; they don't count against KF_SEARCHES
 const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);   // KST
+// clips David sent go in first, so they still come in when the search quota runs out mid-loop (2026-12-18)
+for (const g of groups) if (g.topic === "hot" && !((g.search_until || g.until) && today > (g.search_until || g.until))) for (const id of g.ids || []) if (!found.has(id)) found.set(id, g);
 try { for (const g of groups) { if (g.topic !== "hot" || ((g.search_until || g.until) && today > (g.search_until || g.until))) continue;   // search_until: stop searching earlier than the pin ends
   // rotate: a standing search (e.g. idols' commute fancams) takes per_night of its queries a night, in turn
   const Q = g.queries || [], N = CHECK ? 2 : g.per_night || 6, off = g.rotate ? (Math.floor(Date.parse(today) / DAY) * N) % Math.max(1, Q.length) : 0;
