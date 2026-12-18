@@ -1,35 +1,35 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "updated": "2026-12-15T05:00:28.015Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UC2zjne2yjqx1fZ19ixdsN5A",
-    "UCtvnZga6nQyHc_x9_GRWxlA",
-    "UCvqf_bMKPn-gp9VIxMhp1Lg"
+    "UClGyxzSGvnO9TJQuRdb8BoQ",
+    "UCpvHStC12poyt9raVxHj9wA",
+    "UCceiSMgfDTORoS3o_EtauBQ"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-18）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-19）",
     "rows": [
-     "1. ILLITのウィニーとイロハの可愛い映像\n   ILLITのウィニーとイロハが登場する可愛らしい動画です。二人の魅力を見たいファンにおすすめです。",
-     "2. Stray Kids「Irreplaceable」MV\n   Stray Kidsの新曲「Irreplaceable」のミュージックビデオです。アルバム『SKZ-REPLAY 2026 Pt.2』に収録されています。",
-     "3. CORTISの「@내친구들」動画\n   CORTISが出演する「@내친구들」の動画です。メンバーの素顔を楽しみたいファンにおすすめです。",
-     "4. TWS「連愛の条件」8K直カム先公開\n   TWSの「連愛の条件」のパフォーマンス映像を8Kで先行公開した動画です。2026ミュージックバンク・グローバルフェスティバルin Japanの舞台です。",
-     "5. 天才子役ミンジャ「ゆっくり強烈に」場面\n   Netflixドラマ『ゆっくり、強烈に』の場面で、子役ミンジャの演技が見どころです。ナ・ムニ先生の指導も印象的な映像です。",
-     "6. Hearts2Hearts ユンアのバリ島VLOG\n   Hearts2Heartsのメンバーカルメンがバリ島で過ごす様子を収めたVLOGです。乗馬や伝統衣装体験、サファリツアーなどが登場します。",
-     "7. ドラマ『神の玉』第5話先行公開\n   JTBCの土日ドラマ『神の玉』第5話の先行公開映像です。大竹林で蒙古軍と護送隊が激突する場面が描かれます。",
-     "8. 映画『チョン家』メイン予告編\n   リュ・スンリョンとパク・ヘジュンが主演する映画『チョン家』のメイン予告編です。30年ぶりに手を組む兄弟が描かれます。",
-     "9. 『李好善相談所』家族の対立を扱う回\n   心理相談家イ・ホソンが家族間の対立を扱う『李好善相談所』の映像です。9年間育てた息子が方向を失った家庭の話です。",
-     "10. 『大脱出：都市怪談』第5話クリップ\n   TVINGのオリジナル番組『大脱出：都市怪談』第5話の場面です。夜になると動き出す学校の絵が登場します。"
+     "1. 弟の前では可愛いウォニ 〜ILLIT\n   ILLITのウォニが弟のような末っ子メンバーに見せる可愛い姿を集めた動画。",
+     "2. Stray Kids「Irreplaceable」MV\n   Stray Kidsの新曲「Irreplaceable」のミュージックビデオ。『SKZ-REPLAY 2026 Pt.2』収録曲。",
+     "3. CORTIS「@내친구들」\n   CORTISのメンバーが自分の友達について語る動画。ファン向けのコンテンツ。",
+     "4. 天才子役ミンジャ！『ゆっくり、強烈に』\n   Netflixドラマ『ゆっくり、強烈に』の場面で、子役ミンジャの演技とナ・ムンヒ先生の指導が見どころ。",
+     "5. ILLIT「体鎮めのクセ」TBS CDTV\n   ILLITがTBS『CDTVライブ！ライブ！』で「You’re Under Arrest」を披露した舞台映像。",
+     "6. HearTs2HearTs カルメンのバリ島VLOG\n   カルメンがバリ島で乗馬や伝統衣装、サファリツアーなどを楽しむ旅行VLOG。",
+     "7. 車勝元『退役要員管理チーム』予告\n   tvNドラマ『退役要員管理チーム』の予告映像。引退したブラック要員を管理する男たちの物語。",
+     "8. 映画『王を探して』ティーザー予告\n   ユ・ジェミョン・クーカン主演の映画『王を探して』のティーザー予告。2027年2月公開予定。",
+     "9. 息子の反抗に窓まで封鎖する母『イ・ホソン相談所』\n   tvN STORYの番組『イ・ホソン相談所』より、息子の方黄に悩む母親の家族問題を扱う場面。",
+     "10. パク・ソジュン『帰り道』ミスタートロット4\n   『ミスタートロット4』第1話でパク・ソジュンが披露した「돌고 돌아 가는 길」のステージ。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-18）\n\n1. ILLITのウィニーとイロハの可愛い映像\n   ILLITのウィニーとイロハが登場する可愛らしい動画です。二人の魅力を見たいファンにおすすめです。\n2. Stray Kids「Irreplaceable」MV\n   Stray Kidsの新曲「Irreplaceable」のミュージックビデオです。アルバム『SKZ-REPLAY 2026 Pt.2』に収録されています。\n3. CORTISの「@내친구들」動画\n   CORTISが出演する「@내친구들」の動画です。メンバーの素顔を楽しみたいファンにおすすめです。\n4. TWS「連愛の条件」8K直カム先公開\n   TWSの「連愛の条件」のパフォーマンス映像を8Kで先行公開した動画です。2026ミュージックバンク・グローバルフェスティバルin Japanの舞台です。\n5. 天才子役ミンジャ「ゆっくり強烈に」場面\n   Netflixドラマ『ゆっくり、強烈に』の場面で、子役ミンジャの演技が見どころです。ナ・ムニ先生の指導も印象的な映像です。\n6. Hearts2Hearts ユンアのバリ島VLOG\n   Hearts2Heartsのメンバーカルメンがバリ島で過ごす様子を収めたVLOGです。乗馬や伝統衣装体験、サファリツアーなどが登場します。\n7. ドラマ『神の玉』第5話先行公開\n   JTBCの土日ドラマ『神の玉』第5話の先行公開映像です。大竹林で蒙古軍と護送隊が激突する場面が描かれます。\n8. 映画『チョン家』メイン予告編\n   リュ・スンリョンとパク・ヘジュンが主演する映画『チョン家』のメイン予告編です。30年ぶりに手を組む兄弟が描かれます。\n9. 『李好善相談所』家族の対立を扱う回\n   心理相談家イ・ホソンが家族間の対立を扱う『李好善相談所』の映像です。9年間育てた息子が方向を失った家庭の話です。\n10. 『大脱出：都市怪談』第5話クリップ\n   TVINGのオリジナル番組『大脱出：都市怪談』第5話の場面です。夜になると動き出す学校の絵が登場します。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-19）\n\n1. 弟の前では可愛いウォニ 〜ILLIT\n   ILLITのウォニが弟のような末っ子メンバーに見せる可愛い姿を集めた動画。\n2. Stray Kids「Irreplaceable」MV\n   Stray Kidsの新曲「Irreplaceable」のミュージックビデオ。『SKZ-REPLAY 2026 Pt.2』収録曲。\n3. CORTIS「@내친구들」\n   CORTISのメンバーが自分の友達について語る動画。ファン向けのコンテンツ。\n4. 天才子役ミンジャ！『ゆっくり、強烈に』\n   Netflixドラマ『ゆっくり、強烈に』の場面で、子役ミンジャの演技とナ・ムンヒ先生の指導が見どころ。\n5. ILLIT「体鎮めのクセ」TBS CDTV\n   ILLITがTBS『CDTVライブ！ライブ！』で「You’re Under Arrest」を披露した舞台映像。\n6. HearTs2HearTs カルメンのバリ島VLOG\n   カルメンがバリ島で乗馬や伝統衣装、サファリツアーなどを楽しむ旅行VLOG。\n7. 車勝元『退役要員管理チーム』予告\n   tvNドラマ『退役要員管理チーム』の予告映像。引退したブラック要員を管理する男たちの物語。\n8. 映画『王を探して』ティーザー予告\n   ユ・ジェミョン・クーカン主演の映画『王を探して』のティーザー予告。2027年2月公開予定。\n9. 息子の反抗に窓まで封鎖する母『イ・ホソン相談所』\n   tvN STORYの番組『イ・ホソン相談所』より、息子の方黄に悩む母親の家族問題を扱う場面。\n10. パク・ソジュン『帰り道』ミスタートロット4\n   『ミスタートロット4』第1話でパク・ソジュンが披露した「돌고 돌아 가는 길」のステージ。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-12-18)",
+    "title": "🔥 Top 10 clips Korea is watching today (2026-12-19)",
     "rows": [
-     "1. Stray Kids \"Irreplaceable\" M/V\n   The music video for Stray Kids' song \"Irreplaceable\" from the album \"SKZ-REPLAY 2026 Pt.2\".",
-     "2. CORTIS \"@내친구들\" video\n   A video from CORTIS titled \"@내친구들\". Fans who enjoy seeing the members' everyday side will like it.",
-     "3. TWS \"연애의 조건\" 8K fancam preview, Music Bank Japan\n   An early preview of TWS performing \"연애의 조건\" in 8K, from the 2026 Music Bank Global Festival in Japan. Fans can see the choreography up close.",
-     "4. Child actor Min-ja's scene from \"Slowly, Intensely\"\n   A scene from the Netflix Korea drama \"Slowly, Intensely\" showing child actor Min-ja's performance, with veteran actress Na Moon-hee's guidance.",
-     "5. Hearts2Hearts Carmen's Bali VLOG: horseback riding, safari and more\n   A vlog of Hearts2Hearts member Carmen in Bali, with horseback riding, traditional clothing, a home-cooked meal and a safari tour. Fans can enjoy her holiday.",
-     "6. \"The Jade of the Gods\" Ep.5 preview: battle in the bamboo forest\n   An early preview of Episode 5 of the JTBC weekend drama \"The Jade of the Gods\", showing an escort team clashing with Mongol troops in a bamboo forest.",
-     "7. \"Jeong Family\" main trailer\n   The main trailer for the film \"Jeong Family\", starring Ryu Seung-ryong and Park Hae-joon as brothers who team up after thirty years. It opens January 13, 2027.",
-     "8. \"Lee Ho-seon's Counseling Office\": a mother restricts her son\n   A clip from the counseling show \"Lee Ho-seon's Counseling Office\" in which a mother who raised her son for nine years locks his windows to control him after he struggles.",
-     "9. \"The Great Escape: Urban Legends\" Ep.5 clip: the moving painting\n   A clip from Episode 5 of the TVING original \"The Great Escape: Urban Legends\", in which a painting at a school seems to move whenever the lights go out.",
-     "10. \"Just Makeup\" Season 2: the hairstyling secrets\n   A clip from Coupang Play's \"Just Makeup\" Season 2 revealing hairstyling tricks from skilled stylists, showing how small details shape the final look."
+     "1. Stray Kids \"Irreplaceable\" Official M/V\n   The official music video for Stray Kids' \"Irreplaceable\", a track from \"SKZ-REPLAY 2026 Pt.2\".",
+     "2. CORTIS – \"@My Friends\"\n   A CORTIS video featuring the group talking about their friends, shared on their official channel.",
+     "3. Child Actor Min-ja's Brilliant Acting – Slow & Steady\n   A scene from Netflix's \"Slow & Steady\" showing young actor Min-ja's performance and veteran actress Na Moon-hee guiding her.",
+     "4. ILLIT \"You're Under Arrest\" on TBS CDTV Live\n   ILLIT performs \"You're Under Arrest\" on the Japanese TBS show \"CDTV Live! Live!\", broadcast November 30, 2026.",
+     "5. Carmen's Bali Vlog – Riding, Safari & Night Swims\n   Hearts2Hearts member Carmen's holiday vlog from Bali, covering horse riding, traditional dress, home-style meals, a safari tour and nightly swims.",
+     "6. Cha Seung-won in \"Retired Personnel Management\"\n   A promo clip from the tvN drama \"Retired Personnel Management\", in which Cha Seung-won plays a man managing retired agents, premiering January 4.",
+     "7. \"Searching for the King\" Teaser Trailer\n   The teaser trailer for the film \"Searching for the King\", starring Koo Kyo-hwan and Yoo Jae-myung, releasing in theaters February 2027.",
+     "8. Mother Locks Windows Over Son's Rebellion – Lee Ho-seon's Counseling\n   A segment from tvN STORY's \"Lee Ho-seon's Counseling Center\" in which a mother, frustrated after nine years of sacrifice, restricts her rebellious son by even sealing the windows.",
+     "9. Park Seo-jun's \"Winding Road\" – Mr. Trot 4 Ep.1\n   Park Seo-jun performs \"Winding Road\" in Episode 1 of TV Chosun's \"Mr. Trot 4\", a trot audition show hosted by Kim Sung-joo.",
+     "10. Uhm Ji-won's 48-Year-Old Beauty Routine\n   Actress Uhm Ji-won shares her beauty routine at 48, including morning stretches, homemade salt tea, gua sha massage and a collection of beauty tools."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-12-18)\n\n1. Stray Kids \"Irreplaceable\" M/V\n   The music video for Stray Kids' song \"Irreplaceable\" from the album \"SKZ-REPLAY 2026 Pt.2\".\n2. CORTIS \"@내친구들\" video\n   A video from CORTIS titled \"@내친구들\". Fans who enjoy seeing the members' everyday side will like it.\n3. TWS \"연애의 조건\" 8K fancam preview, Music Bank Japan\n   An early preview of TWS performing \"연애의 조건\" in 8K, from the 2026 Music Bank Global Festival in Japan. Fans can see the choreography up close.\n4. Child actor Min-ja's scene from \"Slowly, Intensely\"\n   A scene from the Netflix Korea drama \"Slowly, Intensely\" showing child actor Min-ja's performance, with veteran actress Na Moon-hee's guidance.\n5. Hearts2Hearts Carmen's Bali VLOG: horseback riding, safari and more\n   A vlog of Hearts2Hearts member Carmen in Bali, with horseback riding, traditional clothing, a home-cooked meal and a safari tour. Fans can enjoy her holiday.\n6. \"The Jade of the Gods\" Ep.5 preview: battle in the bamboo forest\n   An early preview of Episode 5 of the JTBC weekend drama \"The Jade of the Gods\", showing an escort team clashing with Mongol troops in a bamboo forest.\n7. \"Jeong Family\" main trailer\n   The main trailer for the film \"Jeong Family\", starring Ryu Seung-ryong and Park Hae-joon as brothers who team up after thirty years. It opens January 13, 2027.\n8. \"Lee Ho-seon's Counseling Office\": a mother restricts her son\n   A clip from the counseling show \"Lee Ho-seon's Counseling Office\" in which a mother who raised her son for nine years locks his windows to control him after he struggles.\n9. \"The Great Escape: Urban Legends\" Ep.5 clip: the moving painting\n   A clip from Episode 5 of the TVING original \"The Great Escape: Urban Legends\", in which a painting at a school seems to move whenever the lights go out.\n10. \"Just Makeup\" Season 2: the hairstyling secrets\n   A clip from Coupang Play's \"Just Makeup\" Season 2 revealing hairstyling tricks from skilled stylists, showing how small details shape the final look.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2026-12-19)\n\n1. Stray Kids \"Irreplaceable\" Official M/V\n   The official music video for Stray Kids' \"Irreplaceable\", a track from \"SKZ-REPLAY 2026 Pt.2\".\n2. CORTIS – \"@My Friends\"\n   A CORTIS video featuring the group talking about their friends, shared on their official channel.\n3. Child Actor Min-ja's Brilliant Acting – Slow & Steady\n   A scene from Netflix's \"Slow & Steady\" showing young actor Min-ja's performance and veteran actress Na Moon-hee guiding her.\n4. ILLIT \"You're Under Arrest\" on TBS CDTV Live\n   ILLIT performs \"You're Under Arrest\" on the Japanese TBS show \"CDTV Live! Live!\", broadcast November 30, 2026.\n5. Carmen's Bali Vlog – Riding, Safari & Night Swims\n   Hearts2Hearts member Carmen's holiday vlog from Bali, covering horse riding, traditional dress, home-style meals, a safari tour and nightly swims.\n6. Cha Seung-won in \"Retired Personnel Management\"\n   A promo clip from the tvN drama \"Retired Personnel Management\", in which Cha Seung-won plays a man managing retired agents, premiering January 4.\n7. \"Searching for the King\" Teaser Trailer\n   The teaser trailer for the film \"Searching for the King\", starring Koo Kyo-hwan and Yoo Jae-myung, releasing in theaters February 2027.\n8. Mother Locks Windows Over Son's Rebellion – Lee Ho-seon's Counseling\n   A segment from tvN STORY's \"Lee Ho-seon's Counseling Center\" in which a mother, frustrated after nine years of sacrifice, restricts her rebellious son by even sealing the windows.\n9. Park Seo-jun's \"Winding Road\" – Mr. Trot 4 Ep.1\n   Park Seo-jun performs \"Winding Road\" in Episode 1 of TV Chosun's \"Mr. Trot 4\", a trot audition show hosted by Kim Sung-joo.\n10. Uhm Ji-won's 48-Year-Old Beauty Routine\n   Actress Uhm Ji-won shares her beauty routine at 48, including morning stretches, homemade salt tea, gua sha massage and a collection of beauty tools.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-18)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-19)",
     "rows": [
-     "1. Stray Kids \"Irreplaceable\" M/V",
-     "2. CORTIS \"@내친구들\" video",
-     "3. TWS \"연애의 조건\" 8K fancam preview, Music Bank Japan",
-     "4. Child actor Min-ja's scene from \"Slowly, Intensely\"",
-     "5. Hearts2Hearts Carmen's Bali VLOG: horseback riding, safari and more",
-     "6. \"The Jade of the Gods\" Ep.5 preview: battle in the bamboo forest",
-     "7. \"Jeong Family\" main trailer",
-     "8. \"Lee Ho-seon's Counseling Office\": a mother restricts her son",
-     "9. \"The Great Escape: Urban Legends\" Ep.5 clip: the moving painting",
-     "10. \"Just Makeup\" Season 2: the hairstyling secrets"
+     "1. Stray Kids \"Irreplaceable\" Official M/V",
+     "2. CORTIS – \"@My Friends\"",
+     "3. Child Actor Min-ja's Brilliant Acting – Slow & Steady",
+     "4. ILLIT \"You're Under Arrest\" on TBS CDTV Live",
+     "5. Carmen's Bali Vlog – Riding, Safari & Night Swims",
+     "6. Cha Seung-won in \"Retired Personnel Management\"",
+     "7. \"Searching for the King\" Teaser Trailer",
+     "8. Mother Locks Windows Over Son's Rebellion – Lee Ho-seon's Counseling",
+     "9. Park Seo-jun's \"Winding Road\" – Mr. Trot 4 Ep.1",
+     "10. Uhm Ji-won's 48-Year-Old Beauty Routine"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-18)\n\n1. Stray Kids \"Irreplaceable\" M/V\n2. CORTIS \"@내친구들\" video\n3. TWS \"연애의 조건\" 8K fancam preview, Music Bank Japan\n4. Child actor Min-ja's scene from \"Slowly, Intensely\"\n5. Hearts2Hearts Carmen's Bali VLOG: horseback riding, safari and more\n6. \"The Jade of the Gods\" Ep.5 preview: battle in the bamboo forest\n7. \"Jeong Family\" main trailer\n8. \"Lee Ho-seon's Counseling Office\": a mother restricts her son\n9. \"The Great Escape: Urban Legends\" Ep.5 clip: the moving painting\n10. \"Just Makeup\" Season 2: the hairstyling secrets\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-19)\n\n1. Stray Kids \"Irreplaceable\" Official M/V\n2. CORTIS – \"@My Friends\"\n3. Child Actor Min-ja's Brilliant Acting – Slow & Steady\n4. ILLIT \"You're Under Arrest\" on TBS CDTV Live\n5. Carmen's Bali Vlog – Riding, Safari & Night Swims\n6. Cha Seung-won in \"Retired Personnel Management\"\n7. \"Searching for the King\" Teaser Trailer\n8. Mother Locks Windows Over Son's Rebellion – Lee Ho-seon's Counseling\n9. Park Seo-jun's \"Winding Road\" – Mr. Trot 4 Ep.1\n10. Uhm Ji-won's 48-Year-Old Beauty Routine\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }
