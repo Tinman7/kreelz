@@ -295,7 +295,8 @@ jobs:
             fi
             GIT_EDITOR=true git rebase --continue
           fi
-          git push || { git push -f origin HEAD:refs/heads/night-${{ steps.day.outputs.build }} || true; exit 1; }   # a failed publish keeps the night's work on a branch to recover from
+          # 12/19 GitHub answered the publish push with a one-off 500 and the night's work stayed on a branch: try the push 3 times (per David 2026-12-15)
+          git push || { sleep 20; git push; } || { sleep 40; git push; } || { git push -f origin HEAD:refs/heads/night-${{ steps.day.outputs.build }} || true; exit 1; }   # a failed publish keeps the night's work on a branch to recover from
           gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
           echo "published at $(TZ=Asia/Seoul date '+%F %T') KST"
 
