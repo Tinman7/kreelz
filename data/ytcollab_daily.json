@@ -1,35 +1,35 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "updated": "2026-12-15T05:00:28.015Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UClGyxzSGvnO9TJQuRdb8BoQ",
-    "UCpvHStC12poyt9raVxHj9wA",
-    "UCceiSMgfDTORoS3o_EtauBQ"
+    "UCrtYlbn-TGroDDWYvjNlHHw",
+    "UCFZWYAHcqgd7TEJksEcx5xQ",
+    "UCOPUA2-WHiLDh-boTjwrFWw"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-19）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-20）",
     "rows": [
-     "1. 弟の前では可愛いウォニ 〜ILLIT\n   ILLITのウォニが弟のような末っ子メンバーに見せる可愛い姿を集めた動画。",
-     "2. Stray Kids「Irreplaceable」MV\n   Stray Kidsの新曲「Irreplaceable」のミュージックビデオ。『SKZ-REPLAY 2026 Pt.2』収録曲。",
-     "3. CORTIS「@내친구들」\n   CORTISのメンバーが自分の友達について語る動画。ファン向けのコンテンツ。",
-     "4. 天才子役ミンジャ！『ゆっくり、強烈に』\n   Netflixドラマ『ゆっくり、強烈に』の場面で、子役ミンジャの演技とナ・ムンヒ先生の指導が見どころ。",
-     "5. ILLIT「体鎮めのクセ」TBS CDTV\n   ILLITがTBS『CDTVライブ！ライブ！』で「You’re Under Arrest」を披露した舞台映像。",
-     "6. HearTs2HearTs カルメンのバリ島VLOG\n   カルメンがバリ島で乗馬や伝統衣装、サファリツアーなどを楽しむ旅行VLOG。",
-     "7. 車勝元『退役要員管理チーム』予告\n   tvNドラマ『退役要員管理チーム』の予告映像。引退したブラック要員を管理する男たちの物語。",
-     "8. 映画『王を探して』ティーザー予告\n   ユ・ジェミョン・クーカン主演の映画『王を探して』のティーザー予告。2027年2月公開予定。",
-     "9. 息子の反抗に窓まで封鎖する母『イ・ホソン相談所』\n   tvN STORYの番組『イ・ホソン相談所』より、息子の方黄に悩む母親の家族問題を扱う場面。",
-     "10. パク・ソジュン『帰り道』ミスタートロット4\n   『ミスタートロット4』第1話でパク・ソジュンが披露した「돌고 돌아 가는 길」のステージ。"
+     "1. ホイッスルダンス🔥 ILLIT・ウォニ&モカ\n   ILLITのウォニとモカが踊る「That damn whistle」のダンスチャレンジ動画。ILLITのダンスを楽しみたいファン向けです。",
+     "2. Stray Kids「Irreplaceable」MV\n   Stray Kidsのアルバム『SKZ-REPLAY 2026 Pt.2』収録曲「Irreplaceable」のミュージックビデオ公式版です。",
+     "3. CORTIS「mission: reach the hat」\n   CORTISが帽子に手を伸ばすミッションに挑む短い動画です。メンバーの楽しい姿を見たいファン向けです。",
+     "4. イ・ソジン、ハン・ジミンに優しい先輩ぶり\n   tvN STORY『そのへんの友達』の一場面。ハン・ジミンへのイ・ソジンの気遣いが見どころです。",
+     "5. BABYMONSTER ワールドツアー「춤(CHOOM)」\n   BABYMONSTERの2026-27ワールドツアー『춤(CHOOM)』のスポット映像第2弾です。ツアーの雰囲気を先取りできます。",
+     "6. キム・ヘユン、チャン・ナラ仕込みの痛快な証拠集め\n   SBS金土ドラマ『グッドパートナー2』の場面です。キム・ヘユンが弁護士として証拠を集め、痛快に立ち回るシーンです。",
+     "7. 『グッドパートナー2』 9話 キム・ソクフンの裏の顔\n   『グッドパートナー2』第9話から、キム・ソクフンの二面性が見える場面を公開したクリップです。",
+     "8. ソン・シギョン「食べるはずなのに」を訪ねる\n   ソン・シギョンが、ウルチロの鶏スープ店「黄平家の鶏コムタン」を訪れる『食べるはずなのに』の回です。",
+     "9. 『大脱出：都市怪談』第5話 壁の絵が動く？\n   TVING完全オリジナル『大脱出：都市怪談』第5話のクリップです。電気が消えるたびに動く絵が登場する場面です。",
+     "10. クリスマスに『ラブ・アクチュアリー』を観る理由\n   キム・アヨン理事とキム・テユンが『ラブ・アクチュアリー』の魅力や好きなカップルについて語るトーク映像です。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-19）\n\n1. 弟の前では可愛いウォニ 〜ILLIT\n   ILLITのウォニが弟のような末っ子メンバーに見せる可愛い姿を集めた動画。\n2. Stray Kids「Irreplaceable」MV\n   Stray Kidsの新曲「Irreplaceable」のミュージックビデオ。『SKZ-REPLAY 2026 Pt.2』収録曲。\n3. CORTIS「@내친구들」\n   CORTISのメンバーが自分の友達について語る動画。ファン向けのコンテンツ。\n4. 天才子役ミンジャ！『ゆっくり、強烈に』\n   Netflixドラマ『ゆっくり、強烈に』の場面で、子役ミンジャの演技とナ・ムンヒ先生の指導が見どころ。\n5. ILLIT「体鎮めのクセ」TBS CDTV\n   ILLITがTBS『CDTVライブ！ライブ！』で「You’re Under Arrest」を披露した舞台映像。\n6. HearTs2HearTs カルメンのバリ島VLOG\n   カルメンがバリ島で乗馬や伝統衣装、サファリツアーなどを楽しむ旅行VLOG。\n7. 車勝元『退役要員管理チーム』予告\n   tvNドラマ『退役要員管理チーム』の予告映像。引退したブラック要員を管理する男たちの物語。\n8. 映画『王を探して』ティーザー予告\n   ユ・ジェミョン・クーカン主演の映画『王を探して』のティーザー予告。2027年2月公開予定。\n9. 息子の反抗に窓まで封鎖する母『イ・ホソン相談所』\n   tvN STORYの番組『イ・ホソン相談所』より、息子の方黄に悩む母親の家族問題を扱う場面。\n10. パク・ソジュン『帰り道』ミスタートロット4\n   『ミスタートロット4』第1話でパク・ソジュンが披露した「돌고 돌아 가는 길」のステージ。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-20）\n\n1. ホイッスルダンス🔥 ILLIT・ウォニ&モカ\n   ILLITのウォニとモカが踊る「That damn whistle」のダンスチャレンジ動画。ILLITのダンスを楽しみたいファン向けです。\n2. Stray Kids「Irreplaceable」MV\n   Stray Kidsのアルバム『SKZ-REPLAY 2026 Pt.2』収録曲「Irreplaceable」のミュージックビデオ公式版です。\n3. CORTIS「mission: reach the hat」\n   CORTISが帽子に手を伸ばすミッションに挑む短い動画です。メンバーの楽しい姿を見たいファン向けです。\n4. イ・ソジン、ハン・ジミンに優しい先輩ぶり\n   tvN STORY『そのへんの友達』の一場面。ハン・ジミンへのイ・ソジンの気遣いが見どころです。\n5. BABYMONSTER ワールドツアー「춤(CHOOM)」\n   BABYMONSTERの2026-27ワールドツアー『춤(CHOOM)』のスポット映像第2弾です。ツアーの雰囲気を先取りできます。\n6. キム・ヘユン、チャン・ナラ仕込みの痛快な証拠集め\n   SBS金土ドラマ『グッドパートナー2』の場面です。キム・ヘユンが弁護士として証拠を集め、痛快に立ち回るシーンです。\n7. 『グッドパートナー2』 9話 キム・ソクフンの裏の顔\n   『グッドパートナー2』第9話から、キム・ソクフンの二面性が見える場面を公開したクリップです。\n8. ソン・シギョン「食べるはずなのに」を訪ねる\n   ソン・シギョンが、ウルチロの鶏スープ店「黄平家の鶏コムタン」を訪れる『食べるはずなのに』の回です。\n9. 『大脱出：都市怪談』第5話 壁の絵が動く？\n   TVING完全オリジナル『大脱出：都市怪談』第5話のクリップです。電気が消えるたびに動く絵が登場する場面です。\n10. クリスマスに『ラブ・アクチュアリー』を観る理由\n   キム・アヨン理事とキム・テユンが『ラブ・アクチュアリー』の魅力や好きなカップルについて語るトーク映像です。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-12-19)",
+    "title": "🔥 Top 10 clips Korea is watching today (2026-12-20)",
     "rows": [
-     "1. Stray Kids \"Irreplaceable\" Official M/V\n   The official music video for Stray Kids' \"Irreplaceable\", a track from \"SKZ-REPLAY 2026 Pt.2\".",
-     "2. CORTIS – \"@My Friends\"\n   A CORTIS video featuring the group talking about their friends, shared on their official channel.",
-     "3. Child Actor Min-ja's Brilliant Acting – Slow & Steady\n   A scene from Netflix's \"Slow & Steady\" showing young actor Min-ja's performance and veteran actress Na Moon-hee guiding her.",
-     "4. ILLIT \"You're Under Arrest\" on TBS CDTV Live\n   ILLIT performs \"You're Under Arrest\" on the Japanese TBS show \"CDTV Live! Live!\", broadcast November 30, 2026.",
-     "5. Carmen's Bali Vlog – Riding, Safari & Night Swims\n   Hearts2Hearts member Carmen's holiday vlog from Bali, covering horse riding, traditional dress, home-style meals, a safari tour and nightly swims.",
-     "6. Cha Seung-won in \"Retired Personnel Management\"\n   A promo clip from the tvN drama \"Retired Personnel Management\", in which Cha Seung-won plays a man managing retired agents, premiering January 4.",
-     "7. \"Searching for the King\" Teaser Trailer\n   The teaser trailer for the film \"Searching for the King\", starring Koo Kyo-hwan and Yoo Jae-myung, releasing in theaters February 2027.",
-     "8. Mother Locks Windows Over Son's Rebellion – Lee Ho-seon's Counseling\n   A segment from tvN STORY's \"Lee Ho-seon's Counseling Center\" in which a mother, frustrated after nine years of sacrifice, restricts her rebellious son by even sealing the windows.",
-     "9. Park Seo-jun's \"Winding Road\" – Mr. Trot 4 Ep.1\n   Park Seo-jun performs \"Winding Road\" in Episode 1 of TV Chosun's \"Mr. Trot 4\", a trot audition show hosted by Kim Sung-joo.",
-     "10. Uhm Ji-won's 48-Year-Old Beauty Routine\n   Actress Uhm Ji-won shares her beauty routine at 48, including morning stretches, homemade salt tea, gua sha massage and a collection of beauty tools."
+     "1. Stray Kids \"Irreplaceable\" official M/V\n   The official music video for \"Irreplaceable\" from Stray Kids' album \"SKZ-REPLAY 2026 Pt.2\". Fans will want to see the new release.",
+     "2. CORTIS \"mission: reach the hat\" clip\n   A short CORTIS video of a playful \"mission: reach the hat\" challenge. Fans who enjoy the members' lighthearted side may like it.",
+     "3. Lee Seo-jin's caring side toward Han Ji-min on \"Just Human Friends\"\n   A clip from tvN STORY's variety show \"Just Human Friends\", where Lee Seo-jin shows thoughtful kindness toward Han Ji-min. Fans of the cast may enjoy it.",
+     "4. BABYMONSTER 2026-27 world tour \"CHOOM\" spot video #2\n   The second spot video for BABYMONSTER's 2026-27 world tour \"CHOOM\". Fans can preview the tour's atmosphere.",
+     "5. Kim Hye-yoon's sharp evidence-gathering in \"Good Partner 2\"\n   A scene from SBS's Friday-Saturday drama \"Good Partner 2\" where Kim Hye-yoon uses skills learned from Jang Nara to gather evidence decisively. Fans of the drama may enjoy it.",
+     "6. \"Good Partner 2\" ep. 9: Kim Seok-hoon's hidden side\n   A clip from episode 9 of \"Good Partner 2\" revealing the two-faced side of Kim Seok-hoon's character. Fans of the drama will want to see it.",
+     "7. Sung Si-kyung visits a chicken gomtang spot in Euljiro\n   Sung Si-kyung visits Hwangpyeong-jip Dak Gomtang in Euljiro, Seoul, for his food show \"Meokeulteundae\". Fans of food content may enjoy it.",
+     "8. \"The Great Escape: Urban Legends\" ep. 5 clip\n   A clip from episode 5 of TVING's original \"The Great Escape: Urban Legends\", featuring a painting that seems to move whenever the lights go out. Fans of the escape series may enjoy it.",
+     "9. Why watch \"Love Actually\" at Christmas\n   Kim Ah-young and Kim Tae-yoon talk about why \"Love Actually\" is perfect for Christmas, sharing their favorite couples and scenes. Fans of the film may enjoy the conversation.",
+     "10. Uhm Ji-won at 48 shares her beauty routine\n   Actress Uhm Ji-won shares her daily self-care routine, including morning stretches, homemade salt tea, gua sha massage, and beauty gadgets. Fans of beauty content may enjoy it."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-12-19)\n\n1. Stray Kids \"Irreplaceable\" Official M/V\n   The official music video for Stray Kids' \"Irreplaceable\", a track from \"SKZ-REPLAY 2026 Pt.2\".\n2. CORTIS – \"@My Friends\"\n   A CORTIS video featuring the group talking about their friends, shared on their official channel.\n3. Child Actor Min-ja's Brilliant Acting – Slow & Steady\n   A scene from Netflix's \"Slow & Steady\" showing young actor Min-ja's performance and veteran actress Na Moon-hee guiding her.\n4. ILLIT \"You're Under Arrest\" on TBS CDTV Live\n   ILLIT performs \"You're Under Arrest\" on the Japanese TBS show \"CDTV Live! Live!\", broadcast November 30, 2026.\n5. Carmen's Bali Vlog – Riding, Safari & Night Swims\n   Hearts2Hearts member Carmen's holiday vlog from Bali, covering horse riding, traditional dress, home-style meals, a safari tour and nightly swims.\n6. Cha Seung-won in \"Retired Personnel Management\"\n   A promo clip from the tvN drama \"Retired Personnel Management\", in which Cha Seung-won plays a man managing retired agents, premiering January 4.\n7. \"Searching for the King\" Teaser Trailer\n   The teaser trailer for the film \"Searching for the King\", starring Koo Kyo-hwan and Yoo Jae-myung, releasing in theaters February 2027.\n8. Mother Locks Windows Over Son's Rebellion – Lee Ho-seon's Counseling\n   A segment from tvN STORY's \"Lee Ho-seon's Counseling Center\" in which a mother, frustrated after nine years of sacrifice, restricts her rebellious son by even sealing the windows.\n9. Park Seo-jun's \"Winding Road\" – Mr. Trot 4 Ep.1\n   Park Seo-jun performs \"Winding Road\" in Episode 1 of TV Chosun's \"Mr. Trot 4\", a trot audition show hosted by Kim Sung-joo.\n10. Uhm Ji-won's 48-Year-Old Beauty Routine\n   Actress Uhm Ji-won shares her beauty routine at 48, including morning stretches, homemade salt tea, gua sha massage and a collection of beauty tools.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2026-12-20)\n\n1. Stray Kids \"Irreplaceable\" official M/V\n   The official music video for \"Irreplaceable\" from Stray Kids' album \"SKZ-REPLAY 2026 Pt.2\". Fans will want to see the new release.\n2. CORTIS \"mission: reach the hat\" clip\n   A short CORTIS video of a playful \"mission: reach the hat\" challenge. Fans who enjoy the members' lighthearted side may like it.\n3. Lee Seo-jin's caring side toward Han Ji-min on \"Just Human Friends\"\n   A clip from tvN STORY's variety show \"Just Human Friends\", where Lee Seo-jin shows thoughtful kindness toward Han Ji-min. Fans of the cast may enjoy it.\n4. BABYMONSTER 2026-27 world tour \"CHOOM\" spot video #2\n   The second spot video for BABYMONSTER's 2026-27 world tour \"CHOOM\". Fans can preview the tour's atmosphere.\n5. Kim Hye-yoon's sharp evidence-gathering in \"Good Partner 2\"\n   A scene from SBS's Friday-Saturday drama \"Good Partner 2\" where Kim Hye-yoon uses skills learned from Jang Nara to gather evidence decisively. Fans of the drama may enjoy it.\n6. \"Good Partner 2\" ep. 9: Kim Seok-hoon's hidden side\n   A clip from episode 9 of \"Good Partner 2\" revealing the two-faced side of Kim Seok-hoon's character. Fans of the drama will want to see it.\n7. Sung Si-kyung visits a chicken gomtang spot in Euljiro\n   Sung Si-kyung visits Hwangpyeong-jip Dak Gomtang in Euljiro, Seoul, for his food show \"Meokeulteundae\". Fans of food content may enjoy it.\n8. \"The Great Escape: Urban Legends\" ep. 5 clip\n   A clip from episode 5 of TVING's original \"The Great Escape: Urban Legends\", featuring a painting that seems to move whenever the lights go out. Fans of the escape series may enjoy it.\n9. Why watch \"Love Actually\" at Christmas\n   Kim Ah-young and Kim Tae-yoon talk about why \"Love Actually\" is perfect for Christmas, sharing their favorite couples and scenes. Fans of the film may enjoy the conversation.\n10. Uhm Ji-won at 48 shares her beauty routine\n   Actress Uhm Ji-won shares her daily self-care routine, including morning stretches, homemade salt tea, gua sha massage, and beauty gadgets. Fans of beauty content may enjoy it.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-19)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-20)",
     "rows": [
-     "1. Stray Kids \"Irreplaceable\" Official M/V",
-     "2. CORTIS – \"@My Friends\"",
-     "3. Child Actor Min-ja's Brilliant Acting – Slow & Steady",
-     "4. ILLIT \"You're Under Arrest\" on TBS CDTV Live",
-     "5. Carmen's Bali Vlog – Riding, Safari & Night Swims",
-     "6. Cha Seung-won in \"Retired Personnel Management\"",
-     "7. \"Searching for the King\" Teaser Trailer",
-     "8. Mother Locks Windows Over Son's Rebellion – Lee Ho-seon's Counseling",
-     "9. Park Seo-jun's \"Winding Road\" – Mr. Trot 4 Ep.1",
-     "10. Uhm Ji-won's 48-Year-Old Beauty Routine"
+     "1. Stray Kids \"Irreplaceable\" official M/V",
+     "2. CORTIS \"mission: reach the hat\" clip",
+     "3. Lee Seo-jin's caring side toward Han Ji-min on \"Just Human Friends\"",
+     "4. BABYMONSTER 2026-27 world tour \"CHOOM\" spot video #2",
+     "5. Kim Hye-yoon's sharp evidence-gathering in \"Good Partner 2\"",
+     "6. \"Good Partner 2\" ep. 9: Kim Seok-hoon's hidden side",
+     "7. Sung Si-kyung visits a chicken gomtang spot in Euljiro",
+     "8. \"The Great Escape: Urban Legends\" ep. 5 clip",
+     "9. Why watch \"Love Actually\" at Christmas",
+     "10. Uhm Ji-won at 48 shares her beauty routine"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-19)\n\n1. Stray Kids \"Irreplaceable\" Official M/V\n2. CORTIS – \"@My Friends\"\n3. Child Actor Min-ja's Brilliant Acting – Slow & Steady\n4. ILLIT \"You're Under Arrest\" on TBS CDTV Live\n5. Carmen's Bali Vlog – Riding, Safari & Night Swims\n6. Cha Seung-won in \"Retired Personnel Management\"\n7. \"Searching for the King\" Teaser Trailer\n8. Mother Locks Windows Over Son's Rebellion – Lee Ho-seon's Counseling\n9. Park Seo-jun's \"Winding Road\" – Mr. Trot 4 Ep.1\n10. Uhm Ji-won's 48-Year-Old Beauty Routine\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-20)\n\n1. Stray Kids \"Irreplaceable\" official M/V\n2. CORTIS \"mission: reach the hat\" clip\n3. Lee Seo-jin's caring side toward Han Ji-min on \"Just Human Friends\"\n4. BABYMONSTER 2026-27 world tour \"CHOOM\" spot video #2\n5. Kim Hye-yoon's sharp evidence-gathering in \"Good Partner 2\"\n6. \"Good Partner 2\" ep. 9: Kim Seok-hoon's hidden side\n7. Sung Si-kyung visits a chicken gomtang spot in Euljiro\n8. \"The Great Escape: Urban Legends\" ep. 5 clip\n9. Why watch \"Love Actually\" at Christmas\n10. Uhm Ji-won at 48 shares her beauty routine\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }
