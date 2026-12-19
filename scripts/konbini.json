@@ -1143,6 +1143,42 @@
    "queries": [],
    "_note": "per David 2026-12-19: 2026 KBS 가요대축제 stages missed by daytime (KBS Kpop feed overflowed) — BESTie X 전현무 연애의 조건 (THJKxDbLYYw, front of All / Music in place of the MBC BESTie stage o6KvKuSviA0: one BESTie video in front is enough), MEOVV BAD (3HpASTr_SLg, front), MEOVV GO HARD (normal place). Both editions.",
    "done": true
+  },
+  {
+   "name": "lapoem_crossover",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-12-19",
+   "search_until": "2026-12-31",
+   "until": "2026-12-31",
+   "ids": [
+    "RdWf-fwLlrw",
+    "LYpVXm3VPuE",
+    "i_05y4X_yF0",
+    "6AxPNWWJ3AQ",
+    "ESd8a8mzivY",
+    "P1bYdzGUI90",
+    "zfkD_76kA40",
+    "FkFlqzgzHE0"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-19: LA POEM (crossover quartet), to bring Korean crossover music to fans abroad. Your Idol (Saja Boys, KPop Demon Hunters) short RdWf-fwLlrw on the All shorts first screen (live.js spot at 9) until 12/26 with an English note; the rest (Meant to Be / Alive / The War MVs, Quédate Conmigo, Never Enough, 창귀, Senza catene) at normal places. Both editions; watch the /jp response. Official channel 라포엠 LA POEM.",
+   "done": true
+  },
+  {
+   "name": "lapoem_carol",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-12-19",
+   "search_until": "2026-12-26",
+   "until": "2026-12-26",
+   "ids": [
+    "JGj3QEymlPU",
+    "YWaTGOq0tdQ"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-19: LA POEM Carol of the Bells (video + most viewed short), normal places, only until Christmas: take off after 12/26.",
+   "done": true
   }
  ]
 }
