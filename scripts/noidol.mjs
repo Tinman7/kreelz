@@ -18,8 +18,11 @@ const ROSE_FOOD = /메이크업|makeup|メイク|립|\blip|컬러|colou?r|섀도
 // plain English "rose" only counts with a BLACKPINK / Rosé word next to it
 const ROSE_PLAIN = /\brose\b/i;
 
+// A2O (A2O LITE / MAY / SOUL / WORLD, A2O Entertainment): never on the site unless David asks (per David 2026-12-19)
+const A2O = /(?<![A-Za-z0-9])A2O(?![A-Za-z0-9])|에이투오/i;
 export function idolBlocked(title, channel) {
   const t = String(title || ""), c = String(channel || "").trim();
+  if (A2O.test(t + " " + c)) return true;
   if (IDOL_CH.test(c.replace(/\s+/g, ""))) return true;
   const text = t + " " + c;
   // Korean-made Lisa clips stay (per David 2026-12-15): Korean TV clips, Korean-titled fancams — what English searches don't find.
@@ -51,7 +54,7 @@ if (process.argv[1] && process.argv[1].endsWith("noidol.mjs")) {
       if (e && idolBlocked(e[0], e[1])) { bad.add(id); n++; if (shown.length < 60) shown.push(`${name} ${id} | ${e[0].slice(0, 70)} | ${e[1]}`); continue }
       keep += s.slice(i, i + 16);
     }
-    console.log(name, n, "Lisa / Rosé clips removed");
+    console.log(name, n, "blocked idol clips removed (Lisa / Rosé / A2O)");
     h = h.replace(m[0], () => `const ${name} = "${keep}";`);
   }
   console.log(shown.join("\n"));
