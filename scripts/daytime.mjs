@@ -61,7 +61,7 @@ let feeds = 0, feedFail = 0;
 // every upload of ILLIT's official channels that names the song goes in at once, whatever its views, and is held (see hold below)
 const ILLIT_CH = new Set((ARTISTS.find(a => a[0] === "ILLIT") || [, []])[1]), ARREST = /체포하겠어|under.?arrest|逮捕/i;
 const arrestIds = new Set();
-const list = [...chans.entries()];
+const list = [...chans.entries()], deep = [];
 await Promise.all(Array.from({ length: 8 }, async () => {
   while (list.length) {
     const [ch, cat] = list.pop();
@@ -70,6 +70,8 @@ await Promise.all(Array.from({ length: 8 }, async () => {
       if (!r.ok) { feedFail++; continue; }
       const x = await r.text(); feeds++;
       const chName = ent((x.match(/<author>\s*<name>([^<]*)<\/name>/) || [])[1] || "");
+      { const es = x.split("<entry>").slice(1), last = (es[es.length - 1] || "").match(/<published>([^<]+)<\/published>/);   // feed full of the last 48 h: look deeper below
+        if (STAGE[ch] && es.length >= 15 && last && NOW - Date.parse(last[1]) < 2 * DAY) deep.push([ch, chName]); }
       for (const e of x.split("<entry>").slice(1)) {
         const id = (e.match(/<yt:videoId>([\w-]{11})<\/yt:videoId>/) || [])[1]; if (!id || onSite.has(id) || inLive.has(id)) continue;
         const t = ent((e.match(/<title>([^<]*)<\/title>/) || [])[1] || ""), pub = (e.match(/<published>([^<]+)<\/published>/) || [])[1] || "";
@@ -90,6 +92,32 @@ await Promise.all(Array.from({ length: 8 }, async () => {
     } catch (e) { feedFail++; }
   }
 }));
+// ---- busy music-show channels (per David 2026-12-19): a feed only lists the newest 15 uploads, so when KBS Kpop puts up 50 year-end
+// stages in one night the early ones (BESTie, MEOVV at 2026 가요대축제) drop out of it before their views come in. For a stage channel
+// whose whole feed is from the last 48 hours, its uploads of those 48 hours are read with the API instead (about 4 units a channel).
+let deepN = 0;
+if (process.env.YT_API_KEY) for (const [ch, chName] of deep) {
+  try {
+    const K = process.env.YT_API_KEY, ids = []; let tok = "";
+    for (let n = 0; n < 3; n++) {
+      const pl = await (await fetch("https://www.googleapis.com/youtube/v3/playlistItems?" + new URLSearchParams({ part: "contentDetails", playlistId: "UU" + ch.slice(2), maxResults: "50", ...(tok ? { pageToken: tok } : {}), key: K }), { signal: AbortSignal.timeout(15000) })).json();
+      const it = pl.items || []; let older = false;
+      for (const x of it) { if (NOW - Date.parse(x.contentDetails.videoPublishedAt || 0) > 2 * DAY) { older = true; continue; } ids.push(x.contentDetails.videoId); }
+      tok = pl.nextPageToken; if (older || !tok) break;
+    }
+    const seen = new Set(cand.map(c => c.id)), todo = ids.filter(id => !onSite.has(id) && !inLive.has(id) && !seen.has(id));
+    for (let i = 0; i < todo.length; i += 50) {
+      const vr = await (await fetch("https://www.googleapis.com/youtube/v3/videos?" + new URLSearchParams({ part: "snippet,statistics", id: todo.slice(i, i + 50).join(","), key: K }), { signal: AbortSignal.timeout(15000) })).json();
+      for (const v of vr.items || []) {
+        const t = v.snippet.title, pub = v.snippet.publishedAt, views = +v.statistics.viewCount || 0, hrs = Math.max(1, (NOW - Date.parse(pub)) / 36e5);
+        if (views < 15000 || eatBlocked(t, chName, "m") || NEWSY.test(t)) continue;
+        const cat2 = gate("m", t, chName, ""); if (!cat2 || (blocked(`${t} ${chName}`) && cat2 !== "d" && cat2 !== "f") || (cat2 === "e" && !showOk(t, chName, ""))) continue;
+        cand.push({ id: v.id, ch, chName, cat: cat2, t, pub, views, rate: views / hrs, stage: true }); deepN++;
+      }
+    }
+  } catch (e) { console.log("deep look failed:", chName, e.message); }
+}
+if (deep.length) console.log("busy stage channels read deeper:", deep.map(d => d[1]).join(", "), "→", deepN, "candidates");
 cand.sort((a, b) => b.rate - a.rate);
 const pick = cand.slice(0, 30);
 

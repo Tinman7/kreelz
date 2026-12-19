@@ -1127,6 +1127,22 @@
    "queries": [],
    "_note": "per David 2026-12-19: YEONJUN (TXT) 'Ice Cream' stage at 2026 KBS 가요대축제 글로벌 페스티벌 (KBS Kpop, aired 261218). Korean broadcaster stage, both editions. + short vX2b78d_RKQ (최강정, 연준 펜 물고 반응) per David 2026-12-19: normal place, not in front. The KBS stage video goes on the front of All / Music (live.js front, front_to 12/22).",
    "done": true
+  },
+  {
+   "name": "kbs_gayo_2026_bestie_meovv",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-12-18",
+   "search_until": "2026-12-25",
+   "until": "2026-12-25",
+   "ids": [
+    "THJKxDbLYYw",
+    "3HpASTr_SLg",
+    "UfJab7P0DVs"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-19: 2026 KBS 가요대축제 stages missed by daytime (KBS Kpop feed overflowed) — BESTie X 전현무 연애의 조건 (THJKxDbLYYw, front of All / Music in place of the MBC BESTie stage o6KvKuSviA0: one BESTie video in front is enough), MEOVV BAD (3HpASTr_SLg, front), MEOVV GO HARD (normal place). Both editions.",
+   "done": true
   }
  ]
 }
