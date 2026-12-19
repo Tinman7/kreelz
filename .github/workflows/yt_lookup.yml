@@ -7,6 +7,7 @@ on:
       q: { description: "search queries, | separated (100 units each)", required: false, default: "" }
       after: { description: "search: published after YYYY-MM-DD", required: false, default: "" }
       ch_of: { description: "list the latest uploads of this video's channel", required: false, default: "" }
+      pages: { description: "with ch_of: pages of 50 latest uploads (sorted by views)", required: false, default: "" }
 permissions:
   contents: read
 jobs:
@@ -22,5 +23,6 @@ jobs:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           IDS: ${{ inputs.ids }}
           CH_OF: ${{ inputs.ch_of }}
+          PAGES: ${{ inputs.pages }}
           Q: ${{ inputs.q }}
           AFTER: ${{ inputs.after }}
