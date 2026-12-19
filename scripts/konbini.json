@@ -1112,6 +1112,20 @@
    "queries": [],
    "_note": "per David 2026-12-18: ILLIT camerawork on a Japanese live broadcast (NatInSep short, ~500K views). Japanese broadcast, so global edition only (live.js en_only), All shorts place 18 until 12/24.",
    "done": true
+  },
+  {
+   "name": "yeonjun_ice_cream_kbs_gayo_2026",
+   "topic": "hot",
+   "cat": "m",
+   "since": "2026-12-18",
+   "search_until": "2026-12-25",
+   "until": "2026-12-25",
+   "ids": [
+    "Pwk1IUuXjf0"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-19: YEONJUN (TXT) 'Ice Cream' stage at 2026 KBS 가요대축제 글로벌 페스티벌 (KBS Kpop, aired 261218). Korean broadcaster stage, both editions.",
+   "done": true
   }
  ]
 }
