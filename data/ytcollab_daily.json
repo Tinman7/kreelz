@@ -1,35 +1,35 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "updated": "2026-12-15T05:00:28.015Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UCrtYlbn-TGroDDWYvjNlHHw",
-    "UCFZWYAHcqgd7TEJksEcx5xQ",
-    "UCOPUA2-WHiLDh-boTjwrFWw"
+    "UCD-FzA88zVVGer4diFcYBlg",
+    "UCn3hCkj3xMnOkVEkw3G5CLQ",
+    "UCFQ5D7fQAHZ4AsfSal4AgIA"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-20）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-21）",
     "rows": [
-     "1. ホイッスルダンス🔥 ILLIT・ウォニ&モカ\n   ILLITのウォニとモカが踊る「That damn whistle」のダンスチャレンジ動画。ILLITのダンスを楽しみたいファン向けです。",
-     "2. Stray Kids「Irreplaceable」MV\n   Stray Kidsのアルバム『SKZ-REPLAY 2026 Pt.2』収録曲「Irreplaceable」のミュージックビデオ公式版です。",
-     "3. CORTIS「mission: reach the hat」\n   CORTISが帽子に手を伸ばすミッションに挑む短い動画です。メンバーの楽しい姿を見たいファン向けです。",
-     "4. イ・ソジン、ハン・ジミンに優しい先輩ぶり\n   tvN STORY『そのへんの友達』の一場面。ハン・ジミンへのイ・ソジンの気遣いが見どころです。",
-     "5. BABYMONSTER ワールドツアー「춤(CHOOM)」\n   BABYMONSTERの2026-27ワールドツアー『춤(CHOOM)』のスポット映像第2弾です。ツアーの雰囲気を先取りできます。",
-     "6. キム・ヘユン、チャン・ナラ仕込みの痛快な証拠集め\n   SBS金土ドラマ『グッドパートナー2』の場面です。キム・ヘユンが弁護士として証拠を集め、痛快に立ち回るシーンです。",
-     "7. 『グッドパートナー2』 9話 キム・ソクフンの裏の顔\n   『グッドパートナー2』第9話から、キム・ソクフンの二面性が見える場面を公開したクリップです。",
-     "8. ソン・シギョン「食べるはずなのに」を訪ねる\n   ソン・シギョンが、ウルチロの鶏スープ店「黄平家の鶏コムタン」を訪れる『食べるはずなのに』の回です。",
-     "9. 『大脱出：都市怪談』第5話 壁の絵が動く？\n   TVING完全オリジナル『大脱出：都市怪談』第5話のクリップです。電気が消えるたびに動く絵が登場する場面です。",
-     "10. クリスマスに『ラブ・アクチュアリー』を観る理由\n   キム・アヨン理事とキム・テユンが『ラブ・アクチュアリー』の魅力や好きなカップルについて語るトーク映像です。"
+     "1. イリットのイロハとウォンヒのかわいいデュオ\n   イリットのイロハとウォンヒが息の合ったかわいいデュオを見せるショート動画です。ファンにはたまらない編集です。",
+     "2. CORTISの「サンタの帽子まで」ミッション映像\n   CORTISがサンタの帽子を目指すミッション形式の映像です。メンバーのやり取りを楽しめる内容です。",
+     "3. ILLIT「You_re_Under_Arrest」今回の映像\n   ILLITの「You_re_Under_Arrest」に関する映像です。説明は少ないですが、ファンなら注目の一本です。",
+     "4. イ・ソジン、ハン・ジミンに優しい先輩の姿\n   tvNSTORY『その辺の友達』の一場面で、イ・ソジンがハン・ジミンに買い物を勧める様子です。二人の掛け合いが見どころです。",
+     "5. Stray Kids フィリックス 猫のイラスト動画\n   Stray KidsのフィリックスがSKZ-REPLAY 2026 Pt.2のプロモーションに関連する投稿です。ファン向けの短い映像です。",
+     "6. チャン・ナラ、証拠で逆転する痛快な弁論\n   SBS金土ドラマ『グッドパートナー2』の場面で、キム・ヘユンの証拠を使ってチャン・ナラが反撃する弁論です。",
+     "7. チャン・ナラ対クォン・ヘヒョ、法廷の対決\n   SBSドラマ『グッドパートナー2』第10話の予告的な場面で、依頼人を守るチャン・ナラと裏取引をするクォン・ヘヒョの対立です。",
+     "8. イ・ホソン相談所、娘と婚約者への暴言\n   tvNSTORY『イ・ホソン相談所』の一場面です。結婚準備中の母親が娘と予備の婿に暴言を吐き、親子が衝突します。",
+     "9. パク・ソンウン、キム・ナムギルらのバイク旅\n   チャンネルAの『ロードマン』第1話です。俳優たちがバイクで江華島から日本を目指す旅を描きます。",
+     "10. ウム・ジウォン、48歳の美容法\n   MBC WORLDの動画で、女優ウム・ジウォンが毎朝のストレッチや手作りの塩茶、かっさマッサージなどの美容習慣を紹介します。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-20）\n\n1. ホイッスルダンス🔥 ILLIT・ウォニ&モカ\n   ILLITのウォニとモカが踊る「That damn whistle」のダンスチャレンジ動画。ILLITのダンスを楽しみたいファン向けです。\n2. Stray Kids「Irreplaceable」MV\n   Stray Kidsのアルバム『SKZ-REPLAY 2026 Pt.2』収録曲「Irreplaceable」のミュージックビデオ公式版です。\n3. CORTIS「mission: reach the hat」\n   CORTISが帽子に手を伸ばすミッションに挑む短い動画です。メンバーの楽しい姿を見たいファン向けです。\n4. イ・ソジン、ハン・ジミンに優しい先輩ぶり\n   tvN STORY『そのへんの友達』の一場面。ハン・ジミンへのイ・ソジンの気遣いが見どころです。\n5. BABYMONSTER ワールドツアー「춤(CHOOM)」\n   BABYMONSTERの2026-27ワールドツアー『춤(CHOOM)』のスポット映像第2弾です。ツアーの雰囲気を先取りできます。\n6. キム・ヘユン、チャン・ナラ仕込みの痛快な証拠集め\n   SBS金土ドラマ『グッドパートナー2』の場面です。キム・ヘユンが弁護士として証拠を集め、痛快に立ち回るシーンです。\n7. 『グッドパートナー2』 9話 キム・ソクフンの裏の顔\n   『グッドパートナー2』第9話から、キム・ソクフンの二面性が見える場面を公開したクリップです。\n8. ソン・シギョン「食べるはずなのに」を訪ねる\n   ソン・シギョンが、ウルチロの鶏スープ店「黄平家の鶏コムタン」を訪れる『食べるはずなのに』の回です。\n9. 『大脱出：都市怪談』第5話 壁の絵が動く？\n   TVING完全オリジナル『大脱出：都市怪談』第5話のクリップです。電気が消えるたびに動く絵が登場する場面です。\n10. クリスマスに『ラブ・アクチュアリー』を観る理由\n   キム・アヨン理事とキム・テユンが『ラブ・アクチュアリー』の魅力や好きなカップルについて語るトーク映像です。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-21）\n\n1. イリットのイロハとウォンヒのかわいいデュオ\n   イリットのイロハとウォンヒが息の合ったかわいいデュオを見せるショート動画です。ファンにはたまらない編集です。\n2. CORTISの「サンタの帽子まで」ミッション映像\n   CORTISがサンタの帽子を目指すミッション形式の映像です。メンバーのやり取りを楽しめる内容です。\n3. ILLIT「You_re_Under_Arrest」今回の映像\n   ILLITの「You_re_Under_Arrest」に関する映像です。説明は少ないですが、ファンなら注目の一本です。\n4. イ・ソジン、ハン・ジミンに優しい先輩の姿\n   tvNSTORY『その辺の友達』の一場面で、イ・ソジンがハン・ジミンに買い物を勧める様子です。二人の掛け合いが見どころです。\n5. Stray Kids フィリックス 猫のイラスト動画\n   Stray KidsのフィリックスがSKZ-REPLAY 2026 Pt.2のプロモーションに関連する投稿です。ファン向けの短い映像です。\n6. チャン・ナラ、証拠で逆転する痛快な弁論\n   SBS金土ドラマ『グッドパートナー2』の場面で、キム・ヘユンの証拠を使ってチャン・ナラが反撃する弁論です。\n7. チャン・ナラ対クォン・ヘヒョ、法廷の対決\n   SBSドラマ『グッドパートナー2』第10話の予告的な場面で、依頼人を守るチャン・ナラと裏取引をするクォン・ヘヒョの対立です。\n8. イ・ホソン相談所、娘と婚約者への暴言\n   tvNSTORY『イ・ホソン相談所』の一場面です。結婚準備中の母親が娘と予備の婿に暴言を吐き、親子が衝突します。\n9. パク・ソンウン、キム・ナムギルらのバイク旅\n   チャンネルAの『ロードマン』第1話です。俳優たちがバイクで江華島から日本を目指す旅を描きます。\n10. ウム・ジウォン、48歳の美容法\n   MBC WORLDの動画で、女優ウム・ジウォンが毎朝のストレッチや手作りの塩茶、かっさマッサージなどの美容習慣を紹介します。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-12-20)",
+    "title": "🔥 Top 10 clips Korea is watching today (2026-12-21)",
     "rows": [
-     "1. Stray Kids \"Irreplaceable\" official M/V\n   The official music video for \"Irreplaceable\" from Stray Kids' album \"SKZ-REPLAY 2026 Pt.2\". Fans will want to see the new release.",
-     "2. CORTIS \"mission: reach the hat\" clip\n   A short CORTIS video of a playful \"mission: reach the hat\" challenge. Fans who enjoy the members' lighthearted side may like it.",
-     "3. Lee Seo-jin's caring side toward Han Ji-min on \"Just Human Friends\"\n   A clip from tvN STORY's variety show \"Just Human Friends\", where Lee Seo-jin shows thoughtful kindness toward Han Ji-min. Fans of the cast may enjoy it.",
-     "4. BABYMONSTER 2026-27 world tour \"CHOOM\" spot video #2\n   The second spot video for BABYMONSTER's 2026-27 world tour \"CHOOM\". Fans can preview the tour's atmosphere.",
-     "5. Kim Hye-yoon's sharp evidence-gathering in \"Good Partner 2\"\n   A scene from SBS's Friday-Saturday drama \"Good Partner 2\" where Kim Hye-yoon uses skills learned from Jang Nara to gather evidence decisively. Fans of the drama may enjoy it.",
-     "6. \"Good Partner 2\" ep. 9: Kim Seok-hoon's hidden side\n   A clip from episode 9 of \"Good Partner 2\" revealing the two-faced side of Kim Seok-hoon's character. Fans of the drama will want to see it.",
-     "7. Sung Si-kyung visits a chicken gomtang spot in Euljiro\n   Sung Si-kyung visits Hwangpyeong-jip Dak Gomtang in Euljiro, Seoul, for his food show \"Meokeulteundae\". Fans of food content may enjoy it.",
-     "8. \"The Great Escape: Urban Legends\" ep. 5 clip\n   A clip from episode 5 of TVING's original \"The Great Escape: Urban Legends\", featuring a painting that seems to move whenever the lights go out. Fans of the escape series may enjoy it.",
-     "9. Why watch \"Love Actually\" at Christmas\n   Kim Ah-young and Kim Tae-yoon talk about why \"Love Actually\" is perfect for Christmas, sharing their favorite couples and scenes. Fans of the film may enjoy the conversation.",
-     "10. Uhm Ji-won at 48 shares her beauty routine\n   Actress Uhm Ji-won shares her daily self-care routine, including morning stretches, homemade salt tea, gua sha massage, and beauty gadgets. Fans of beauty content may enjoy it."
+     "1. CORTIS: \"Mission: Reach the Hat\" clip\n   A CORTIS clip built around a mission to reach a Santa hat. Fans can enjoy the members' playful interaction.",
+     "2. ILLIT \"You_re_Under_Arrest\" new video\n   A video related to ILLIT's \"You_re_Under_Arrest\". The description is brief, but it may interest fans of the group.",
+     "3. Lee Seo-jin buys Han Ji-min a card in \"Just Friends\"\n   A scene from tvN STORY's \"Just Friends\" where Lee Seo-jin, a caring senior, lets Han Ji-min pick anything she likes. Their banter is the highlight.",
+     "4. Stray Kids Felix cat-themed post\n   A Stray Kids post featuring Felix, tied to the \"SKZ-REPLAY 2026 Pt.2\" release. It is a short clip for fans.",
+     "5. Jang Nara's courtroom rebuttal in \"Good Partner 2\"\n   A scene from SBS's \"Good Partner 2\" where Jang Nara turns the case around with evidence found by Kim Hye-yoon, delivering a sharp courtroom rebuttal.",
+     "6. Jang Nara vs. Kwon Hae-hyo in \"Good Partner 2\" Ep. 10\n   A clip from Episode 10 of SBS's \"Good Partner 2\" showing Jang Nara protecting her client against Kwon Hae-hyo, who is accused of rigging the verdict.",
+     "7. Lee Ho-seon Counseling: mother's harsh words to daughter\n   A clip from tvN STORY's \"Lee Ho-seon Counseling Center\" where a mother's harsh remarks to her daughter and future son-in-law during wedding preparations spark a family clash.",
+     "8. \"Road Man\" Ep. 1: Park Sung-woong, Kim Nam-gil and Jung Jin-woon ride\n   Episode 1 of Channel A's \"Road Man\". Actors Park Sung-woong, Kim Nam-gil and Jung Jin-woon begin a motorbike road trip from Ganghwa Island toward Japan.",
+     "9. Uhm Ji-won, 48, shares her beauty routine\n   MBC WORLD video in which actress Uhm Ji-won, at 48, shares her beauty habits, including morning stretches, homemade salt tea, gua sha massage and beauty gadgets.",
+     "10. \"Love Actually\" Christmas surprise clip\n   A promotional clip for the re-release of \"Love Actually\" showing a couple caught on stage after the carols end. The film opens in theaters on December 23, 2026."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-12-20)\n\n1. Stray Kids \"Irreplaceable\" official M/V\n   The official music video for \"Irreplaceable\" from Stray Kids' album \"SKZ-REPLAY 2026 Pt.2\". Fans will want to see the new release.\n2. CORTIS \"mission: reach the hat\" clip\n   A short CORTIS video of a playful \"mission: reach the hat\" challenge. Fans who enjoy the members' lighthearted side may like it.\n3. Lee Seo-jin's caring side toward Han Ji-min on \"Just Human Friends\"\n   A clip from tvN STORY's variety show \"Just Human Friends\", where Lee Seo-jin shows thoughtful kindness toward Han Ji-min. Fans of the cast may enjoy it.\n4. BABYMONSTER 2026-27 world tour \"CHOOM\" spot video #2\n   The second spot video for BABYMONSTER's 2026-27 world tour \"CHOOM\". Fans can preview the tour's atmosphere.\n5. Kim Hye-yoon's sharp evidence-gathering in \"Good Partner 2\"\n   A scene from SBS's Friday-Saturday drama \"Good Partner 2\" where Kim Hye-yoon uses skills learned from Jang Nara to gather evidence decisively. Fans of the drama may enjoy it.\n6. \"Good Partner 2\" ep. 9: Kim Seok-hoon's hidden side\n   A clip from episode 9 of \"Good Partner 2\" revealing the two-faced side of Kim Seok-hoon's character. Fans of the drama will want to see it.\n7. Sung Si-kyung visits a chicken gomtang spot in Euljiro\n   Sung Si-kyung visits Hwangpyeong-jip Dak Gomtang in Euljiro, Seoul, for his food show \"Meokeulteundae\". Fans of food content may enjoy it.\n8. \"The Great Escape: Urban Legends\" ep. 5 clip\n   A clip from episode 5 of TVING's original \"The Great Escape: Urban Legends\", featuring a painting that seems to move whenever the lights go out. Fans of the escape series may enjoy it.\n9. Why watch \"Love Actually\" at Christmas\n   Kim Ah-young and Kim Tae-yoon talk about why \"Love Actually\" is perfect for Christmas, sharing their favorite couples and scenes. Fans of the film may enjoy the conversation.\n10. Uhm Ji-won at 48 shares her beauty routine\n   Actress Uhm Ji-won shares her daily self-care routine, including morning stretches, homemade salt tea, gua sha massage, and beauty gadgets. Fans of beauty content may enjoy it.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2026-12-21)\n\n1. CORTIS: \"Mission: Reach the Hat\" clip\n   A CORTIS clip built around a mission to reach a Santa hat. Fans can enjoy the members' playful interaction.\n2. ILLIT \"You_re_Under_Arrest\" new video\n   A video related to ILLIT's \"You_re_Under_Arrest\". The description is brief, but it may interest fans of the group.\n3. Lee Seo-jin buys Han Ji-min a card in \"Just Friends\"\n   A scene from tvN STORY's \"Just Friends\" where Lee Seo-jin, a caring senior, lets Han Ji-min pick anything she likes. Their banter is the highlight.\n4. Stray Kids Felix cat-themed post\n   A Stray Kids post featuring Felix, tied to the \"SKZ-REPLAY 2026 Pt.2\" release. It is a short clip for fans.\n5. Jang Nara's courtroom rebuttal in \"Good Partner 2\"\n   A scene from SBS's \"Good Partner 2\" where Jang Nara turns the case around with evidence found by Kim Hye-yoon, delivering a sharp courtroom rebuttal.\n6. Jang Nara vs. Kwon Hae-hyo in \"Good Partner 2\" Ep. 10\n   A clip from Episode 10 of SBS's \"Good Partner 2\" showing Jang Nara protecting her client against Kwon Hae-hyo, who is accused of rigging the verdict.\n7. Lee Ho-seon Counseling: mother's harsh words to daughter\n   A clip from tvN STORY's \"Lee Ho-seon Counseling Center\" where a mother's harsh remarks to her daughter and future son-in-law during wedding preparations spark a family clash.\n8. \"Road Man\" Ep. 1: Park Sung-woong, Kim Nam-gil and Jung Jin-woon ride\n   Episode 1 of Channel A's \"Road Man\". Actors Park Sung-woong, Kim Nam-gil and Jung Jin-woon begin a motorbike road trip from Ganghwa Island toward Japan.\n9. Uhm Ji-won, 48, shares her beauty routine\n   MBC WORLD video in which actress Uhm Ji-won, at 48, shares her beauty habits, including morning stretches, homemade salt tea, gua sha massage and beauty gadgets.\n10. \"Love Actually\" Christmas surprise clip\n   A promotional clip for the re-release of \"Love Actually\" showing a couple caught on stage after the carols end. The film opens in theaters on December 23, 2026.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-20)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-21)",
     "rows": [
-     "1. Stray Kids \"Irreplaceable\" official M/V",
-     "2. CORTIS \"mission: reach the hat\" clip",
-     "3. Lee Seo-jin's caring side toward Han Ji-min on \"Just Human Friends\"",
-     "4. BABYMONSTER 2026-27 world tour \"CHOOM\" spot video #2",
-     "5. Kim Hye-yoon's sharp evidence-gathering in \"Good Partner 2\"",
-     "6. \"Good Partner 2\" ep. 9: Kim Seok-hoon's hidden side",
-     "7. Sung Si-kyung visits a chicken gomtang spot in Euljiro",
-     "8. \"The Great Escape: Urban Legends\" ep. 5 clip",
-     "9. Why watch \"Love Actually\" at Christmas",
-     "10. Uhm Ji-won at 48 shares her beauty routine"
+     "1. CORTIS: \"Mission: Reach the Hat\" clip",
+     "2. ILLIT \"You_re_Under_Arrest\" new video",
+     "3. Lee Seo-jin buys Han Ji-min a card in \"Just Friends\"",
+     "4. Stray Kids Felix cat-themed post",
+     "5. Jang Nara's courtroom rebuttal in \"Good Partner 2\"",
+     "6. Jang Nara vs. Kwon Hae-hyo in \"Good Partner 2\" Ep. 10",
+     "7. Lee Ho-seon Counseling: mother's harsh words to daughter",
+     "8. \"Road Man\" Ep. 1: Park Sung-woong, Kim Nam-gil and Jung Jin-woon ride",
+     "9. Uhm Ji-won, 48, shares her beauty routine",
+     "10. \"Love Actually\" Christmas surprise clip"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-20)\n\n1. Stray Kids \"Irreplaceable\" official M/V\n2. CORTIS \"mission: reach the hat\" clip\n3. Lee Seo-jin's caring side toward Han Ji-min on \"Just Human Friends\"\n4. BABYMONSTER 2026-27 world tour \"CHOOM\" spot video #2\n5. Kim Hye-yoon's sharp evidence-gathering in \"Good Partner 2\"\n6. \"Good Partner 2\" ep. 9: Kim Seok-hoon's hidden side\n7. Sung Si-kyung visits a chicken gomtang spot in Euljiro\n8. \"The Great Escape: Urban Legends\" ep. 5 clip\n9. Why watch \"Love Actually\" at Christmas\n10. Uhm Ji-won at 48 shares her beauty routine\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-21)\n\n1. CORTIS: \"Mission: Reach the Hat\" clip\n2. ILLIT \"You_re_Under_Arrest\" new video\n3. Lee Seo-jin buys Han Ji-min a card in \"Just Friends\"\n4. Stray Kids Felix cat-themed post\n5. Jang Nara's courtroom rebuttal in \"Good Partner 2\"\n6. Jang Nara vs. Kwon Hae-hyo in \"Good Partner 2\" Ep. 10\n7. Lee Ho-seon Counseling: mother's harsh words to daughter\n8. \"Road Man\" Ep. 1: Park Sung-woong, Kim Nam-gil and Jung Jin-woon ride\n9. Uhm Ji-won, 48, shares her beauty routine\n10. \"Love Actually\" Christmas surprise clip\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }

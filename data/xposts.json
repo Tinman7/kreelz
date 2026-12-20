@@ -1,48 +1,48 @@
 {
- "date": "2026-12-20",
- "artist": "CORTIS",
- "actor": "Gong Yoo",
+ "date": "2026-12-21",
+ "artist": "BTS",
+ "actor": "Park Seo-joon",
  "posts": [
   {
    "time": "08:00",
    "label": "카테고리: 韓国ドラマ",
-   "text": "📺韓国ドラマでいま見られているクリップ\n注目：タク・ジェフンが店長の媒酌人の挨拶で放った一言ㅋㅋ🤣\n▶ https://kreelz.com/jp/k/drama/\n#韓国ドラマ",
+   "text": "📺韓国ドラマでいま見られているクリップ\n注目：JTBC《神の玉》没入度200%を上げるソ・ミンソクの高麗史\n▶ https://kreelz.com/jp/k/drama/\n#韓国ドラマ",
    "len": 136
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（12/20）\n1. ホイッスルダンス🔥 ILLIT・ウォニ&モカ\n2. Stray Kids「Irreplaceable」MV\n3. CORTIS「mission: reach the hat」\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 219
+   "text": "📰3分でわかる今日の韓国エンタメ（12/21）\n1. イリットのイロハとウォンヒのかわいいデュオ\n2. CORTISの「サンタの帽子まで」ミッション映像\n3. ILLIT「You_re_Under_Arrest」今回の映像\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 243
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "今期見てる韓国ドラマ、教えてください！📺\nおすすめも大歓迎です🙌\n#韓国ドラマ #韓ドラ好きさんと繋がりたい",
-   "len": 103
+   "text": "最近ハマってるK-POPの曲は？🎧\n1曲だけ選ぶなら？リプで教えてください！\n#KPOP #KPOP好きさんと繋がりたい",
+   "len": 101
   },
   {
    "time": "19:00",
-   "label": "아티스트: CORTIS",
-   "text": "🔥CORTIS（コルティス）の最新ショート・動画まとめ\nいま話題：mission: reach the hat 🎅\n▶ https://kreelz.com/jp/k/cortis/\n#CORTIS #KPOP",
-   "len": 125
+   "label": "아티스트: BTS",
+   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：ウォーターグラスのドッキリ😂\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
+   "len": 134
   },
   {
    "time": "22:00",
-   "label": "배우: Gong Yoo",
-   "text": "🎬コン・ユの最新動画まとめ\nいま話題：ソン・ヘギョ、コン・ユ：ソルヒョナ、タメ口で話して／ソルヒョン：うん！\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/gong-yoo/\n#コンユ #韓国俳優",
-   "len": 195
+   "label": "배우: Park Seo-joon",
+   "text": "🎬パク・ソジュンの最新動画まとめ\nいま話題：チョナンの名物になります🌟 少年部 パク・ソジュン\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/park-seo-joon/\n#パクソジュン #韓国俳優",
+   "len": 185
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "CORTIS 최신 일본어 글",
-    "url": "https://x.com/search?q=%23CORTIS%20lang%3Aja&f=live"
+    "label": "BTS 최신 일본어 글",
+    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
    },
    {
-    "label": "コン・ユ 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%82%B3%E3%83%B3%E3%83%A6%20lang%3Aja&f=live"
+    "label": "パク・ソジュン 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%83%91%E3%82%AF%E3%82%BD%E3%82%B8%E3%83%A5%E3%83%B3%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "12/20",
+  "date": "12/21",
   "rows": [
-   {
-    "t": "上司への隠し扉ドッキリ😂",
-    "ch": "BeingChicken ",
-    "v": 8641885
-   },
    {
     "t": "ウォーターグラスのドッキリ😂",
     "ch": "BeingChicken ",
-    "v": 3182333
-   },
-   {
-    "t": "タク・ジェフンが店長の媒酌人の挨拶で放った一言ㅋㅋ🤣",
-    "ch": "드라마보는 남자",
-    "v": 2740287
+    "v": 5044175
    },
    {
     "t": "恋愛の条件 (Love Options) - BESTie (ベスティ) X チョン・ヒョンム [2026 KBS 歌謡",
     "ch": "KBS Kpop",
-    "v": 2170075
+    "v": 3125731
    },
    {
-    "t": "no wonder coers are busy too",
-    "ch": "CORTIS",
-    "v": 1552343
+    "t": "BAD (原曲 : ATEEZ) - MEOVV [2026 KBS 歌謡大祭典 グローバルフェスティバル]",
+    "ch": "KBS Kpop",
+    "v": 1698078
+   },
+   {
+    "t": "ILLIT「체포하겠어」歌詞1文字チャレンジ挑戦！伝説ww",
+    "ch": "빡다혜dahye",
+    "v": 1352802
+   },
+   {
+    "t": "さりげなくカード スッ💳 ハン・ジミンが関心を示すものなら何でも買ってあげる優しい先輩 イ・ソジン😎",
+    "ch": "tvN STORY 티비엔 스토리",
+    "v": 1336713
    }
   ],
   "url": "kreelz.com/jp",
@@ -103,93 +103,93 @@
  "replies10": [
   {
    "time": "08:30",
-   "topic": "イ・ソジン、ハン・ジミンに優しい先輩ぶり",
+   "topic": "イ・ソジン、ハン・ジミンに優しい先輩の姿",
    "search": "https://x.com/search?q=%23%E9%98%B2%E5%BC%BE%E5%B0%91%E5%B9%B4%E5%9B%A3%20lang%3Aja&f=live",
    "q": "#防弾少年団",
    "video": "https://www.youtube.com/watch?v=4SsSyEGwfC0",
-   "text": "韓国でもすごく盛り上がってます！イ・ソジンの気遣いとチュ・ホンの人柄に好感の声が多いです！",
-   "len": 90
+   "text": "二人の毒舌のやり取りが面白いという声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 87
   },
   {
    "time": "10:00",
-   "topic": "キム・ヘユン、チャン・ナラ仕込みの痛快…",
-   "search": "https://x.com/search?q=%E3%82%AD%E3%83%A0%20lang%3Aja&f=live",
-   "q": "キム",
-   "video": "https://www.youtube.com/watch?v=yrbJ1jX9ir4",
-   "text": "キム・ヘユンの成長ぶりと痛快な展開を楽しむ声が目立ちます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 97
+   "topic": "チャン・ナラ、証拠で逆転する痛快な弁論",
+   "search": "https://x.com/search?q=%E3%83%81%E3%83%A3%E3%83%B3%20lang%3Aja&f=live",
+   "q": "チャン",
+   "video": "https://www.youtube.com/watch?v=l-Pk_h64rB0",
+   "text": "韓国のファンの反応も最高でした😂 証拠で逆転する場面を痛快だと喜ぶ声が目立ちます！",
+   "len": 81
   },
   {
    "time": "11:30",
-   "topic": "『グッドパートナー2』 9話 キム・ソクフ…",
-   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
-   "q": "グッドパートナー2",
-   "video": "https://www.youtube.com/watch?v=j8-0JtD9vxc",
-   "text": "韓国のファンの反応も最高でした😂 キム・ソクフン演じる判事の裏表に怒る声と、判決への不満が多く見られます！",
-   "len": 105
+   "topic": "パク・ソンウン、キム・ナムギルらのバイ…",
+   "search": "https://x.com/search?q=%E3%83%91%E3%82%AF%20lang%3Aja&f=live",
+   "q": "パク",
+   "video": "https://www.youtube.com/watch?v=xzOZ1_gWv-k",
+   "text": "韓国でも話題になってます👀 キム・ナムギルの優しさと、バイクに乗る姿が格好いいという声が多いです！",
+   "len": 97
   },
   {
    "time": "13:00",
-   "topic": "『大脱出：都市怪談』第5話 壁の絵が動く？",
-   "search": "https://x.com/search?q=%E5%A4%A7%E8%84%B1%E5%87%BA%EF%BC%9A%E9%83%BD%E5%B8%82%E6%80%AA%E8%AB%87%20lang%3Aja&f=live",
-   "q": "大脱出：都市怪談",
-   "video": "https://www.youtube.com/watch?v=T3EgkzjYLiQ",
-   "text": "韓国でも話題になってます👀 今シーズンは怖さと主人公の成長に好感を持つ声が多いです！",
-   "len": 83
-  },
-  {
-   "time": "14:30",
-   "topic": "tvN『RPM』車勝元と金道勳の場面",
-   "search": "https://x.com/search?q=RPM%20lang%3Aja&f=live",
-   "q": "RPM",
-   "video": "https://www.youtube.com/watch?v=O_keBzgM-94",
-   "text": "韓国のコメント欄を見たら、子どもを厳しくしつける車勝元の姿に笑いが出ています！ わかる…！",
-   "len": 89
-  },
-  {
-   "time": "16:00",
-   "topic": "TWS ギョンミン「その男ここにいるじゃん」",
-   "search": "https://x.com/search?q=%23TWS%20lang%3Aja&f=live",
-   "q": "#TWS",
-   "video": "https://www.youtube.com/watch?v=2vGIPdi_7Tw",
-   "text": "韓国でもすごく盛り上がってます！ギョンミンの甘い声と歌唱に称賛が集まっています！",
-   "len": 80
-  },
-  {
-   "time": "17:30",
-   "topic": "『ノルミョン』ソウル歌謡祭1995 第2部予告",
-   "search": "https://x.com/search?q=%E3%83%8E%E3%83%AB%E3%83%9F%E3%83%A7%E3%83%B3%20lang%3Aja&f=live",
-   "q": "ノルミョン",
-   "video": "https://www.youtube.com/watch?v=jcfA8ooiaXg",
-   "text": "ミナミの歌声が絶賛され、出演者への応援の声が多く寄せられています！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 105
-  },
-  {
-   "time": "19:00",
-   "topic": "スマイルクリニック3話 ハイライト 規カツ",
-   "search": "https://x.com/search?q=%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF3%E8%A9%B1%20lang%3Aja&f=live",
-   "q": "スマイルクリニック3話",
-   "video": "https://www.youtube.com/watch?v=7gnUzSRM8JY",
-   "text": "韓国のファンの反応も最高でした😂 コメントでは、規カツの演技と笑いのツボが話題になっています！",
+   "topic": "『遊んでる場合じゃないよ』'95 MBCソウ…",
+   "search": "https://x.com/search?q=%E9%81%8A%E3%82%93%E3%81%A7%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E3%82%88%20lang%3Aja&f=live",
+   "q": "遊んでる場合じゃないよ",
+   "video": "https://www.youtube.com/watch?v=KVxkUAFlFh4",
+   "text": "韓国のコメント欄を見たら、ミナミの舞台に、90年代の感性を感じたという声が多いです！ わかる…！",
    "len": 93
   },
   {
-   "time": "20:30",
-   "topic": "Hearts2Hearts「we know ball」ダンス映像",
+   "time": "14:30",
+   "topic": "『グッドパートナー2』チャン・ナラの痛…",
+   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
+   "q": "グッドパートナー2",
+   "video": "https://www.youtube.com/watch?v=di-drxtM9fs",
+   "text": "韓国でもすごく盛り上がってます！法曹界への批判が現実を映しているという声が多く、チャン・ナラの演技も高く評価されています！",
+   "len": 122
+  },
+  {
+   "time": "16:00",
+   "topic": "『文武』ヤン・ヒョンミン、丹薬に頼る場面",
+   "search": "https://x.com/search?q=%E6%96%87%E6%AD%A6%20lang%3Aja&f=live",
+   "q": "文武",
+   "video": "https://www.youtube.com/watch?v=RXadxRCg7yU",
+   "text": "ヤン・ヒョンミンの演技が圧巻だという声が多く、史劇の出演者の演技力を称賛しています！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 123
+  },
+  {
+   "time": "17:30",
+   "topic": "『スマイルクリニック』規カツのハイライト",
+   "search": "https://x.com/search?q=%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20lang%3Aja&f=live",
+   "q": "スマイルクリニック",
+   "video": "https://www.youtube.com/watch?v=7gnUzSRM8JY",
+   "text": "韓国のファンの反応も最高でした😂 規カツのキャラクターや演技が面白いという声が多く、笑いどころを挙げるコメントが目立ちます！",
+   "len": 123
+  },
+  {
+   "time": "19:00",
+   "topic": "Hearts2Hearts「we know ball」パフォー…",
    "search": "https://x.com/search?q=%23Hearts2Hearts%20lang%3Aja&f=live",
    "q": "#Hearts2Hearts",
    "video": "https://www.youtube.com/watch?v=9crdDF_kBXg",
-   "text": "韓国でも話題になってます👀 コメントでは、長期練習生たちのダンスの完成度と、ジウのかっこよさが称賛されています！",
+   "text": "韓国でも話題になってます👀 メンバーのダンスの上手さを褒めるコメントが多く、特にYUHAとJUUNへの称賛が目立ちます！",
    "len": 111
   },
   {
+   "time": "20:30",
+   "topic": "tvN『ギフト』第6話先行公開・チャ・テフン",
+   "search": "https://x.com/search?q=%E3%82%AE%E3%83%95%E3%83%88%20lang%3Aja&f=live",
+   "q": "ギフト",
+   "video": "https://www.youtube.com/watch?v=sZefmfkYdBY",
+   "text": "韓国のコメント欄を見たら、投球フォームの美しさや、俳優が自ら演じた点を称賛する声が多い！ わかる…！",
+   "len": 99
+  },
+  {
    "time": "22:00",
-   "topic": "fromis_9「ヘイ、そこのミスター」カバー",
-   "search": "https://x.com/search?q=%E3%83%98%E3%82%A4%E3%80%81%E3%81%9D%E3%81%93%E3%81%AE%E3%83%9F%E3%82%B9%E3%82%BF%E3%83%BC%20lang%3Aja&f=live",
-   "q": "ヘイ、そこのミスター",
-   "video": "https://www.youtube.com/watch?v=pSF-GJ6ubug",
-   "text": "韓国のコメント欄を見たら、コメントでは、メンバーの可愛さと完成度の高いカバーステージが好評です！ わかる…！",
-   "len": 107
+   "topic": "『ノルミョンハニ』'95 MBC歌謡祭本選第2部",
+   "search": "https://x.com/search?q=%E3%83%8E%E3%83%AB%E3%83%9F%E3%83%A7%E3%83%B3%E3%83%8F%E3%83%8B%20lang%3Aja&f=live",
+   "q": "ノルミョンハニ",
+   "video": "https://www.youtube.com/watch?v=yL0w-waaW0k",
+   "text": "韓国でもすごく盛り上がってます！ロイ・キムの舞台に感動し、励まされたという声が多い！",
+   "len": 84
   }
  ]
 }
