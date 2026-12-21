@@ -4,6 +4,9 @@
 name: Live clips now
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/konbini.json"]   # a clip David sends goes live at once (2026-12-21)
   schedule:
     - cron: "20 7 * * *"   # 16:20 KST, just after the YouTube quota resets: new finds of the hot groups (until their end date)
 permissions:
