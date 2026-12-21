@@ -2,6 +2,20 @@
  "_note": "K-Food tab searches (both editions), one group per theme; each group runs first_run searches on its first night, then per_night in rotation (100 YouTube API units each). topic \"hot\" = a viral moment: runs every night until \"until\", before the rotation (not counted in KF_SEARCHES), category \"cat\", both regexes in \"require\" must match; node scripts/konbini.mjs out.json --hot runs only these. pin = also pinned at the top of All and Music until \"until\" (scripts/prio.mjs PRIO_PIN; live.js pin).",
  "groups": [
   {
+   "name": "studiochoom_2026_top10",
+   "topic": "hot",
+   "cat": "m",
+   "front": "2026-12-27",
+   "since": "2026-12-21",
+   "search_until": "2026-12-27",
+   "until": "2026-12-27",
+   "ids": [
+    "616-HqPQc9w"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-21 23:03: STUDIO CHOOM '2026 BEST PERFORMANCE TOP 10 [YEAR END]' (616-HqPQc9w) on the front of All / Music videos until 12/27, both editions. Pin review every two days."
+  },
+  {
    "name": "illit_underarrest_refrigerator_short",
    "topic": "hot",
    "cat": "m",
