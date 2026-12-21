@@ -1,35 +1,35 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "updated": "2026-12-15T05:00:28.015Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UCD-FzA88zVVGer4diFcYBlg",
-    "UCn3hCkj3xMnOkVEkw3G5CLQ",
-    "UCFQ5D7fQAHZ4AsfSal4AgIA"
+    "UCnRQgLid_0ePEXlrSQPNHrg",
+    "UCsnDrary1zSkV9RFyZ11K7w",
+    "UCi8WDd6UlZLAaQzdyqD6B-w"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-21）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-22）",
     "rows": [
-     "1. イリットのイロハとウォンヒのかわいいデュオ\n   イリットのイロハとウォンヒが息の合ったかわいいデュオを見せるショート動画です。ファンにはたまらない編集です。",
-     "2. CORTISの「サンタの帽子まで」ミッション映像\n   CORTISがサンタの帽子を目指すミッション形式の映像です。メンバーのやり取りを楽しめる内容です。",
-     "3. ILLIT「You_re_Under_Arrest」今回の映像\n   ILLITの「You_re_Under_Arrest」に関する映像です。説明は少ないですが、ファンなら注目の一本です。",
-     "4. イ・ソジン、ハン・ジミンに優しい先輩の姿\n   tvNSTORY『その辺の友達』の一場面で、イ・ソジンがハン・ジミンに買い物を勧める様子です。二人の掛け合いが見どころです。",
-     "5. Stray Kids フィリックス 猫のイラスト動画\n   Stray KidsのフィリックスがSKZ-REPLAY 2026 Pt.2のプロモーションに関連する投稿です。ファン向けの短い映像です。",
-     "6. チャン・ナラ、証拠で逆転する痛快な弁論\n   SBS金土ドラマ『グッドパートナー2』の場面で、キム・ヘユンの証拠を使ってチャン・ナラが反撃する弁論です。",
-     "7. チャン・ナラ対クォン・ヘヒョ、法廷の対決\n   SBSドラマ『グッドパートナー2』第10話の予告的な場面で、依頼人を守るチャン・ナラと裏取引をするクォン・ヘヒョの対立です。",
-     "8. イ・ホソン相談所、娘と婚約者への暴言\n   tvNSTORY『イ・ホソン相談所』の一場面です。結婚準備中の母親が娘と予備の婿に暴言を吐き、親子が衝突します。",
-     "9. パク・ソンウン、キム・ナムギルらのバイク旅\n   チャンネルAの『ロードマン』第1話です。俳優たちがバイクで江華島から日本を目指す旅を描きます。",
-     "10. ウム・ジウォン、48歳の美容法\n   MBC WORLDの動画で、女優ウム・ジウォンが毎朝のストレッチや手作りの塩茶、かっさマッサージなどの美容習慣を紹介します。"
+     "1. ILLIT ウォニの『もう可愛くない』瞬間\n   ライブ配信で見つけた面白い場面を集めたクリップです。ILLITのファンが楽しめる一本です。",
+     "2. CORTIS『whatsinmydraft』ショート動画\n   CORTISの公式チャンネルによるショート動画です。メンバーの日常的な一面が見られます。",
+     "3. V・BTS 中南米VLOG\n   BTSのVがラテンアメリカを訪れた様子を記録したVLOGです。現地での旅の風景が見られます。",
+     "4. ILLIT『You_re_Under_Arrest』\n   ILLITの『You_re_Under_Arrest』に関する動画です。説明文はありません。",
+     "5. イ・ソジン、ハン・ジミンに何でも買う優しい先輩\n   tvNストーリーの番組『그냥사람친구』の場面です。イ・ソジンがハン・ジミンに買い物をする様子が映ります。",
+     "6. 『Slow & Steady』パート3予告編\n   Netflixシリーズ『天天強烈に（천천히 강렬하게）』の第3部の予告編です。1960〜80年代の韓国芸能界が舞台です。",
+     "7. 『神の玉』6話 強ヘマンジュ×ヒョン・ボンシク\n   JTBCドラマ『神の玉』第6話の名場面です。刺客に襲われた危機の場面にムソンが現れます。",
+     "8. 『冷蔵庫を頼む』キム・プン×チェ・ヒョンソク対決\n   JTBCの料理番組『冷蔵庫を頼む』の放送回です。料理作家のキム・プンとシェフのチェ・ヒョンソクが対決し、ILLITのウォニも登場します。",
+     "9. パク・ソンウン、キム・ナムギル、チョン・ジヌンのバイク旅\n   チャンネルAの番組『ロードマン』第1話です。バイク好きの3人が旅に出る様子が描かれます。",
+     "10. 『高校刑事』親友の名前当てゲーム\n   映画『高校刑事』のスピンオフ的な場面です。俳優たちが親友の名前を当てるゲームをする様子が映ります。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-21）\n\n1. イリットのイロハとウォンヒのかわいいデュオ\n   イリットのイロハとウォンヒが息の合ったかわいいデュオを見せるショート動画です。ファンにはたまらない編集です。\n2. CORTISの「サンタの帽子まで」ミッション映像\n   CORTISがサンタの帽子を目指すミッション形式の映像です。メンバーのやり取りを楽しめる内容です。\n3. ILLIT「You_re_Under_Arrest」今回の映像\n   ILLITの「You_re_Under_Arrest」に関する映像です。説明は少ないですが、ファンなら注目の一本です。\n4. イ・ソジン、ハン・ジミンに優しい先輩の姿\n   tvNSTORY『その辺の友達』の一場面で、イ・ソジンがハン・ジミンに買い物を勧める様子です。二人の掛け合いが見どころです。\n5. Stray Kids フィリックス 猫のイラスト動画\n   Stray KidsのフィリックスがSKZ-REPLAY 2026 Pt.2のプロモーションに関連する投稿です。ファン向けの短い映像です。\n6. チャン・ナラ、証拠で逆転する痛快な弁論\n   SBS金土ドラマ『グッドパートナー2』の場面で、キム・ヘユンの証拠を使ってチャン・ナラが反撃する弁論です。\n7. チャン・ナラ対クォン・ヘヒョ、法廷の対決\n   SBSドラマ『グッドパートナー2』第10話の予告的な場面で、依頼人を守るチャン・ナラと裏取引をするクォン・ヘヒョの対立です。\n8. イ・ホソン相談所、娘と婚約者への暴言\n   tvNSTORY『イ・ホソン相談所』の一場面です。結婚準備中の母親が娘と予備の婿に暴言を吐き、親子が衝突します。\n9. パク・ソンウン、キム・ナムギルらのバイク旅\n   チャンネルAの『ロードマン』第1話です。俳優たちがバイクで江華島から日本を目指す旅を描きます。\n10. ウム・ジウォン、48歳の美容法\n   MBC WORLDの動画で、女優ウム・ジウォンが毎朝のストレッチや手作りの塩茶、かっさマッサージなどの美容習慣を紹介します。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-22）\n\n1. ILLIT ウォニの『もう可愛くない』瞬間\n   ライブ配信で見つけた面白い場面を集めたクリップです。ILLITのファンが楽しめる一本です。\n2. CORTIS『whatsinmydraft』ショート動画\n   CORTISの公式チャンネルによるショート動画です。メンバーの日常的な一面が見られます。\n3. V・BTS 中南米VLOG\n   BTSのVがラテンアメリカを訪れた様子を記録したVLOGです。現地での旅の風景が見られます。\n4. ILLIT『You_re_Under_Arrest』\n   ILLITの『You_re_Under_Arrest』に関する動画です。説明文はありません。\n5. イ・ソジン、ハン・ジミンに何でも買う優しい先輩\n   tvNストーリーの番組『그냥사람친구』の場面です。イ・ソジンがハン・ジミンに買い物をする様子が映ります。\n6. 『Slow & Steady』パート3予告編\n   Netflixシリーズ『天天強烈に（천천히 강렬하게）』の第3部の予告編です。1960〜80年代の韓国芸能界が舞台です。\n7. 『神の玉』6話 強ヘマンジュ×ヒョン・ボンシク\n   JTBCドラマ『神の玉』第6話の名場面です。刺客に襲われた危機の場面にムソンが現れます。\n8. 『冷蔵庫を頼む』キム・プン×チェ・ヒョンソク対決\n   JTBCの料理番組『冷蔵庫を頼む』の放送回です。料理作家のキム・プンとシェフのチェ・ヒョンソクが対決し、ILLITのウォニも登場します。\n9. パク・ソンウン、キム・ナムギル、チョン・ジヌンのバイク旅\n   チャンネルAの番組『ロードマン』第1話です。バイク好きの3人が旅に出る様子が描かれます。\n10. 『高校刑事』親友の名前当てゲーム\n   映画『高校刑事』のスピンオフ的な場面です。俳優たちが親友の名前を当てるゲームをする様子が映ります。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-12-21)",
+    "title": "🔥 Top 10 clips Korea is watching today (2026-12-22)",
     "rows": [
-     "1. CORTIS: \"Mission: Reach the Hat\" clip\n   A CORTIS clip built around a mission to reach a Santa hat. Fans can enjoy the members' playful interaction.",
-     "2. ILLIT \"You_re_Under_Arrest\" new video\n   A video related to ILLIT's \"You_re_Under_Arrest\". The description is brief, but it may interest fans of the group.",
-     "3. Lee Seo-jin buys Han Ji-min a card in \"Just Friends\"\n   A scene from tvN STORY's \"Just Friends\" where Lee Seo-jin, a caring senior, lets Han Ji-min pick anything she likes. Their banter is the highlight.",
-     "4. Stray Kids Felix cat-themed post\n   A Stray Kids post featuring Felix, tied to the \"SKZ-REPLAY 2026 Pt.2\" release. It is a short clip for fans.",
-     "5. Jang Nara's courtroom rebuttal in \"Good Partner 2\"\n   A scene from SBS's \"Good Partner 2\" where Jang Nara turns the case around with evidence found by Kim Hye-yoon, delivering a sharp courtroom rebuttal.",
-     "6. Jang Nara vs. Kwon Hae-hyo in \"Good Partner 2\" Ep. 10\n   A clip from Episode 10 of SBS's \"Good Partner 2\" showing Jang Nara protecting her client against Kwon Hae-hyo, who is accused of rigging the verdict.",
-     "7. Lee Ho-seon Counseling: mother's harsh words to daughter\n   A clip from tvN STORY's \"Lee Ho-seon Counseling Center\" where a mother's harsh remarks to her daughter and future son-in-law during wedding preparations spark a family clash.",
-     "8. \"Road Man\" Ep. 1: Park Sung-woong, Kim Nam-gil and Jung Jin-woon ride\n   Episode 1 of Channel A's \"Road Man\". Actors Park Sung-woong, Kim Nam-gil and Jung Jin-woon begin a motorbike road trip from Ganghwa Island toward Japan.",
-     "9. Uhm Ji-won, 48, shares her beauty routine\n   MBC WORLD video in which actress Uhm Ji-won, at 48, shares her beauty habits, including morning stretches, homemade salt tea, gua sha massage and beauty gadgets.",
-     "10. \"Love Actually\" Christmas surprise clip\n   A promotional clip for the re-release of \"Love Actually\" showing a couple caught on stage after the carols end. The film opens in theaters on December 23, 2026."
+     "1. CORTIS 'whatsinmydraft' short clip\n   A short clip from CORTIS's official channel, with no description given. Fans can see a casual side of the group.",
+     "2. V's VLOG in Latin America\n   BANGTAN TV's vlog following BTS member V during his trip in Latin America. Fans can see his travels there.",
+     "3. ILLIT 'You_re_Under_Arrest' video\n   A video titled 'You_re_Under_Arrest' from ILLIT's channel, with no description given. Fans of the group may want to check it out.",
+     "4. Lee Seo-jin treats Han Ji-min like a caring senior\n   A scene from tvN STORY's 'Just Human Friends' where Lee Seo-jin buys items for Han Ji-min. Fans of the cast may enjoy their easygoing friendship.",
+     "5. 'Tantara' Part 3 teaser | Netflix\n   The Part 3 teaser for the Netflix series 'Tantara', set in 1960s–80s Korean entertainment. It shows the story of people chasing success.",
+     "6. 'Divine Jewel' ep. 6: Kang Mal-geum in danger, Hyun Bong-sik appears\n   A scene from episode 6 of JTBC's 'Divine Jewel' where Kang Mal-geum faces assassins and Hyun Bong-sik arrives. Fans of the drama may want to watch the rescue moment.",
+     "7. 'Please Take Care of My Fridge': Kim Pung vs. Choi Hyun-seok\n   An episode of JTBC's cooking show 'Please Take Care of My Fridge', where chef Choi Hyun-seok and writer Kim Pung compete. ILLIT's Wonhee also appears in the clip.",
+     "8. 'Road Man' ep. 1: Park Sung-woong, Kim Nam-gil, Jung Jin-woon bike trip\n   The first episode of Channel A's 'Road Man', following three men who love motorbikes on a road trip. The show features their journey on the road.",
+     "9. 'High School Detective' best friend name game\n   A clip from the film 'High School Detective' showing the stars playing a game of naming best friends. It highlights the cast's on-screen chemistry.",
+     "10. XLOV T-Shop: everyday makeup and styling at the dorm\n   An XLOV vlog in which members try a slightly glamorous everyday makeup and hair styling at their dorm. Fans of the group can see their routine."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-12-21)\n\n1. CORTIS: \"Mission: Reach the Hat\" clip\n   A CORTIS clip built around a mission to reach a Santa hat. Fans can enjoy the members' playful interaction.\n2. ILLIT \"You_re_Under_Arrest\" new video\n   A video related to ILLIT's \"You_re_Under_Arrest\". The description is brief, but it may interest fans of the group.\n3. Lee Seo-jin buys Han Ji-min a card in \"Just Friends\"\n   A scene from tvN STORY's \"Just Friends\" where Lee Seo-jin, a caring senior, lets Han Ji-min pick anything she likes. Their banter is the highlight.\n4. Stray Kids Felix cat-themed post\n   A Stray Kids post featuring Felix, tied to the \"SKZ-REPLAY 2026 Pt.2\" release. It is a short clip for fans.\n5. Jang Nara's courtroom rebuttal in \"Good Partner 2\"\n   A scene from SBS's \"Good Partner 2\" where Jang Nara turns the case around with evidence found by Kim Hye-yoon, delivering a sharp courtroom rebuttal.\n6. Jang Nara vs. Kwon Hae-hyo in \"Good Partner 2\" Ep. 10\n   A clip from Episode 10 of SBS's \"Good Partner 2\" showing Jang Nara protecting her client against Kwon Hae-hyo, who is accused of rigging the verdict.\n7. Lee Ho-seon Counseling: mother's harsh words to daughter\n   A clip from tvN STORY's \"Lee Ho-seon Counseling Center\" where a mother's harsh remarks to her daughter and future son-in-law during wedding preparations spark a family clash.\n8. \"Road Man\" Ep. 1: Park Sung-woong, Kim Nam-gil and Jung Jin-woon ride\n   Episode 1 of Channel A's \"Road Man\". Actors Park Sung-woong, Kim Nam-gil and Jung Jin-woon begin a motorbike road trip from Ganghwa Island toward Japan.\n9. Uhm Ji-won, 48, shares her beauty routine\n   MBC WORLD video in which actress Uhm Ji-won, at 48, shares her beauty habits, including morning stretches, homemade salt tea, gua sha massage and beauty gadgets.\n10. \"Love Actually\" Christmas surprise clip\n   A promotional clip for the re-release of \"Love Actually\" showing a couple caught on stage after the carols end. The film opens in theaters on December 23, 2026.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2026-12-22)\n\n1. CORTIS 'whatsinmydraft' short clip\n   A short clip from CORTIS's official channel, with no description given. Fans can see a casual side of the group.\n2. V's VLOG in Latin America\n   BANGTAN TV's vlog following BTS member V during his trip in Latin America. Fans can see his travels there.\n3. ILLIT 'You_re_Under_Arrest' video\n   A video titled 'You_re_Under_Arrest' from ILLIT's channel, with no description given. Fans of the group may want to check it out.\n4. Lee Seo-jin treats Han Ji-min like a caring senior\n   A scene from tvN STORY's 'Just Human Friends' where Lee Seo-jin buys items for Han Ji-min. Fans of the cast may enjoy their easygoing friendship.\n5. 'Tantara' Part 3 teaser | Netflix\n   The Part 3 teaser for the Netflix series 'Tantara', set in 1960s–80s Korean entertainment. It shows the story of people chasing success.\n6. 'Divine Jewel' ep. 6: Kang Mal-geum in danger, Hyun Bong-sik appears\n   A scene from episode 6 of JTBC's 'Divine Jewel' where Kang Mal-geum faces assassins and Hyun Bong-sik arrives. Fans of the drama may want to watch the rescue moment.\n7. 'Please Take Care of My Fridge': Kim Pung vs. Choi Hyun-seok\n   An episode of JTBC's cooking show 'Please Take Care of My Fridge', where chef Choi Hyun-seok and writer Kim Pung compete. ILLIT's Wonhee also appears in the clip.\n8. 'Road Man' ep. 1: Park Sung-woong, Kim Nam-gil, Jung Jin-woon bike trip\n   The first episode of Channel A's 'Road Man', following three men who love motorbikes on a road trip. The show features their journey on the road.\n9. 'High School Detective' best friend name game\n   A clip from the film 'High School Detective' showing the stars playing a game of naming best friends. It highlights the cast's on-screen chemistry.\n10. XLOV T-Shop: everyday makeup and styling at the dorm\n   An XLOV vlog in which members try a slightly glamorous everyday makeup and hair styling at their dorm. Fans of the group can see their routine.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-21)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-22)",
     "rows": [
-     "1. CORTIS: \"Mission: Reach the Hat\" clip",
-     "2. ILLIT \"You_re_Under_Arrest\" new video",
-     "3. Lee Seo-jin buys Han Ji-min a card in \"Just Friends\"",
-     "4. Stray Kids Felix cat-themed post",
-     "5. Jang Nara's courtroom rebuttal in \"Good Partner 2\"",
-     "6. Jang Nara vs. Kwon Hae-hyo in \"Good Partner 2\" Ep. 10",
-     "7. Lee Ho-seon Counseling: mother's harsh words to daughter",
-     "8. \"Road Man\" Ep. 1: Park Sung-woong, Kim Nam-gil and Jung Jin-woon ride",
-     "9. Uhm Ji-won, 48, shares her beauty routine",
-     "10. \"Love Actually\" Christmas surprise clip"
+     "1. CORTIS 'whatsinmydraft' short clip",
+     "2. V's VLOG in Latin America",
+     "3. ILLIT 'You_re_Under_Arrest' video",
+     "4. Lee Seo-jin treats Han Ji-min like a caring senior",
+     "5. 'Tantara' Part 3 teaser | Netflix",
+     "6. 'Divine Jewel' ep. 6: Kang Mal-geum in danger, Hyun Bong-sik appears",
+     "7. 'Please Take Care of My Fridge': Kim Pung vs. Choi Hyun-seok",
+     "8. 'Road Man' ep. 1: Park Sung-woong, Kim Nam-gil, Jung Jin-woon bike trip",
+     "9. 'High School Detective' best friend name game",
+     "10. XLOV T-Shop: everyday makeup and styling at the dorm"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-21)\n\n1. CORTIS: \"Mission: Reach the Hat\" clip\n2. ILLIT \"You_re_Under_Arrest\" new video\n3. Lee Seo-jin buys Han Ji-min a card in \"Just Friends\"\n4. Stray Kids Felix cat-themed post\n5. Jang Nara's courtroom rebuttal in \"Good Partner 2\"\n6. Jang Nara vs. Kwon Hae-hyo in \"Good Partner 2\" Ep. 10\n7. Lee Ho-seon Counseling: mother's harsh words to daughter\n8. \"Road Man\" Ep. 1: Park Sung-woong, Kim Nam-gil and Jung Jin-woon ride\n9. Uhm Ji-won, 48, shares her beauty routine\n10. \"Love Actually\" Christmas surprise clip\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-22)\n\n1. CORTIS 'whatsinmydraft' short clip\n2. V's VLOG in Latin America\n3. ILLIT 'You_re_Under_Arrest' video\n4. Lee Seo-jin treats Han Ji-min like a caring senior\n5. 'Tantara' Part 3 teaser | Netflix\n6. 'Divine Jewel' ep. 6: Kang Mal-geum in danger, Hyun Bong-sik appears\n7. 'Please Take Care of My Fridge': Kim Pung vs. Choi Hyun-seok\n8. 'Road Man' ep. 1: Park Sung-woong, Kim Nam-gil, Jung Jin-woon bike trip\n9. 'High School Detective' best friend name game\n10. XLOV T-Shop: everyday makeup and styling at the dorm\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }
