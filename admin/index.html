@@ -346,6 +346,8 @@ tfoot td{font-weight:800;border-bottom:0}
     <div class="card top"><h3>인기 쇼츠 TOP 10</h3><ol id="topShorts"></ol></div>
     <div class="card top"><h3>인기 일반 영상 TOP 10</h3><ol id="topVideos"></ol></div>
   </div>
+  <h3 style="margin:18px 0 8px">내가 보낸 영상 반응 <small style="color:var(--muted);font-weight:400">유튜브 링크로 보낸 영상(scripts/konbini.json)만, 노출 기간이 남은 것 · 위 기준·기간 버튼을 따름 · 0회 = 아직 재생 없음</small></h3>
+  <div id="sentBox"><p class="empty">불러오는 중…</p></div>
 
   <h2>회원 통계</h2>
   <div class="card members">
@@ -820,7 +822,21 @@ function rows(el,items,unit){
   el.innerHTML=items.map(r=>{ const yt=/^[\w-]{11}$/.test(r.video_id);
     return `<li><img src="${yt?`https://i.ytimg.com/vi/${r.video_id}/mqdefault.jpg`:""}" alt="" loading="lazy"><div class="t"><a href="${yt?`https://www.youtube.com/watch?v=${r.video_id}`:esc(r.url||"#")}" target="_blank" rel="noopener">${esc(r.t)}</a><br><small style="color:var(--muted)">${esc(r.ch||"")}</small></div><span class="n">${nf(r.n)}${unit}</span></li>` }).join("");
 }
-async function loadTop(){
+/* clips David sent by link (scripts/konbini.json ids), one card per group, with this site's count for each — so one clip can be checked without the TOP 10 (2026-12-21) */
+async function loadSent(){
+  const box=$("#sentBox"), unit={plays:"회",likes:"개",comments:"개"}[metric], today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
+  try{
+    const [K,{data,error}]=await Promise.all([fetch("/scripts/konbini.json?"+Date.now()).then(r=>r.json()), sb.rpc("admin_top",{what:metric,period,lim:5000})]);
+    if(error) throw error;
+    const N=new Map((data||[]).map(r=>[r.video_id,+r.n]));
+    const G=(K.groups||[]).filter(g=>(g.ids||[]).length && (g.until||"")>=today).sort((x,y)=>(y.since||"")<(x.since||"")?-1:1);
+    if(!G.length){ box.innerHTML=`<p class="empty">노출 중인 보낸 영상이 없습니다</p>`; return }
+    box.innerHTML=G.map((g,i)=>`<div class="card top" style="margin-bottom:10px"><h3>${esc(g.name.replace(/_/g," "))} <small style="color:var(--muted);font-weight:400">${esc(g.since||"")} ~ ${esc(g.until)} · 합계 ${nf(g.ids.reduce((t,id)=>t+(N.get(id)||0),0))}${unit}</small></h3><ol id="sent${i}"></ol></div>`).join("");
+    await Promise.all(G.map(async(g,i)=>{ const L=await Promise.all(g.ids.map(async id=>({video_id:id,n:N.get(id)||0,...(await title(id))})));
+      L.sort((a,b)=>b.n-a.n); rows($("#sent"+i),L,unit) }));
+  }catch(e){ box.innerHTML=`<p class="empty">불러오지 못했습니다</p>` }
+}
+async function loadTop(){ loadSent();
   const unit={plays:"회",likes:"개",comments:"개"}[metric];
   ["#topShorts","#topVideos"].forEach(s=>$(s).innerHTML=`<li class="empty" style="display:block">불러오는 중…</li>`);
   const [{data,error},S]=await Promise.all([sb.rpc("admin_top",{what:metric,period,lim:400}), shortsSet()]);
