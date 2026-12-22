@@ -1,35 +1,35 @@
 {
- "date": "2026-12-22",
- "updated": "2026-12-15T05:00:28.015Z",
+ "date": "2026-12-23",
+ "updated": "2026-12-21T17:52:34.402Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UCnRQgLid_0ePEXlrSQPNHrg",
-    "UCsnDrary1zSkV9RFyZ11K7w",
-    "UCi8WDd6UlZLAaQzdyqD6B-w"
+    "UCgl55m7e8ulMedEJGEWonMg",
+    "UCrqIbSx_E0BMHp9LxUhFS4w",
+    "UCFd9V1ZDAH8ZAWcG---L6oA"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-22）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-23）",
     "rows": [
-     "1. ILLIT ウォニの『もう可愛くない』瞬間\n   ライブ配信で見つけた面白い場面を集めたクリップです。ILLITのファンが楽しめる一本です。",
-     "2. CORTIS『whatsinmydraft』ショート動画\n   CORTISの公式チャンネルによるショート動画です。メンバーの日常的な一面が見られます。",
-     "3. V・BTS 中南米VLOG\n   BTSのVがラテンアメリカを訪れた様子を記録したVLOGです。現地での旅の風景が見られます。",
-     "4. ILLIT『You_re_Under_Arrest』\n   ILLITの『You_re_Under_Arrest』に関する動画です。説明文はありません。",
-     "5. イ・ソジン、ハン・ジミンに何でも買う優しい先輩\n   tvNストーリーの番組『그냥사람친구』の場面です。イ・ソジンがハン・ジミンに買い物をする様子が映ります。",
-     "6. 『Slow & Steady』パート3予告編\n   Netflixシリーズ『天天強烈に（천천히 강렬하게）』の第3部の予告編です。1960〜80年代の韓国芸能界が舞台です。",
-     "7. 『神の玉』6話 強ヘマンジュ×ヒョン・ボンシク\n   JTBCドラマ『神の玉』第6話の名場面です。刺客に襲われた危機の場面にムソンが現れます。",
-     "8. 『冷蔵庫を頼む』キム・プン×チェ・ヒョンソク対決\n   JTBCの料理番組『冷蔵庫を頼む』の放送回です。料理作家のキム・プンとシェフのチェ・ヒョンソクが対決し、ILLITのウォニも登場します。",
-     "9. パク・ソンウン、キム・ナムギル、チョン・ジヌンのバイク旅\n   チャンネルAの番組『ロードマン』第1話です。バイク好きの3人が旅に出る様子が描かれます。",
-     "10. 『高校刑事』親友の名前当てゲーム\n   映画『高校刑事』のスピンオフ的な場面です。俳優たちが親友の名前を当てるゲームをする様子が映ります。"
+     "1. ウォンヒ、ファンの掛け声に跳ねて喜ぶ瞬間\n   ILLITの音楽番組ステージで、客席の大きな掛け声に喜ぶウォンヒのショート動画です。本番中の素直なリアクションが見どころです。",
+     "2. V、ラテンアメリカ旅のVLOG\n   BTSのVがラテンアメリカを訪れた様子を収めたVLOGです。詳しい内容は説明欄に記載がありません。",
+     "3. ILLIT『体ほう』チャレンジ、冷蔵庫を頼みま\n   ILLITが『冷蔵庫を頼む』に出演した際の映像です。説明欄の情報は少なく、番組の一場面として楽しめます。",
+     "4. CORTIS、スタイルテスト第2弾\n   CORTISのスタイルテスト動画の第2弾です。説明欄に詳細はありません。",
+     "5. 『議員さまが保佑し給う』第0話ティーザー\n   tvNドラマ『議員さまが保佑し給う』の第0話ティーザーです。金允錫と金宣浩の出会いを描いた予告で、1月16日に初放送されます。",
+     "6. 『ゆっくり、強烈に』パート3予告編\n   Netflixシリーズ『ゆっくり、強烈に』のパート3予告編です。1960〜80年代の韓国芸能界を舞台に、成功を夢見る人々の物語で、12月25日に配信されます。",
+     "7. チャン・ナラ×キム・ヘユン、トッポッキ食べ歩き\n   『スキマに時々』71回の先行公開映像で、チャン・ナラとキム・ヘユンが学生時代に通った店でトッポッキを食べる様子です。12月22日本放送です。",
+     "8. キム・プン、冷蔵庫を頼みま 中華料理対決\n   『冷蔵庫を頼む』のシェフ対決で、キム・プン作家の料理に驚くウォンヒの反応を収めた映像です。12月20日放送回です。",
+     "9. 『高校生刑事』第2弾予告編\n   ユン・ギョンホ、キム・ヘユン主演のコメディアクション映画『高校生刑事』の第2弾予告です。1月13日に劇場公開されます。",
+     "10. XLOV・ウミュティ、ホテルでのメイクとヘアスタイリング\n   XLOVのウミュティが宿舎でデイリーメイク風の華やかなメイク、ヘア、スタイリングを披露するVLOGです。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-22）\n\n1. ILLIT ウォニの『もう可愛くない』瞬間\n   ライブ配信で見つけた面白い場面を集めたクリップです。ILLITのファンが楽しめる一本です。\n2. CORTIS『whatsinmydraft』ショート動画\n   CORTISの公式チャンネルによるショート動画です。メンバーの日常的な一面が見られます。\n3. V・BTS 中南米VLOG\n   BTSのVがラテンアメリカを訪れた様子を記録したVLOGです。現地での旅の風景が見られます。\n4. ILLIT『You_re_Under_Arrest』\n   ILLITの『You_re_Under_Arrest』に関する動画です。説明文はありません。\n5. イ・ソジン、ハン・ジミンに何でも買う優しい先輩\n   tvNストーリーの番組『그냥사람친구』の場面です。イ・ソジンがハン・ジミンに買い物をする様子が映ります。\n6. 『Slow & Steady』パート3予告編\n   Netflixシリーズ『天天強烈に（천천히 강렬하게）』の第3部の予告編です。1960〜80年代の韓国芸能界が舞台です。\n7. 『神の玉』6話 強ヘマンジュ×ヒョン・ボンシク\n   JTBCドラマ『神の玉』第6話の名場面です。刺客に襲われた危機の場面にムソンが現れます。\n8. 『冷蔵庫を頼む』キム・プン×チェ・ヒョンソク対決\n   JTBCの料理番組『冷蔵庫を頼む』の放送回です。料理作家のキム・プンとシェフのチェ・ヒョンソクが対決し、ILLITのウォニも登場します。\n9. パク・ソンウン、キム・ナムギル、チョン・ジヌンのバイク旅\n   チャンネルAの番組『ロードマン』第1話です。バイク好きの3人が旅に出る様子が描かれます。\n10. 『高校刑事』親友の名前当てゲーム\n   映画『高校刑事』のスピンオフ的な場面です。俳優たちが親友の名前を当てるゲームをする様子が映ります。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-23）\n\n1. ウォンヒ、ファンの掛け声に跳ねて喜ぶ瞬間\n   ILLITの音楽番組ステージで、客席の大きな掛け声に喜ぶウォンヒのショート動画です。本番中の素直なリアクションが見どころです。\n2. V、ラテンアメリカ旅のVLOG\n   BTSのVがラテンアメリカを訪れた様子を収めたVLOGです。詳しい内容は説明欄に記載がありません。\n3. ILLIT『体ほう』チャレンジ、冷蔵庫を頼みま\n   ILLITが『冷蔵庫を頼む』に出演した際の映像です。説明欄の情報は少なく、番組の一場面として楽しめます。\n4. CORTIS、スタイルテスト第2弾\n   CORTISのスタイルテスト動画の第2弾です。説明欄に詳細はありません。\n5. 『議員さまが保佑し給う』第0話ティーザー\n   tvNドラマ『議員さまが保佑し給う』の第0話ティーザーです。金允錫と金宣浩の出会いを描いた予告で、1月16日に初放送されます。\n6. 『ゆっくり、強烈に』パート3予告編\n   Netflixシリーズ『ゆっくり、強烈に』のパート3予告編です。1960〜80年代の韓国芸能界を舞台に、成功を夢見る人々の物語で、12月25日に配信されます。\n7. チャン・ナラ×キム・ヘユン、トッポッキ食べ歩き\n   『スキマに時々』71回の先行公開映像で、チャン・ナラとキム・ヘユンが学生時代に通った店でトッポッキを食べる様子です。12月22日本放送です。\n8. キム・プン、冷蔵庫を頼みま 中華料理対決\n   『冷蔵庫を頼む』のシェフ対決で、キム・プン作家の料理に驚くウォンヒの反応を収めた映像です。12月20日放送回です。\n9. 『高校生刑事』第2弾予告編\n   ユン・ギョンホ、キム・ヘユン主演のコメディアクション映画『高校生刑事』の第2弾予告です。1月13日に劇場公開されます。\n10. XLOV・ウミュティ、ホテルでのメイクとヘアスタイリング\n   XLOVのウミュティが宿舎でデイリーメイク風の華やかなメイク、ヘア、スタイリングを披露するVLOGです。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-12-22)",
+    "title": "🔥 Top 10 clips Korea is watching today (2026-12-23)",
     "rows": [
-     "1. CORTIS 'whatsinmydraft' short clip\n   A short clip from CORTIS's official channel, with no description given. Fans can see a casual side of the group.",
-     "2. V's VLOG in Latin America\n   BANGTAN TV's vlog following BTS member V during his trip in Latin America. Fans can see his travels there.",
-     "3. ILLIT 'You_re_Under_Arrest' video\n   A video titled 'You_re_Under_Arrest' from ILLIT's channel, with no description given. Fans of the group may want to check it out.",
-     "4. Lee Seo-jin treats Han Ji-min like a caring senior\n   A scene from tvN STORY's 'Just Human Friends' where Lee Seo-jin buys items for Han Ji-min. Fans of the cast may enjoy their easygoing friendship.",
-     "5. 'Tantara' Part 3 teaser | Netflix\n   The Part 3 teaser for the Netflix series 'Tantara', set in 1960s–80s Korean entertainment. It shows the story of people chasing success.",
-     "6. 'Divine Jewel' ep. 6: Kang Mal-geum in danger, Hyun Bong-sik appears\n   A scene from episode 6 of JTBC's 'Divine Jewel' where Kang Mal-geum faces assassins and Hyun Bong-sik arrives. Fans of the drama may want to watch the rescue moment.",
-     "7. 'Please Take Care of My Fridge': Kim Pung vs. Choi Hyun-seok\n   An episode of JTBC's cooking show 'Please Take Care of My Fridge', where chef Choi Hyun-seok and writer Kim Pung compete. ILLIT's Wonhee also appears in the clip.",
-     "8. 'Road Man' ep. 1: Park Sung-woong, Kim Nam-gil, Jung Jin-woon bike trip\n   The first episode of Channel A's 'Road Man', following three men who love motorbikes on a road trip. The show features their journey on the road.",
-     "9. 'High School Detective' best friend name game\n   A clip from the film 'High School Detective' showing the stars playing a game of naming best friends. It highlights the cast's on-screen chemistry.",
-     "10. XLOV T-Shop: everyday makeup and styling at the dorm\n   An XLOV vlog in which members try a slightly glamorous everyday makeup and hair styling at their dorm. Fans of the group can see their routine."
+     "1. V's VLOG in Latin America\n   A VLOG from BTS member V covering his trip to Latin America. The description contains no further details.",
+     "2. ILLIT on Fridge Full of Ingredients with the challenge clip\n   An ILLIT appearance on the cooking show Refrigerator, Please, shown with the 'You're Under Arrest' challenge. The description is brief.",
+     "3. CORTIS style testing, part 2\n   Part 2 of CORTIS's style testing video. The description has no further details.",
+     "4. Teaser for EP.0 of 'My Ghostly Running Mate'\n   Teaser for episode 0 of the tvN drama 'My Ghostly Running Mate', featuring Kim Yun-seok and Kim Seon-ho's first encounter. It premieres January 16.",
+     "5. 'Tantara' Part 3 teaser | Netflix\n   Teaser for Part 3 of the Netflix series 'Tantara', set in 1960s–80s Korean entertainment and releasing December 25.",
+     "6. Jang Na-ra and Kim Hye-yoon eat tteokbokki at a childhood favorite\n   A preview of episode 71 of SBS's 'Whenever Possible', with Jang Na-ra and Kim Hye-yoon eating tteokbokki at a restaurant they loved as students. Full broadcast is December 22.",
+     "7. Kim Poong's Chinese dish and Wonhee's surprised reaction\n   A clip from Refrigerator, Please showing Kim Poong's dish with chili oil, tomato, and glass noodles, and Wonhee's wide-eyed reaction. Broadcast December 20.",
+     "8. 'High School Detective' second teaser\n   Second teaser for the comedy action film 'High School Detective', starring Yoon Kyung-ho and Kim Hye-yoon. It opens in theaters January 13.",
+     "9. XLOV's Umuti does a glam everyday makeup and hair routine\n   An XLOV VLOG in which Umuti shows a slightly glamorous everyday makeup, hair, and styling routine done in the dorm.",
+     "10. Kang So-ra tries Argentina's empanadas, recommended by Pani\n   A clip from 'Around the Globe 4' episode 9 where Kang So-ra tries beef and ham-cheese empanadas that Pani recommended in Argentina."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-12-22)\n\n1. CORTIS 'whatsinmydraft' short clip\n   A short clip from CORTIS's official channel, with no description given. Fans can see a casual side of the group.\n2. V's VLOG in Latin America\n   BANGTAN TV's vlog following BTS member V during his trip in Latin America. Fans can see his travels there.\n3. ILLIT 'You_re_Under_Arrest' video\n   A video titled 'You_re_Under_Arrest' from ILLIT's channel, with no description given. Fans of the group may want to check it out.\n4. Lee Seo-jin treats Han Ji-min like a caring senior\n   A scene from tvN STORY's 'Just Human Friends' where Lee Seo-jin buys items for Han Ji-min. Fans of the cast may enjoy their easygoing friendship.\n5. 'Tantara' Part 3 teaser | Netflix\n   The Part 3 teaser for the Netflix series 'Tantara', set in 1960s–80s Korean entertainment. It shows the story of people chasing success.\n6. 'Divine Jewel' ep. 6: Kang Mal-geum in danger, Hyun Bong-sik appears\n   A scene from episode 6 of JTBC's 'Divine Jewel' where Kang Mal-geum faces assassins and Hyun Bong-sik arrives. Fans of the drama may want to watch the rescue moment.\n7. 'Please Take Care of My Fridge': Kim Pung vs. Choi Hyun-seok\n   An episode of JTBC's cooking show 'Please Take Care of My Fridge', where chef Choi Hyun-seok and writer Kim Pung compete. ILLIT's Wonhee also appears in the clip.\n8. 'Road Man' ep. 1: Park Sung-woong, Kim Nam-gil, Jung Jin-woon bike trip\n   The first episode of Channel A's 'Road Man', following three men who love motorbikes on a road trip. The show features their journey on the road.\n9. 'High School Detective' best friend name game\n   A clip from the film 'High School Detective' showing the stars playing a game of naming best friends. It highlights the cast's on-screen chemistry.\n10. XLOV T-Shop: everyday makeup and styling at the dorm\n   An XLOV vlog in which members try a slightly glamorous everyday makeup and hair styling at their dorm. Fans of the group can see their routine.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2026-12-23)\n\n1. V's VLOG in Latin America\n   A VLOG from BTS member V covering his trip to Latin America. The description contains no further details.\n2. ILLIT on Fridge Full of Ingredients with the challenge clip\n   An ILLIT appearance on the cooking show Refrigerator, Please, shown with the 'You're Under Arrest' challenge. The description is brief.\n3. CORTIS style testing, part 2\n   Part 2 of CORTIS's style testing video. The description has no further details.\n4. Teaser for EP.0 of 'My Ghostly Running Mate'\n   Teaser for episode 0 of the tvN drama 'My Ghostly Running Mate', featuring Kim Yun-seok and Kim Seon-ho's first encounter. It premieres January 16.\n5. 'Tantara' Part 3 teaser | Netflix\n   Teaser for Part 3 of the Netflix series 'Tantara', set in 1960s–80s Korean entertainment and releasing December 25.\n6. Jang Na-ra and Kim Hye-yoon eat tteokbokki at a childhood favorite\n   A preview of episode 71 of SBS's 'Whenever Possible', with Jang Na-ra and Kim Hye-yoon eating tteokbokki at a restaurant they loved as students. Full broadcast is December 22.\n7. Kim Poong's Chinese dish and Wonhee's surprised reaction\n   A clip from Refrigerator, Please showing Kim Poong's dish with chili oil, tomato, and glass noodles, and Wonhee's wide-eyed reaction. Broadcast December 20.\n8. 'High School Detective' second teaser\n   Second teaser for the comedy action film 'High School Detective', starring Yoon Kyung-ho and Kim Hye-yoon. It opens in theaters January 13.\n9. XLOV's Umuti does a glam everyday makeup and hair routine\n   An XLOV VLOG in which Umuti shows a slightly glamorous everyday makeup, hair, and styling routine done in the dorm.\n10. Kang So-ra tries Argentina's empanadas, recommended by Pani\n   A clip from 'Around the Globe 4' episode 9 where Kang So-ra tries beef and ham-cheese empanadas that Pani recommended in Argentina.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-22)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-23)",
     "rows": [
-     "1. CORTIS 'whatsinmydraft' short clip",
-     "2. V's VLOG in Latin America",
-     "3. ILLIT 'You_re_Under_Arrest' video",
-     "4. Lee Seo-jin treats Han Ji-min like a caring senior",
+     "1. V's VLOG in Latin America",
+     "2. ILLIT on Fridge Full of Ingredients with the challenge clip",
+     "3. CORTIS style testing, part 2",
+     "4. Teaser for EP.0 of 'My Ghostly Running Mate'",
      "5. 'Tantara' Part 3 teaser | Netflix",
-     "6. 'Divine Jewel' ep. 6: Kang Mal-geum in danger, Hyun Bong-sik appears",
-     "7. 'Please Take Care of My Fridge': Kim Pung vs. Choi Hyun-seok",
-     "8. 'Road Man' ep. 1: Park Sung-woong, Kim Nam-gil, Jung Jin-woon bike trip",
-     "9. 'High School Detective' best friend name game",
-     "10. XLOV T-Shop: everyday makeup and styling at the dorm"
+     "6. Jang Na-ra and Kim Hye-yoon eat tteokbokki at a childhood favorite",
+     "7. Kim Poong's Chinese dish and Wonhee's surprised reaction",
+     "8. 'High School Detective' second teaser",
+     "9. XLOV's Umuti does a glam everyday makeup and hair routine",
+     "10. Kang So-ra tries Argentina's empanadas, recommended by Pani"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-22)\n\n1. CORTIS 'whatsinmydraft' short clip\n2. V's VLOG in Latin America\n3. ILLIT 'You_re_Under_Arrest' video\n4. Lee Seo-jin treats Han Ji-min like a caring senior\n5. 'Tantara' Part 3 teaser | Netflix\n6. 'Divine Jewel' ep. 6: Kang Mal-geum in danger, Hyun Bong-sik appears\n7. 'Please Take Care of My Fridge': Kim Pung vs. Choi Hyun-seok\n8. 'Road Man' ep. 1: Park Sung-woong, Kim Nam-gil, Jung Jin-woon bike trip\n9. 'High School Detective' best friend name game\n10. XLOV T-Shop: everyday makeup and styling at the dorm\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-23)\n\n1. V's VLOG in Latin America\n2. ILLIT on Fridge Full of Ingredients with the challenge clip\n3. CORTIS style testing, part 2\n4. Teaser for EP.0 of 'My Ghostly Running Mate'\n5. 'Tantara' Part 3 teaser | Netflix\n6. Jang Na-ra and Kim Hye-yoon eat tteokbokki at a childhood favorite\n7. Kim Poong's Chinese dish and Wonhee's surprised reaction\n8. 'High School Detective' second teaser\n9. XLOV's Umuti does a glam everyday makeup and hair routine\n10. Kang So-ra tries Argentina's empanadas, recommended by Pani\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }
