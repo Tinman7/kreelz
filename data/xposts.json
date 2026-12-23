@@ -1,48 +1,48 @@
 {
- "date": "2026-12-23",
- "artist": "BTS",
- "actor": "Park Bo-gum",
+ "date": "2026-12-24",
+ "artist": "ILLIT",
+ "actor": "Kim Seon-ho",
  "posts": [
   {
    "time": "08:00",
-   "label": "카테고리: Kビューティー",
-   "text": "💄Kビューティーでいま見られているクリップ\n注目：肌メイクが絶対必要な理由\n▶ https://kreelz.com/jp/k/beauty/\n#韓国コスメ #Kビューティー",
-   "len": 126
+   "label": "카테고리: Kトラベル＆フード",
+   "text": "🍜Kトラベル＆フードでいま見られているクリップ\n注目：美味しい部位だけ選んで食べたい時\n▶ https://kreelz.com/jp/k/food/\n#韓国グルメ #韓国旅行",
+   "len": 133
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（12/23）\n1. ウォンヒ、ファンの掛け声に跳ねて喜ぶ瞬間\n2. V、ラテンアメリカ旅のVLOG\n3. ILLIT『体ほう』チャレンジ、冷蔵庫を頼みま\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 227
+   "text": "📰3分でわかる今日の韓国エンタメ（12/24）\n1. 姉妹デュオ ILLIT・ウォンヒ・ミンジュ\n2. ILLIT「Pop (Holiday Ver.)」特別映像\n3. BTS Vのラテンアメリカ旅行VLOG\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 221
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "パク・ボゴムの一番好きなビジュアルの瞬間は？✨\n#パクボゴム #韓国俳優",
-   "len": 68
+   "text": "ILLITの曲で、いま一番リピートしてるのは？🎧\nリプで教えてください！\n#ILLIT #アイリット",
+   "len": 85
   },
   {
    "time": "19:00",
-   "label": "아티스트: BTS",
-   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：V’s VLOG in Latin America\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
-   "len": 131
+   "label": "아티스트: ILLIT",
+   "text": "🔥ILLIT（アイリット）の最新ショート・動画まとめ\nいま話題：ILLIT (アイリット) 'Pop (Holiday Ver.)' スペシャルフィルム\n▶ https://kreelz.com/jp/k/illit/\n#ILLIT #アイリット #KPOP",
+   "len": 168
   },
   {
    "time": "22:00",
-   "label": "배우: Park Bo-gum",
-   "text": "🎬パク・ボゴムの最新動画まとめ\nいま話題：[スペシャル先行公開] 女性たちを武装解除させたパク・ボゴムの一言 ㄷㄷ\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/park-bo-gum/\n#パクボゴム #韓国俳優",
-   "len": 201
+   "label": "배우: Kim Seon-ho",
+   "text": "🎬キム・ソンホの最新動画まとめ\nいま話題：[奇妙な出会いティーザー] 私が見える…？キム・ユンソクを見分けた唯一の人、キム・ソンホ！ただ事では…\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/kim-seon-ho/\n#キムソンホ #韓国俳優",
+   "len": 232
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "BTS 최신 일본어 글",
-    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
+    "label": "ILLIT 최신 일본어 글",
+    "url": "https://x.com/search?q=%23ILLIT%20lang%3Aja&f=live"
    },
    {
-    "label": "パク・ボゴム 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%83%91%E3%82%AF%E3%83%9C%E3%82%B4%E3%83%A0%20lang%3Aja&f=live"
+    "label": "キム・ソンホ 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%82%AD%E3%83%A0%E3%82%BD%E3%83%B3%E3%83%9B%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "12/23",
+  "date": "12/24",
   "rows": [
+   {
+    "t": "ILLIT (アイリット) 'Pop (Holiday Ver.)' スペシャルフィルム",
+    "ch": "HYBE LABELS",
+    "v": 3318421
+   },
    {
     "t": "BTS in São Paulo 予告",
     "ch": "BANGTANTV",
-    "v": 2445876
+    "v": 3051826
    },
    {
     "t": "style testing pt.2",
     "ch": "CORTIS",
-    "v": 2007710
+    "v": 2235963
    },
    {
-    "t": "ジョングク、テヒョンのクレイジーなシンクロ率?!",
-    "ch": "대파민",
-    "v": 1015152
+    "t": "そんなに長いならここにあるじゃん",
+    "ch": "ILLIT",
+    "v": 1792006
    },
    {
-    "t": "この村では村長がヤン・ジョンウォンです",
-    "ch": "ENHYPEN",
-    "v": 979362
-   },
-   {
-    "t": "急に出たBAD ダンスに大騒ぎのアーミー?!",
-    "ch": "대파민",
-    "v": 946836
+    "t": "oftheblue(オブ・ザ・ブルー) 「風船人間(Aerotherapy)」_Imagined_Artwork_Fin",
+    "ch": "JYP Entertainment",
+    "v": 1677883
    }
   ],
   "url": "kreelz.com/jp",
@@ -103,93 +103,93 @@
  "replies10": [
   {
    "time": "08:30",
-   "topic": "ILLIT『体ほう』チャレンジ、冷蔵庫を頼…",
-   "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
-   "q": "#アイリット",
-   "video": "https://www.youtube.com/watch?v=Amd5zq8ZsW4",
-   "text": "韓国でも話題になってます👀 冷蔵庫番組の出演者たちの掛け合いや、シェフたちの可愛さに笑ったという声が多いです！",
-   "len": 109
+   "topic": "Coupang Play「スマイルクリニック」第4…",
+   "search": "https://x.com/search?q=%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20lang%3Aja&f=live",
+   "q": "スマイルクリニック",
+   "video": "https://www.youtube.com/watch?v=CTlNH6ZaIU8",
+   "text": "韓国のコメント欄を見たら、キュウカツの変身ぶりが笑えると好評。シーズン通して面白いという声が多いです！ わかる…！",
+   "len": 113
   },
   {
    "time": "10:00",
-   "topic": "『議員さまが保佑し給う』第0話ティーザー",
-   "search": "https://x.com/search?q=%E8%AD%B0%E5%93%A1%E3%81%95%E3%81%BE%E3%81%8C%E4%BF%9D%E4%BD%91%E3%81%97%E7%B5%A6%E3%81%86%20lang%3Aja&f=live",
-   "q": "議員さまが保佑し給う",
+   "topic": "tvN「議員様が守ってくださる」ティーザー",
+   "search": "https://x.com/search?q=%E8%AD%B0%E5%93%A1%E6%A7%98%E3%81%8C%E5%AE%88%E3%81%A3%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%82%8B%20lang%3Aja&f=live",
+   "q": "議員様が守ってくださる",
    "video": "https://www.youtube.com/watch?v=wsoCZC_kvz8",
-   "text": "韓国のコメント欄を見たら、キム・ソノの演技やコミカルな雰囲気に期待する声が多いです！ わかる…！",
-   "len": 95
+   "text": "韓国でもすごく盛り上がってます！キム・ソンホの演技とコミカルな表情が好評。ロコも上手だと喜ぶ声が多いです！",
+   "len": 106
   },
   {
    "time": "11:30",
-   "topic": "『ゆっくり、強烈に』パート3予告編",
-   "search": "https://x.com/search?q=%E3%82%86%E3%81%A3%E3%81%8F%E3%82%8A%E3%80%81%E5%BC%B7%E7%83%88%E3%81%AB%20lang%3Aja&f=live",
-   "q": "ゆっくり、強烈に",
-   "video": "https://www.youtube.com/watch?v=Tq9fzp-Xf0o",
-   "text": "韓国でもすごく盛り上がってます！今年最高のドラマだという評価や、結末への心配の声が多いです！",
-   "len": 92
+   "topic": "SBS「ヌマンナミン」71話先行公開",
+   "search": "https://x.com/search?q=%E3%83%8C%E3%83%9E%E3%83%B3%E3%83%8A%E3%83%9F%E3%83%B3%20lang%3Aja&f=live",
+   "q": "ヌマンナミン",
+   "video": "https://www.youtube.com/watch?v=jJu1k8xqdlM",
+   "text": "チャン・ナラの寄付のニュースに感動したという声が多く、出演者への好感も目立ちます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 121
   },
   {
    "time": "13:00",
-   "topic": "チャン・ナラ×キム・ヘユン、トッポッキ…",
-   "search": "https://x.com/search?q=%E3%83%81%E3%83%A3%E3%83%B3%20lang%3Aja&f=live",
-   "q": "チャン",
-   "video": "https://www.youtube.com/watch?v=jJu1k8xqdlM",
-   "text": "キム・ヘユンへの愛情や、おいしそうな食べ物に食欲をそそられたという声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 119
-  },
-  {
-   "time": "14:30",
-   "topic": "キム・プン、冷蔵庫を頼みま 中華料理対決",
-   "search": "https://x.com/search?q=%E3%82%AD%E3%83%A0%20lang%3Aja&f=live",
-   "q": "キム",
-   "video": "https://www.youtube.com/watch?v=hjwKp63uvQs",
-   "text": "韓国のファンの反応も最高でした😂 キム・プンの料理が意外にまともだったことに笑う声が多いです！",
-   "len": 93
-  },
-  {
-   "time": "16:00",
-   "topic": "『高校生刑事』第2弾予告編",
-   "search": "https://x.com/search?q=%E9%AB%98%E6%A0%A1%E7%94%9F%E5%88%91%E4%BA%8B%20lang%3Aja&f=live",
-   "q": "高校生刑事",
-   "video": "https://www.youtube.com/watch?v=_lKC1oJ35Go",
-   "text": "韓国でも話題になってます👀 子役出身のユン・ギョンホと、アクションのキム・ヘユンのコンビに期待する声が多いです！",
-   "len": 111
-  },
-  {
-   "time": "17:30",
-   "topic": "XLOV・ウミュティ、ホテルでのメイクとヘ…",
-   "search": "https://x.com/search?q=XLOV%20lang%3Aja&f=live",
-   "q": "XLOV",
-   "video": "https://www.youtube.com/watch?v=lQVQQAVsE3Y",
-   "text": "韓国のコメント欄を見たら、メイクの腕前への感嘆と、メンバーのおしゃべりを見るのが好きだという声が多いです！ わかる…！",
+   "topic": "Netflix「ゆっくり、激しく」パート3予告編",
+   "search": "https://x.com/search?q=%E3%82%86%E3%81%A3%E3%81%8F%E3%82%8A%E3%80%81%E6%BF%80%E3%81%97%E3%81%8F%20lang%3Aja&f=live",
+   "q": "ゆっくり、激しく",
+   "video": "https://www.youtube.com/watch?v=Tq9fzp-Xf0o",
+   "text": "韓国のファンの反応も最高でした😂 今年最高のドラマだという声が多く、結末がハッピーエンドになるよう願う声も目立ちます！",
    "len": 117
   },
   {
+   "time": "14:30",
+   "topic": "JTBC「冷蔵庫をお願い」キム・プンとチェ…",
+   "search": "https://x.com/search?q=%E5%86%B7%E8%94%B5%E5%BA%AB%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%20lang%3Aja&f=live",
+   "q": "冷蔵庫をお願い",
+   "video": "https://www.youtube.com/watch?v=hjwKp63uvQs",
+   "text": "韓国でも話題になってます👀 キム・プンとチェ・ヒョンソクの組み合わせが面白いという声が多く、ウォンヒの反応も人気です！",
+   "len": 117
+  },
+  {
+   "time": "16:00",
+   "topic": "済州溶岩海水を使ったカルグクス店",
+   "search": "https://x.com/search?q=%E6%B8%88%E5%B7%9E%E6%BA%B6%E5%B2%A9%E6%B5%B7%E6%B0%B4%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%82%AB%E3%83%AB%E3%82%B0%E3%82%AF%E3%82%B9%E5%BA%97%20lang%3Aja&f=live",
+   "q": "済州溶岩海水を使ったカルグクス店",
+   "video": "https://www.youtube.com/watch?v=iXfDEzwKCLc",
+   "text": "韓国のコメント欄を見たら、溶岩海水の宣伝が多いという声や、広告が増えたという指摘が目立ちます！ わかる…！",
+   "len": 105
+  },
+  {
+   "time": "17:30",
+   "topic": "XLOV「T-Shop」宿舎で楽しむデイリーメイク",
+   "search": "https://x.com/search?q=T-Shop%20lang%3Aja&f=live",
+   "q": "T-Shop",
+   "video": "https://www.youtube.com/watch?v=lQVQQAVsE3Y",
+   "text": "韓国でもすごく盛り上がってます！ウムティのメイクの腕前に感心する声や、おしゃべりを聞くのが好きという声が多いです！",
+   "len": 114
+  },
+  {
    "time": "19:00",
-   "topic": "パニ、アルゼンチン名物エンパナーダにカ…",
-   "search": "https://x.com/search?q=%E3%83%91%E3%83%8B%E3%80%81%E3%82%A2%E3%83%AB%E3%82%BC%E3%83%B3%E3%83%81%E3%83%B3%E5%90%8D%E7%89%A9%E3%82%A8%E3%83%B3%E3%83%91%E3%83%8A%E3%83%BC%20lang%3Aja&f=live",
-   "q": "パニ、アルゼンチン名物エンパナー",
-   "video": "https://www.youtube.com/watch?v=YNkze3ko_5w",
-   "text": "韓国でもすごく盛り上がってます！パニを『オッパ』と呼ぶ姿が不自然だと笑う声や、カン・ソラの旅に共感する声が多いです！",
-   "len": 116
+   "topic": "ILLIT『체포하겠어』冷蔵庫をお願い出演",
+   "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
+   "q": "#アイリット",
+   "video": "https://www.youtube.com/watch?v=Amd5zq8ZsW4",
+   "text": "メンバーの楽しそうな姿や、シェフたちの可愛らしさに笑ったという声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 115
   },
   {
    "time": "20:30",
-   "topic": "BTS サンパウロ予告映像",
+   "topic": "BTS×IShowSpeed シンガポールコラボ",
    "search": "https://x.com/search?q=%23%E9%98%B2%E5%BC%BE%E5%B0%91%E5%B9%B4%E5%9B%A3%20lang%3Aja&f=live",
    "q": "#防弾少年団",
-   "video": "https://www.youtube.com/watch?v=mVFWOh-EB9A",
-   "text": "クリスマスの贈り物に喜び、ブラジルで撮ったRun BTSを楽しみにする声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 116
+   "video": "https://www.youtube.com/watch?v=mJ5UV2rmv3w",
+   "text": "韓国のファンの反応も最高でした😂 意外なコラボだったという反応や、年末のコラボに笑う声が多いです！",
+   "len": 97
   },
   {
    "time": "22:00",
-   "topic": "LE SSERAFIM「got it 🦟❗️」",
-   "search": "https://x.com/search?q=%23%E3%83%AB%E3%82%BB%E3%83%A9%E3%83%95%E3%82%A3%E3%83%A0%20lang%3Aja&f=live",
-   "q": "#ルセラフィム",
-   "video": "https://www.youtube.com/watch?v=jhxvdU3h4us",
-   "text": "韓国のファンの反応も最高でした😂 メンバーたちの可愛らしいやりとりに笑い、ビジュアルも絶賛されています！",
-   "len": 103
+   "topic": "TXT『Drive is...』ドライブ映像",
+   "search": "https://x.com/search?q=%23%E3%83%88%E3%82%A5%E3%83%90%20lang%3Aja&f=live",
+   "q": "#トゥバ",
+   "video": "https://www.youtube.com/watch?v=A-rviyj9KOo",
+   "text": "韓国でも話題になってます👀 メンバー同士の気遣いや、ヨンジュンの優しさを褒める声が多いです！",
+   "len": 91
   }
  ]
 }
