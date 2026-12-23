@@ -2,6 +2,20 @@
  "_note": "K-Food tab searches (both editions), one group per theme; each group runs first_run searches on its first night, then per_night in rotation (100 YouTube API units each). topic \"hot\" = a viral moment: runs every night until \"until\", before the rotation (not counted in KF_SEARCHES), category \"cat\", both regexes in \"require\" must match; node scripts/konbini.mjs out.json --hot runs only these. pin = also pinned at the top of All and Music until \"until\" (scripts/prio.mjs PRIO_PIN; live.js pin).",
  "groups": [
   {
+   "name": "illit_underarrest_ot5_tour",
+   "topic": "hot",
+   "cat": "m",
+   "front": "2026-12-27",
+   "since": "2026-12-23",
+   "search_until": "2026-12-27",
+   "until": "2026-12-27",
+   "ids": [
+    "RFpGwP-I_zs"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-23 21:32: ILLIT tour stage, all five members — \"You're Under Arrest\" OT5 Performance (RFpGwP-I_zs), both editions, on the front of All/Music until 12/27."
+  },
+  {
    "name": "illit_pop_holiday_film",
    "topic": "hot",
    "cat": "m",
