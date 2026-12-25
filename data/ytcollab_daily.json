@@ -1,35 +1,35 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "updated": "2026-12-21T17:52:34.402Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UCMrnSM8ps4JyddymLpWUmSA",
-    "UC3d6KF5bWIM9R8iU_9rAajw",
-    "UCYdyJg7cVTx0BCNmS26sPEw"
+    "UCDQwm1SRCwRA8APc5GN5fHg",
+    "UC2zjne2yjqx1fZ19ixdsN5A",
+    "UCtvnZga6nQyHc_x9_GRWxlA"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-25）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-26）",
     "rows": [
-     "1. アイリット・ウォニの成長した歌声\n   ILLITのウォニが歌う『アーモンドチョコレート』の映像。歌唱力が伸びた姿を見たいファンに向けた短いクリップです。",
-     "2. ILLIT『体逮捕しに来た』映像\n   ILLITの楽曲『体逮捕しに来た』の映像です。メンバーのモカの復帰を喜ぶファンが多く見ると思われます。",
-     "3. ILLIT『Pop』ホリデー・ヴァージョン特別映像\n   ILLITの『Pop (Holiday Ver.)』に関する特別映像です。ホリデーバージョンの雰囲気を楽しみたいファン向けです。",
-     "4. BTS、IShowSpeed、シンガポールで『Let’s Go!』\n   BTSがIShowSpeedとシンガポールで『Let’s Go!』を披露した映像です。BTSとIShowSpeedの共演を見たいファン向けです。",
-     "5. Netflix『天天に強烈に』先行公開映像\n   Netflixドラマ『天天に強烈に』の先行公開映像です。持つ者と持たざる者に分かれた東区とジェゴンの友情が描かれます。",
-     "6. 『ティムマンナミョン』チャン・ナラ×キム・ヘユン、 トッポッキ大食い\n   SBSバラエティ『ティムマンナミョン』第71回の先行公開映像です。チャン・ナラとキム・ヘユンが学生時代の思い出のトッポッキを食べます。",
-     "7. 映画『高校生刑事』2次予告編\n   映画『高校生刑事』の2次予告編です。ユン・ギョンホとキム・ヘユンが出演するコミカルなアクション捜査劇です。",
-     "8. tvN 2027年ドラマラインナップ\n   tvNが2027年に放送するドラマの作品紹介映像です。多彩なラインナップを知りたいファン向けです。",
-     "9. 『恋愛乗り換え5』カムバック予告編\n   TVINGオリジナルのリアリティ番組『恋愛乗り換え5』のカムバック予告編です。2027年1月27日に独占配信されます。",
-     "10. 韓国唯一、溶岩海水のカルグクス\n   済州の溶岩海水で麺を作ったカルグクス店を紹介する映像です。独特の食材に関心があるグルメ好き向けです。"
+     "1. ILLIT ウォニの末っ子への接し方が可愛い映像\n   ILLITのウォニが妹のような存在のメンバーに見せる姿を収めた映像。ふだんの姿とのギャップが楽しめます。",
+     "2. ILLIT「hush hush hush」\n   ILLITのYouTubeチャンネルに投稿された楽曲「hush hush hush」の動画です。説明文はありません。",
+     "3. ILLIT「Pop (Holiday Ver.)」スペシャルフィルム\n   ILLITの「Pop (Holiday Ver.)」のスペシャルフィルムです。ホリデーバージョンならではの映像を楽しめます。",
+     "4. 2026 歌謡大典30 2日目 レッドカーペット\n   2026年の歌謡大典30周年、2日目のレッドカーペットの様子です。多くのK-POPアーティストの登場を見られます。",
+     "5. ネットフリックス「ゆっくり、強烈に」先行公開\n   ドラマ『ゆっくり、強烈に』の先行公開映像で、ドングとジェクワンの友情が揺らぐ場面が描かれます。",
+     "6. 「グッドパートナー2」第11話先行公開\n   ドラマ『グッドパートナー2』第11話の先行公開映像です。チャン・ナラの隣で支えるピョ・ジフンの姿が描かれます。",
+     "7. K-会社員の月曜日の姿 #大脱出都市怪談\n   TVINGオリジナル『大脱出：都市怪談』の一場面を切り抜いたクリップです。出演者たちの怯えた様子が見どころです。",
+     "8. スジ「退勤」ショート｜TVING『ユ・クイズ・オン・ザ・ブロック』\n   『ユ・クイズ・オン・ザ・ブロック』に出演したスジの退勤シーンを切り抜いた映像です。",
+     "9. 『シンビョン・ザ・ムービー：軍病院に幽霊が住む』レビュー予告編\n   笑いと恐怖を併せ持つ映画『シンビョン・ザ・ムービー』のレビュー予告編です。12月30日に韓国で劇場公開されます。",
+     "10. 韓国唯一の溶岩海水カルグクス\n   済州島の溶岩海水で生地を作ったカルグクスを紹介する食べ歩き動画です。店の食感や味が見どころです。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-25）\n\n1. アイリット・ウォニの成長した歌声\n   ILLITのウォニが歌う『アーモンドチョコレート』の映像。歌唱力が伸びた姿を見たいファンに向けた短いクリップです。\n2. ILLIT『体逮捕しに来た』映像\n   ILLITの楽曲『体逮捕しに来た』の映像です。メンバーのモカの復帰を喜ぶファンが多く見ると思われます。\n3. ILLIT『Pop』ホリデー・ヴァージョン特別映像\n   ILLITの『Pop (Holiday Ver.)』に関する特別映像です。ホリデーバージョンの雰囲気を楽しみたいファン向けです。\n4. BTS、IShowSpeed、シンガポールで『Let’s Go!』\n   BTSがIShowSpeedとシンガポールで『Let’s Go!』を披露した映像です。BTSとIShowSpeedの共演を見たいファン向けです。\n5. Netflix『天天に強烈に』先行公開映像\n   Netflixドラマ『天天に強烈に』の先行公開映像です。持つ者と持たざる者に分かれた東区とジェゴンの友情が描かれます。\n6. 『ティムマンナミョン』チャン・ナラ×キム・ヘユン、 トッポッキ大食い\n   SBSバラエティ『ティムマンナミョン』第71回の先行公開映像です。チャン・ナラとキム・ヘユンが学生時代の思い出のトッポッキを食べます。\n7. 映画『高校生刑事』2次予告編\n   映画『高校生刑事』の2次予告編です。ユン・ギョンホとキム・ヘユンが出演するコミカルなアクション捜査劇です。\n8. tvN 2027年ドラマラインナップ\n   tvNが2027年に放送するドラマの作品紹介映像です。多彩なラインナップを知りたいファン向けです。\n9. 『恋愛乗り換え5』カムバック予告編\n   TVINGオリジナルのリアリティ番組『恋愛乗り換え5』のカムバック予告編です。2027年1月27日に独占配信されます。\n10. 韓国唯一、溶岩海水のカルグクス\n   済州の溶岩海水で麺を作ったカルグクス店を紹介する映像です。独特の食材に関心があるグルメ好き向けです。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-26）\n\n1. ILLIT ウォニの末っ子への接し方が可愛い映像\n   ILLITのウォニが妹のような存在のメンバーに見せる姿を収めた映像。ふだんの姿とのギャップが楽しめます。\n2. ILLIT「hush hush hush」\n   ILLITのYouTubeチャンネルに投稿された楽曲「hush hush hush」の動画です。説明文はありません。\n3. ILLIT「Pop (Holiday Ver.)」スペシャルフィルム\n   ILLITの「Pop (Holiday Ver.)」のスペシャルフィルムです。ホリデーバージョンならではの映像を楽しめます。\n4. 2026 歌謡大典30 2日目 レッドカーペット\n   2026年の歌謡大典30周年、2日目のレッドカーペットの様子です。多くのK-POPアーティストの登場を見られます。\n5. ネットフリックス「ゆっくり、強烈に」先行公開\n   ドラマ『ゆっくり、強烈に』の先行公開映像で、ドングとジェクワンの友情が揺らぐ場面が描かれます。\n6. 「グッドパートナー2」第11話先行公開\n   ドラマ『グッドパートナー2』第11話の先行公開映像です。チャン・ナラの隣で支えるピョ・ジフンの姿が描かれます。\n7. K-会社員の月曜日の姿 #大脱出都市怪談\n   TVINGオリジナル『大脱出：都市怪談』の一場面を切り抜いたクリップです。出演者たちの怯えた様子が見どころです。\n8. スジ「退勤」ショート｜TVING『ユ・クイズ・オン・ザ・ブロック』\n   『ユ・クイズ・オン・ザ・ブロック』に出演したスジの退勤シーンを切り抜いた映像です。\n9. 『シンビョン・ザ・ムービー：軍病院に幽霊が住む』レビュー予告編\n   笑いと恐怖を併せ持つ映画『シンビョン・ザ・ムービー』のレビュー予告編です。12月30日に韓国で劇場公開されます。\n10. 韓国唯一の溶岩海水カルグクス\n   済州島の溶岩海水で生地を作ったカルグクスを紹介する食べ歩き動画です。店の食感や味が見どころです。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-12-25)",
+    "title": "🔥 Top 10 clips Korea is watching today (2026-12-26)",
     "rows": [
-     "1. ILLIT 'Chepo Wasso' Video\n   A video for ILLIT's song 'Chepo Wasso'. Fans welcoming the return of member Mocha are likely to watch it.",
-     "2. ILLIT 'Pop (Holiday Ver.)' Special Film\n   A special film for ILLIT's 'Pop (Holiday Ver.)'. Fans who want to enjoy the holiday version may watch it.",
-     "3. BTS, IShowSpeed and Singapore: 'Let's Go!'\n   A video of BTS with IShowSpeed in Singapore, titled 'Let's Go!'. Fans interested in their collaboration may want to watch.",
-     "4. Netflix 'Slow and Intense' Preview: Dong-gu and Jae-gwan\n   An early preview of the Netflix drama 'Slow and Intense', showing the friendship of Dong-gu and Jae-gwan, who are split between the haves and have-nots. Fans of the series may watch it.",
-     "5. 'Teem Man Na Myeon' Ep. 71 Preview: Jang Nara & Kim Hye-yoon\n   A preview of episode 71 of SBS variety show 'Teem Man Na Myeon', where Jang Nara and Kim Hye-yoon eat tteokbokki from a favorite childhood spot. Fans of the two may watch it.",
-     "6. 'High School Detective' 2nd Teaser\n   The second teaser for the film 'High School Detective', a comedic action investigation story starring Yoon Kyung-ho and Kim Hye-yoon. Fans of the cast may watch it.",
-     "7. tvN 2027 Drama Lineup\n   A video introducing tvN's drama lineup for 2027, with a range of titles. Viewers wanting to see upcoming shows may watch it.",
-     "8. 'Transit Love 5' Comeback Teaser | TVING\n   The comeback teaser for TVING original reality show 'Transit Love 5', which premieres exclusively on January 27, 2027. Fans of the series may watch it.",
-     "9. South Korea's Only Lava Seawater Kalguksu\n   A video featuring a kalguksu restaurant that makes its noodles with lava seawater. Food fans interested in unusual ingredients may watch it.",
-     "10. Lipstick's New Possibilities | 'Just Makeup' Season 2\n   A clip from season 2 of 'Just Makeup' showing makeup transformations made with a single lipstick. It is free to watch on Coupang Play."
+     "1. ILLIT – \"hush hush hush\"\n   A video of the song \"hush hush hush\" posted on ILLIT's official channel. No description is provided.",
+     "2. ILLIT \"Pop (Holiday Ver.)\" Special Film\n   The special film for ILLIT's \"Pop (Holiday Ver.)\", a holiday version of the song. Fans can enjoy the visuals made for this release.",
+     "3. 2026 Gayo Daejeon 30 – Day 2 Red Carpet\n   Red carpet coverage from Day 2 of the 30th Gayo Daejeon in 2026, featuring many K-pop artists arriving. The clip notes the live stream is not available in Japan or Taiwan.",
+     "4. Netflix \"Slowly, Intensely\" Sneak Peek: Dong-gu and Jae-gwan\n   An early preview of the drama \"Slowly, Intensely\" showing Dong-gu finding out Jae-gwan threw away Min-hee's record and going to his home. Fans of the friendship and class-based conflict will want to watch.",
+     "5. \"Good Partner 2\" Ep. 11 Sneak Peek\n   An early clip from episode 11 of \"Good Partner 2\" showing Pyo Ji-hoon supporting Jang Na-ra when Ri-bom's advertisements are blocked. The episode airs December 25 at 9:50 PM KST.",
+     "6. K-office workers on a Monday #TheGreatEscape Urban Legends\n   A clip from the TVING original \"The Great Escape: Urban Legends\" showing the cast reacting in fear. The video is from the Diggle Classic channel.",
+     "7. Suzy \"Leaving Work\" Clip from You Quiz on the Block\n   A short clip of Suzy from the TVING variety show \"You Quiz on the Block,\" posted on the TVING channel. Fans can watch her visuals in the show.",
+     "8. \"Shinbyeong The Movie\" Review Teaser\n   A review teaser for the comedy-horror film \"Shinbyeong The Movie: Ghosts Live in the Military Hospital.\" The film opens in Korean theaters on December 30.",
+     "9. South Korea's Only Lava Seawater Kalguksu\n   A food video introducing kalguksu made with lava seawater from Jeju, showing the noodle-making process. The clip is promotional, with a purchase link in the description.",
+     "10. One Eyeshadow Completes the Look | Just Makeup Season 2\n   A clip from Coupang Play's variety show \"Just Makeup\" Season 2, showing how color combinations of eyeshadow create a striking look. It is free to watch on Coupang Play."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-12-25)\n\n1. ILLIT 'Chepo Wasso' Video\n   A video for ILLIT's song 'Chepo Wasso'. Fans welcoming the return of member Mocha are likely to watch it.\n2. ILLIT 'Pop (Holiday Ver.)' Special Film\n   A special film for ILLIT's 'Pop (Holiday Ver.)'. Fans who want to enjoy the holiday version may watch it.\n3. BTS, IShowSpeed and Singapore: 'Let's Go!'\n   A video of BTS with IShowSpeed in Singapore, titled 'Let's Go!'. Fans interested in their collaboration may want to watch.\n4. Netflix 'Slow and Intense' Preview: Dong-gu and Jae-gwan\n   An early preview of the Netflix drama 'Slow and Intense', showing the friendship of Dong-gu and Jae-gwan, who are split between the haves and have-nots. Fans of the series may watch it.\n5. 'Teem Man Na Myeon' Ep. 71 Preview: Jang Nara & Kim Hye-yoon\n   A preview of episode 71 of SBS variety show 'Teem Man Na Myeon', where Jang Nara and Kim Hye-yoon eat tteokbokki from a favorite childhood spot. Fans of the two may watch it.\n6. 'High School Detective' 2nd Teaser\n   The second teaser for the film 'High School Detective', a comedic action investigation story starring Yoon Kyung-ho and Kim Hye-yoon. Fans of the cast may watch it.\n7. tvN 2027 Drama Lineup\n   A video introducing tvN's drama lineup for 2027, with a range of titles. Viewers wanting to see upcoming shows may watch it.\n8. 'Transit Love 5' Comeback Teaser | TVING\n   The comeback teaser for TVING original reality show 'Transit Love 5', which premieres exclusively on January 27, 2027. Fans of the series may watch it.\n9. South Korea's Only Lava Seawater Kalguksu\n   A video featuring a kalguksu restaurant that makes its noodles with lava seawater. Food fans interested in unusual ingredients may watch it.\n10. Lipstick's New Possibilities | 'Just Makeup' Season 2\n   A clip from season 2 of 'Just Makeup' showing makeup transformations made with a single lipstick. It is free to watch on Coupang Play.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2026-12-26)\n\n1. ILLIT – \"hush hush hush\"\n   A video of the song \"hush hush hush\" posted on ILLIT's official channel. No description is provided.\n2. ILLIT \"Pop (Holiday Ver.)\" Special Film\n   The special film for ILLIT's \"Pop (Holiday Ver.)\", a holiday version of the song. Fans can enjoy the visuals made for this release.\n3. 2026 Gayo Daejeon 30 – Day 2 Red Carpet\n   Red carpet coverage from Day 2 of the 30th Gayo Daejeon in 2026, featuring many K-pop artists arriving. The clip notes the live stream is not available in Japan or Taiwan.\n4. Netflix \"Slowly, Intensely\" Sneak Peek: Dong-gu and Jae-gwan\n   An early preview of the drama \"Slowly, Intensely\" showing Dong-gu finding out Jae-gwan threw away Min-hee's record and going to his home. Fans of the friendship and class-based conflict will want to watch.\n5. \"Good Partner 2\" Ep. 11 Sneak Peek\n   An early clip from episode 11 of \"Good Partner 2\" showing Pyo Ji-hoon supporting Jang Na-ra when Ri-bom's advertisements are blocked. The episode airs December 25 at 9:50 PM KST.\n6. K-office workers on a Monday #TheGreatEscape Urban Legends\n   A clip from the TVING original \"The Great Escape: Urban Legends\" showing the cast reacting in fear. The video is from the Diggle Classic channel.\n7. Suzy \"Leaving Work\" Clip from You Quiz on the Block\n   A short clip of Suzy from the TVING variety show \"You Quiz on the Block,\" posted on the TVING channel. Fans can watch her visuals in the show.\n8. \"Shinbyeong The Movie\" Review Teaser\n   A review teaser for the comedy-horror film \"Shinbyeong The Movie: Ghosts Live in the Military Hospital.\" The film opens in Korean theaters on December 30.\n9. South Korea's Only Lava Seawater Kalguksu\n   A food video introducing kalguksu made with lava seawater from Jeju, showing the noodle-making process. The clip is promotional, with a purchase link in the description.\n10. One Eyeshadow Completes the Look | Just Makeup Season 2\n   A clip from Coupang Play's variety show \"Just Makeup\" Season 2, showing how color combinations of eyeshadow create a striking look. It is free to watch on Coupang Play.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-25)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-26)",
     "rows": [
-     "1. ILLIT 'Chepo Wasso' Video",
-     "2. ILLIT 'Pop (Holiday Ver.)' Special Film",
-     "3. BTS, IShowSpeed and Singapore: 'Let's Go!'",
-     "4. Netflix 'Slow and Intense' Preview: Dong-gu and Jae-gwan",
-     "5. 'Teem Man Na Myeon' Ep. 71 Preview: Jang Nara & Kim Hye-yoon",
-     "6. 'High School Detective' 2nd Teaser",
-     "7. tvN 2027 Drama Lineup",
-     "8. 'Transit Love 5' Comeback Teaser | TVING",
+     "1. ILLIT – \"hush hush hush\"",
+     "2. ILLIT \"Pop (Holiday Ver.)\" Special Film",
+     "3. 2026 Gayo Daejeon 30 – Day 2 Red Carpet",
+     "4. Netflix \"Slowly, Intensely\" Sneak Peek: Dong-gu and Jae-gwan",
+     "5. \"Good Partner 2\" Ep. 11 Sneak Peek",
+     "6. K-office workers on a Monday #TheGreatEscape Urban Legends",
+     "7. Suzy \"Leaving Work\" Clip from You Quiz on the Block",
+     "8. \"Shinbyeong The Movie\" Review Teaser",
      "9. South Korea's Only Lava Seawater Kalguksu",
-     "10. Lipstick's New Possibilities | 'Just Makeup' Season 2"
+     "10. One Eyeshadow Completes the Look | Just Makeup Season 2"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-25)\n\n1. ILLIT 'Chepo Wasso' Video\n2. ILLIT 'Pop (Holiday Ver.)' Special Film\n3. BTS, IShowSpeed and Singapore: 'Let's Go!'\n4. Netflix 'Slow and Intense' Preview: Dong-gu and Jae-gwan\n5. 'Teem Man Na Myeon' Ep. 71 Preview: Jang Nara & Kim Hye-yoon\n6. 'High School Detective' 2nd Teaser\n7. tvN 2027 Drama Lineup\n8. 'Transit Love 5' Comeback Teaser | TVING\n9. South Korea's Only Lava Seawater Kalguksu\n10. Lipstick's New Possibilities | 'Just Makeup' Season 2\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-26)\n\n1. ILLIT – \"hush hush hush\"\n2. ILLIT \"Pop (Holiday Ver.)\" Special Film\n3. 2026 Gayo Daejeon 30 – Day 2 Red Carpet\n4. Netflix \"Slowly, Intensely\" Sneak Peek: Dong-gu and Jae-gwan\n5. \"Good Partner 2\" Ep. 11 Sneak Peek\n6. K-office workers on a Monday #TheGreatEscape Urban Legends\n7. Suzy \"Leaving Work\" Clip from You Quiz on the Block\n8. \"Shinbyeong The Movie\" Review Teaser\n9. South Korea's Only Lava Seawater Kalguksu\n10. One Eyeshadow Completes the Look | Just Makeup Season 2\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }

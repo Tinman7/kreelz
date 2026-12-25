@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "page": "https://www.facebook.com/profile.php?id=61595710154104",
  "posts": [
   {
@@ -7,7 +7,7 @@
    "pht": "12:00",
    "label": "오늘의 TOP 5 (카드 이미지와 함께)",
    "card": true,
-   "text": "🔥 Today's Top 5 K-Clips (Dec 25)\n\n1. ILLIT 'Pop (Holiday Ver.)' Special Film\n2. Arrested, came\n3. BTS, IShowSpeed, Singapore, Let's Go!\n4. Watch this, watch this 👀 Full Speed ahead!\n5. oftheblue \"Aerotherapy (Balloon Human)\"_Imagined_Artwork_Fi…\n\nAlin ang fave mo? Comment below! 👇\n\n#KPop #KDrama #Kreelz",
+   "text": "🔥 Today's Top 5 K-Clips (Dec 26)\n\n1. ILLIT 'Pop (Holiday Ver.)' Special Film\n2. Arrested, came\n3. hush hush hush\n4. I JOINED BTS!\n5. Watch this, watch this 👀 Full Speed ahead!\n\nAlin ang fave mo? Comment below! 👇\n\n#KPop #KDrama #Kreelz",
    "comment": "Panoorin lahat dito 👉 https://kreelz.com/k/today/"
   },
   {
@@ -20,57 +20,57 @@
   {
    "kst": "21:00",
    "pht": "20:00",
-   "label": "메인 글: BTS",
-   "text": "🚨 BTS is trending today!\n\nLatest: “BTS, IShowSpeed, Singapore, Let's Go!”\n\nAll the newest BTS shorts & videos in one place — updated in real time 🇰🇷\nLink sa comments 👇\n\n#BTS #KPop #Kreelz",
-   "comment": "Watch here 👉 https://kreelz.com/k/bts/"
+   "label": "메인 글: ILLIT",
+   "text": "🚨 ILLIT is trending today!\n\nLatest: “ILLIT 'Pop (Holiday Ver.)' Special Film”\n\nAll the newest ILLIT shorts & videos in one place — updated in real time 🇰🇷\nLink sa comments 👇\n\n#ILLIT #KPop #Kreelz",
+   "comment": "Watch here 👉 https://kreelz.com/k/illit/"
   },
   {
    "kst": "22:30",
    "pht": "21:30",
    "label": "질문 글 (링크 없음)",
-   "text": "Park Bo-gum fans, nasaan kayo? 🙋‍♀️\nAnong favorite drama mo niya? 😍\n\n#ParkBogum #KDrama"
+   "text": "Weekend plans: K-drama marathon o K-pop concert videos? 🍿🎤\n\n#KDrama #KPop"
   }
  ],
  "card": {
   "title": "TODAY'S TOP 5 K-CLIPS",
-  "date": "Dec 25",
+  "date": "Dec 26",
   "rows": [
    {
     "t": "ILLIT 'Pop (Holiday Ver.)' Special Film",
     "ch": "HYBE LABELS",
-    "v": 5419584
+    "v": 6681828
    },
    {
     "t": "Arrested, came",
     "ch": "ILLIT",
-    "v": 3853728
+    "v": 5584134
    },
    {
-    "t": "BTS, IShowSpeed, Singapore, Let's Go!",
-    "ch": "BANGTANTV",
-    "v": 3378512
+    "t": "hush hush hush",
+    "ch": "ILLIT",
+    "v": 4895536
+   },
+   {
+    "t": "I JOINED BTS!",
+    "ch": "IShowSpeed",
+    "v": 4556428
    },
    {
     "t": "Watch this, watch this 👀 Full Speed ahead!",
     "ch": "BANGTANTV",
-    "v": 3378512
-   },
-   {
-    "t": "oftheblue \"Aerotherapy (Balloon Human)\"_Imagined_Artwork_Final",
-    "ch": "JYP Entertainment",
-    "v": 2535259
+    "v": 3923512
    }
   ],
   "url": "kreelz.com/k/today"
  },
  "group": {
   "label": "팬 그룹용 (관리자 허락받은 그룹에만, 그룹당 주 1~2회)",
-  "text": "Hi K-fam! 👋 We made a free site that collects the latest K-pop & K-drama shorts in one place, updated in real time — no sign-up.\n\nHere's today's BTS page: https://kreelz.com/k/bts/\n\nFeedback welcome! 💜"
+  "text": "Hi K-fam! 👋 We made a free site that collects the latest K-pop & K-drama shorts in one place, updated in real time — no sign-up.\n\nHere's today's ILLIT page: https://kreelz.com/k/illit/\n\nFeedback welcome! 💜"
  },
  "groupId": {
   "label": "인도네시아 그룹용 (Bahasa Indonesia)",
-  "text": "Halo K-fam! 👋 Kami bikin situs gratis yang ngumpulin shorts & video K-pop dan K-drama terbaru di satu tempat, update secara real-time — tanpa daftar, bisa pilih Bahasa Indonesia.\n\nHalaman BTS hari ini: https://kreelz.com/k/bts/\n\nMasukan kalian sangat berarti! 💜"
+  "text": "Halo K-fam! 👋 Kami bikin situs gratis yang ngumpulin shorts & video K-pop dan K-drama terbaru di satu tempat, update secara real-time — tanpa daftar, bisa pilih Bahasa Indonesia.\n\nHalaman ILLIT hari ini: https://kreelz.com/k/illit/\n\nMasukan kalian sangat berarti! 💜"
  },
- "artist": "BTS",
+ "artist": "ILLIT",
  "actor": "Park Bo-gum"
 }
