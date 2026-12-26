@@ -30,11 +30,10 @@
    "search_until": "2027-01-09",
    "until": "2027-01-09",
    "ids": [
-    "5dJgwaAt3A0",
-    "GIqEBXL-vB4"
+    "5dJgwaAt3A0"
    ],
    "queries": [],
-   "_note": "per David 2026-12-26: fan-made short 'MAMA 수상 소감에 지브리 떡다는 코르티스 건호' (아돌톡, 5dJgwaAt3A0), both editions. David then sent GIqEBXL-vB4 ('[코르티스] 일본어 수상소감 #CORTIS #건호', 쥬): 'use this one if it's better' — both fetched, the one with more views stays. Both are older than 14 days, so they're in live.js hold (with the 9 CORTIS shorts)."
+   "_note": "per David 2026-12-26: fan-made short 'MAMA 수상 소감에 지브리 떡다는 코르티스 건호' (아돌톡, 5dJgwaAt3A0), both editions. David then sent GIqEBXL-vB4 ('[코르티스] 일본어 수상소감 #CORTIS #건호', 쥬): 'use this one if it's better' — both fetched, the one with more views stays. Both are older than 14 days, so they're in live.js hold (with the 9 CORTIS shorts). Result: GIqEBXL-vB4 didn't pass the live check (likely not embeddable), so 5dJgwaAt3A0 (1.59M views) stays."
   },
   {
    "name": "illit_underarrest_ot5_tour",
