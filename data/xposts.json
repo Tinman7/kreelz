@@ -1,48 +1,48 @@
 {
- "date": "2026-12-28",
- "artist": "CORTIS",
- "actor": "Gong Yoo",
+ "date": "2026-12-29",
+ "artist": "BTS",
+ "actor": "Kim Jae-joong",
  "posts": [
   {
    "time": "08:00",
-   "label": "카테고리: 韓国ドラマ",
-   "text": "📺韓国ドラマでいま見られているクリップ\n注目：🔥極中の弟を発見したパク・ジニョンが投げかけた一言\n▶ https://kreelz.com/jp/k/drama/\n#韓国ドラマ",
-   "len": 134
+   "label": "카테고리: 韓国バラエティ",
+   "text": "😂韓国バラエティでいま見られているクリップ\n注目：JISOO（ジス）- CLICK + 꽃 + ADDICTED🎵\n▶ https://kreelz.com/jp/k/variety/\n#韓国バラエティ",
+   "len": 130
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（12/28）\n1. ILLIT×山田涼介、ウォンヒに振り回される姿が話題\n2. ILLIT、クリスマス仕様の「릿망진창」動画\n3. BTS、サンパウロ公演の裏側「RunBTS」第1話\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 246
+   "text": "📰3分でわかる今日の韓国エンタメ（12/29）\n1. ダンスブレイクでスイッチが入るウォンヒ\n2. ILLITの『릿망진창』動画\n3. キム・ヨンヒ、KBS2026年演芸大賞で大賞\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 219
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "最近ハマってるK-POPの曲は？🎧\n1曲だけ選ぶなら？リプで教えてください！\n#KPOP #KPOP好きさんと繋がりたい",
-   "len": 101
+   "text": "韓国に行ったら絶対食べたいもの、何ですか？🍜\n私はまずトッポッキ…！\n#韓国グルメ #韓国旅行",
+   "len": 89
   },
   {
    "time": "19:00",
-   "label": "아티스트: CORTIS",
-   "text": "🔥CORTIS（コルティス）の最新ショート・動画まとめ\nいま話題：hope coer loves it\n▶ https://kreelz.com/jp/k/cortis/\n#CORTIS #KPOP",
-   "len": 118
+   "label": "아티스트: BTS",
+   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：🔴[ENG SUB] BTS フルWeverseライブ（27.12.2026）| BTSライブ\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
+   "len": 164
   },
   {
    "time": "22:00",
-   "label": "배우: Gong Yoo",
-   "text": "🎬コン・ユの最新動画まとめ\nいま話題：アルバムが大ヒットして嬉しいミンヒ、ミンジャ、ドング、ソン・ヘギョ、ソル・ヒョン、ユ・ハニ、チャ・…\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/gong-yoo/\n#コンユ #韓国俳優",
-   "len": 225
+   "label": "배우: Kim Jae-joong",
+   "text": "🎬ジェジュンの最新動画まとめ\nいま話題：矢野志保にあわてて通訳するキム・ジェジュン\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/kim-jae-joong/\n#ジェジュン #韓国俳優",
+   "len": 173
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "CORTIS 최신 일본어 글",
-    "url": "https://x.com/search?q=%23CORTIS%20lang%3Aja&f=live"
+    "label": "BTS 최신 일본어 글",
+    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
    },
    {
-    "label": "コン・ユ 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%82%B3%E3%83%B3%E3%83%A6%20lang%3Aja&f=live"
+    "label": "ジェジュン 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%82%B8%E3%82%A7%E3%82%B8%E3%83%A5%E3%83%B3%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "12/28",
+  "date": "12/29",
   "rows": [
-   {
-    "t": "ブラジルに勝つかもしれない l BTS in São Paulo EP.1",
-    "ch": "BANGTANTV",
-    "v": 6641976
-   },
    {
     "t": "リットマンジンチャン 🤸🎄",
     "ch": "ILLIT",
-    "v": 4240809
+    "v": 5963945
    },
    {
     "t": "🔥極中の弟を発見したパク・ジニョンが投げかけた一言",
     "ch": "풍선껌",
-    "v": 4018527
+    "v": 5517723
    },
    {
     "t": "JISOO（ジス）- CLICK + 꽃 + ADDICTED🎵",
     "ch": "SBS Entertainment",
-    "v": 3481091
+    "v": 3876850
    },
    {
-    "t": "BABYMONSTER - 春(CHOOM) + SUGAR HONEY ICE TEA (2026 歌謡大戦 Ver.",
-    "ch": "SBS Entertainment",
-    "v": 3460329
+    "t": "キム・ヨンヒ、KBS 2026 芸能大賞の大賞受賞🎉 [2026 KBS芸能大賞]",
+    "ch": "KBS Entertain",
+    "v": 2691548
+   },
+   {
+    "t": "ILLIT (アイリット)「逮捕する（You’re Under Arrest）」",
+    "ch": "ILLIT",
+    "v": 2331581
    }
   ],
   "url": "kreelz.com/jp",
@@ -103,93 +103,93 @@
  "replies10": [
   {
    "time": "08:30",
-   "topic": "ILLIT、クリスマス仕様の「릿망진창」動画",
+   "topic": "ILLITの『릿망진창』動画",
    "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
    "q": "#アイリット",
    "video": "https://www.youtube.com/watch?v=TMTN7xcsQts",
-   "text": "韓国でも話題になってます👀 メンバーの可愛らしさを喜ぶ声が多く、モカの復帰を望むコメントもあります！",
-   "len": 99
+   "text": "韓国のコメント欄を見たら、モカが戻ってこそ本当の5人だと言う声や、メンバーの可愛さを褒める声が見られます！ わかる…！",
+   "len": 116
   },
   {
    "time": "10:00",
-   "topic": "キム・ヨンヒ、KBS 2026年演芸大賞で大賞…",
+   "topic": "キム・ヨンヒ、KBS2026年演芸大賞で大賞",
    "search": "https://x.com/search?q=%E3%82%AD%E3%83%A0%20lang%3Aja&f=live",
    "q": "キム",
    "video": "https://www.youtube.com/watch?v=LtC7GRjJ0QY",
-   "text": "韓国のコメント欄を見たら、地道に実力で評価を高めた姿に感心し、受賞を祝う声が多いです！ わかる…！",
-   "len": 97
-  },
-  {
-   "time": "11:30",
-   "topic": "ジス(JISOO)「가요대전」でCLICK・꽃・AD…",
-   "search": "https://x.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20lang%3Aja&f=live",
-   "q": "가요대전",
-   "video": "https://www.youtube.com/watch?v=MksFtZ9BsRc",
-   "text": "韓国でもすごく盛り上がってます！ジスのステージ完成度やダンス、選曲センスを称賛するコメントが目立ちます！",
+   "text": "韓国でもすごく盛り上がってます！コメデイアンとして地道に積み重ねてきた努力が報われたと喜ぶ声が多いです！",
    "len": 104
   },
   {
-   "time": "13:00",
-   "topic": "キム・ウビン主演ドラマ『ギフト』、利き…",
-   "search": "https://x.com/search?q=%E3%82%AE%E3%83%95%E3%83%88%20lang%3Aja&f=live",
-   "q": "ギフト",
-   "video": "https://www.youtube.com/watch?v=pwwWLO80REg",
-   "text": "スイッチヒッターの展開に驚く声や、現実味があって面白いという反応が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 115
-  },
-  {
-   "time": "14:30",
-   "topic": "ソン・シギョン『食べてるはず』、論硯洞…",
-   "search": "https://x.com/search?q=%E9%A3%9F%E3%81%B9%E3%81%A6%E3%82%8B%E3%81%AF%E3%81%9A%20lang%3Aja&f=live",
-   "q": "食べてるはず",
-   "video": "https://www.youtube.com/watch?v=lTfnm1qBhdU",
-   "text": "韓国のファンの反応も最高でした😂 お店の人柄や料理の質を褒め、実際に訪れたという反応もあります！",
-   "len": 95
-  },
-  {
-   "time": "16:00",
-   "topic": "キム・ヘユン主演『高校生刑事』、ユン・…",
-   "search": "https://x.com/search?q=%E9%AB%98%E6%A0%A1%E7%94%9F%E5%88%91%E4%BA%8B%20lang%3Aja&f=live",
-   "q": "高校生刑事",
-   "video": "https://www.youtube.com/watch?v=CDt5h1mnb7A",
-   "text": "韓国でも話題になってます👀 キム・ヘユンのかわいさを喜び、一緒に映る人も含めて好感を示すコメントが多いです！",
-   "len": 107
-  },
-  {
-   "time": "17:30",
-   "topic": "イ・ヒョリ『ジャスト・メイクアップ』シ…",
-   "search": "https://x.com/search?q=%E3%82%B8%E3%83%A3%E3%82%B9%E3%83%88%E3%83%BB%E3%83%A1%E3%82%A4%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%20lang%3Aja&f=live",
-   "q": "ジャスト・メイクアップ",
-   "video": "https://www.youtube.com/watch?v=6mAC6LCwKbI",
-   "text": "韓国のコメント欄を見たら、メイクを超えた心の交流に感動し、温かい気持ちになったという声があります！ わかる…！",
+   "time": "11:30",
+   "topic": "ジス(JISOO)『CLICK』『꽃』『ADDICTED』",
+   "search": "https://x.com/search?q=CLICK%20lang%3Aja&f=live",
+   "q": "CLICK",
+   "video": "https://www.youtube.com/watch?v=MksFtZ9BsRc",
+   "text": "ダンスの実力が伸びたことや、堂々としたステージを称賛する声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
    "len": 109
   },
   {
+   "time": "13:00",
+   "topic": "『天と強く』最終話ストーリー（Netflix）",
+   "search": "https://x.com/search?q=%E5%A4%A9%E3%81%A8%E5%BC%B7%E3%81%8F%20lang%3Aja&f=live",
+   "q": "天と強く",
+   "video": "https://www.youtube.com/watch?v=VfR-ZgmEnaY",
+   "text": "韓国のファンの反応も最高でした😂 ドラマが終わった後も続編を望む声や、ヘギョのファンになったという声が見られます！",
+   "len": 113
+  },
+  {
+   "time": "14:30",
+   "topic": "『グッドパートナー2』キム・ソクフンの…",
+   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
+   "q": "グッドパートナー2",
+   "video": "https://www.youtube.com/watch?v=b9fvaj9Uf6I",
+   "text": "韓国でも話題になってます👀 悪役キャラクターへの怒りや、次回の展開への期待を語るコメントが多いです！",
+   "len": 99
+  },
+  {
+   "time": "16:00",
+   "topic": "イ・ヒョリの涙『ジャスト・メイクアップ…",
+   "search": "https://x.com/search?q=%E3%82%B8%E3%83%A3%E3%82%B9%E3%83%88%E3%83%BB%E3%83%A1%E3%82%A4%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%20lang%3Aja&f=live",
+   "q": "ジャスト・メイクアップ",
+   "video": "https://www.youtube.com/watch?v=6mAC6LCwKbI",
+   "text": "韓国のコメント欄を見たら、メイクを通して心を寄り添わせる場面に感動したという声が多いです！ わかる…！",
+   "len": 101
+  },
+  {
+   "time": "17:30",
+   "topic": "冷蔵庫を頼む 第104回 予告編 レジェンド…",
+   "search": "https://x.com/search?q=%23IU%20lang%3Aja&f=live",
+   "q": "#IU",
+   "video": "https://www.youtube.com/watch?v=ucq6R19J_zQ",
+   "text": "韓国でもすごく盛り上がってます！豪華なゲストの組み合わせに驚き、期待する声が多いです！",
+   "len": 86
+  },
+  {
    "time": "19:00",
-   "topic": "BABYMONSTER「CHOOM」2026歌謡大全ver.",
-   "search": "https://x.com/search?q=%23BABYMONSTER%20lang%3Aja&f=live",
-   "q": "#BABYMONSTER",
-   "video": "https://www.youtube.com/watch?v=EfV8FMt0-nw",
-   "text": "韓国でもすごく盛り上がってます！ライブ歌唱とパフォーマンスの完成度を称賛する声が多いです！",
-   "len": 90
+   "topic": "JISOO 2026 SBS歌謡大典 CLICK・꽃・ADDI…",
+   "search": "https://x.com/search?q=JISOO%20lang%3Aja&f=live",
+   "q": "JISOO",
+   "video": "https://www.youtube.com/watch?v=t92KDf4CHCk",
+   "text": "ステージの完成度を称賛し、ソロでも存在感があると評価する声が多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 109
   },
   {
    "time": "20:30",
-   "topic": "『グッドパートナー2』車恩卿の示談交渉術",
-   "search": "https://x.com/search?q=%E3%82%B0%E3%83%83%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC2%20lang%3Aja&f=live",
-   "q": "グッドパートナー2",
-   "video": "https://www.youtube.com/watch?v=G_4QbNlKJ-Q",
-   "text": "娘の立場に寄り添う見方や、父親や元夫の身勝手さに怒る声が目立ちます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 107
+   "topic": "CORTIS 『原来こういうことするべきなん…",
+   "search": "https://x.com/search?q=%23CORTIS%20lang%3Aja&f=live",
+   "q": "#CORTIS",
+   "video": "https://www.youtube.com/watch?v=Mj8yDVJ9h-g",
+   "text": "韓国のファンの反応も最高でした😂 メンバーの可愛らしい掛け合いに笑う声が多く、ジュフンの一面にも言及されています！",
+   "len": 113
   },
   {
    "time": "22:00",
-   "topic": "BOYNEXTDOOR「누구 팔이게?」",
-   "search": "https://x.com/search?q=%23%E3%83%9C%E3%82%A4%E3%83%8D%E3%82%AF%20lang%3Aja&f=live",
-   "q": "#ボイネク",
-   "video": "https://www.youtube.com/watch?v=T41ugHjO-EI",
-   "text": "韓国のファンの反応も最高でした😂 メンバーの可愛らしさや、クリスマスらしい雰囲気に笑う声が多いです！",
-   "len": 99
+   "topic": "MEOVV×ALLDAY PROJECT 『BANG BANG BANG…",
+   "search": "https://x.com/search?q=%23ALLDAYPROJECT%20lang%3Aja&f=live",
+   "q": "#ALLDAYPROJECT",
+   "video": "https://www.youtube.com/watch?v=cvUtMJ2zQZY",
+   "text": "韓国でも話題になってます👀 ヨンソのパフォーマンスに注目が集まり、ダンスの中毒性を挙げる声が多いです！",
+   "len": 101
   }
  ]
 }
