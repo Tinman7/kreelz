@@ -1,5 +1,7 @@
 name: X TOP5 card (after the nightly)
 
+# + the TOP5 video for TikTok / Reels (per David 2026-12-28): scripts/top5video.mjs → the "media" branch (force-pushed, one commit).
+
 # Today's TOP5 as a link-preview picture for X (per David 2026-11-11): scripts/top5card.mjs draws jp/top5.png from
 # data/xposts.json and writes jp/top5/index.html (og:image / twitter:card). The admin's "X에 올리기" on the TOP5 card links
 # kreelz.com/jp/top5/?d=MMDD, so the post shows the card — David only presses Post.
@@ -29,7 +31,7 @@ jobs:
         with:
           node-version: "20"
       - name: Fonts and Playwright (from npm; the runner's own Chrome draws)
-        run: npm install --no-save --no-audit --no-fund playwright@1.56.0 @fontsource/noto-sans-jp@5 @fontsource/noto-sans-kr@5 >/dev/null
+        run: npm install --no-save --no-audit --no-fund playwright@1.56.0 @fontsource/noto-sans-jp@5 @fontsource/noto-sans-kr@5 ffmpeg-static@5 >/dev/null
       - name: Draw the card
         run: node scripts/top5card.mjs
         env:
@@ -45,3 +47,20 @@ jobs:
           git commit -m "X TOP5 card for $(node -p 'require("./data/xposts.json").date')"
           git pull --rebase -q && git push
           gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+      - name: TOP5 video for TikTok / Reels (12 s, our own BGM)
+        continue-on-error: true
+        run: node scripts/top5video.mjs
+        env:
+          CHROME_CHANNEL: chrome
+      - name: Publish the videos to the media branch (one commit, so the repo doesn't grow)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f out/top5video.json ] || { echo "no video today"; exit 0; }
+          cd out && rm -f *.part.mp4 still-*
+          git init -q && git checkout -q -b media
+          git config user.name "kreelz-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add top5-*.mp4 top5video.json && git commit -qm "TOP5 videos $(date -u +%F)"
+          git push -f -q "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" media

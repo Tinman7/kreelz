@@ -596,10 +596,27 @@ function igStory(feedImg, hint){ return new Promise(res=>{ const im=new Image();
         <p class="note" style="margin:10px 0 4px">스토리 링크 스티커 주소 (스티커 문구: ${esc(it.sticker)})</p>
         <div class="row"><code style="word-break:break-all">${esc(it.link)}</code><button class="btn" type="button" data-xrep="${esc(it.link)}">주소 복사</button></div>
         <p class="note" style="margin:10px 0 4px">피드 캡션</p><pre class="xp-t">${esc(it.caption)}</pre>
-        <div class="row"><button class="btn primary" type="button" data-xrep="${esc(it.caption)}">캡션 복사</button></div></div>`) }
+        <div class="row"><button class="btn primary" type="button" data-xrep="${esc(it.caption)}">캡션 복사</button></div>
+        <div data-tv="${esc(it.ed)}"></div></div>`) }
     box.innerHTML=html.join("");
+    top5videos(box, esc);
   }catch(e){ box.innerHTML='<div class="card note">오늘 인스타그램 초안이 아직 없습니다 (매일 00:00 KST에 만들어져요).</div>' }
 })();
+/* TOP5 video for TikTok / Reels (per David 2026-12-28): scripts/top5video.mjs makes a 12-second 1080x1920 video with our own
+   BGM every night after the TOP5 card and pushes it to the "media" branch; fetched as a blob so it previews and saves here */
+async function top5videos(box, esc){
+  const RAW="https://raw.githubusercontent.com/Tinman7/kreelz/media/";
+  try{
+    const m=await fetch(RAW+"top5video.json?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null); if(!m||!m.items) return;
+    for(const v of m.items){ const slot=box.querySelector(`[data-tv="${v.ed}"]`); if(!slot) continue;
+      const blob=await fetch(RAW+v.file+"?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.blob():null); if(!blob) continue;
+      const url=URL.createObjectURL(new Blob([blob],{type:"video/mp4"})), day=esc(v.day||"");
+      slot.innerHTML=`<p class="note" style="margin:14px 0 6px">🎬 틱톡 · 릴스 · 쇼츠용 영상 (12초, BGM 포함 · ${esc(v.date)}) — 음악은 우리가 만든 오리지널이라 그대로 올려도 돼요. 틱톡 앱에서 인기 음원으로 바꿔도 됩니다.</p>
+        <video src="${url}" controls playsinline muted loop style="width:44%;border-radius:12px;background:#000"></video>
+        <div class="row" style="margin-top:8px"><a class="btn primary" download="kreelz-top5-${esc(v.ed)}-${day}.mp4" href="${url}">영상 저장</a><button class="btn" type="button" data-xrep="${esc(v.caption)}">틱톡 캡션 복사</button></div>
+        <pre class="xp-t">${esc(v.caption)}</pre>` }
+  }catch(e){}
+}
 /* Push alerts (per David 2026-11-03): subscriber counts (admin_push_stats, setup/push.sql) and a VAPID key maker
    that runs only in this browser (WebCrypto P-256): the private key never leaves the page */
 (function(){
