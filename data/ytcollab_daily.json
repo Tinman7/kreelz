@@ -1,35 +1,35 @@
 {
- "date": "2026-12-29",
- "updated": "2026-12-21T17:52:34.402Z",
+ "date": "2026-12-30",
+ "updated": "2026-12-28T18:57:44.178Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UCOPUA2-WHiLDh-boTjwrFWw",
-    "UCD-FzA88zVVGer4diFcYBlg",
-    "UCn3hCkj3xMnOkVEkw3G5CLQ"
+    "UCFQ5D7fQAHZ4AsfSal4AgIA",
+    "UCnRQgLid_0ePEXlrSQPNHrg",
+    "UCsnDrary1zSkV9RFyZ11K7w"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-29）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-30）",
     "rows": [
-     "1. ダンスブレイクでスイッチが入るウォンヒ\n   MMA 2026のステージで、ダンスブレイクの自分の番を待つウォンヒの姿を収めたショート動画です。順番が来た瞬間の切り替えに注目したいファン向けの映像です。",
-     "2. ILLITの『릿망진창』動画\n   ILLITが公開した動画です。説明文はありませんが、メンバーの普段の様子を見たいファンに向けた映像です。",
-     "3. キム・ヨンヒ、KBS2026年演芸大賞で大賞\n   キム・ヨンヒがKBS 2026演芸大賞で大賞を受賞した場面を収めたKBS放送映像です。受賞の瞬間を見たいファン向けの内容です。",
-     "4. ジス(JISOO)『CLICK』『꽃』『ADDICTED』\n   SBS『歌謡大戦』でのジスのステージ映像です。『CLICK』『꽃』『ADDICTED』の3曲を披露した様子が収められています。",
-     "5. oftheblue『Don't Forget Sweet』MV\n   JYPエンターテインメント所属oftheblueの『Don't Forget Sweet』のミュージックビデオです。1stEP『out of the blue』は2027年1月11日に公開予定と案内されています。",
-     "6. CORTISの『my hair』ショート動画\n   CORTISが公開したショート動画です。説明文はなく、メンバーの自然な姿を見たいファン向けの映像です。",
-     "7. 『天と強く』最終話ストーリー（Netflix）\n   Netflixのドラマ『天と強く』の最終パート3を紹介する映像です。ソン・ヘギョ、コン・ユ、キム・ジョンウが出演し、ハジュ三銃士の物語が描かれます。",
-     "8. 『グッドパートナー2』キム・ソクフンの場面\n   SBS金土ドラマ『グッドパートナー2』のショート動画です。キム・ソクフンが登場する場面が含まれ、ドラマの展開を楽しみたいファン向けの映像です。",
-     "9. 『地球まるわかり世界旅行4』クァク・チューブの食事\n   ENA『地球まるわかり世界旅行4』第10話のクリップです。クァク・チューブがごちそうする羊肉の店での食事場面が収められています。",
-     "10. イ・ヒョリの涙『ジャスト・メイクアップ』シーズン2\n   Coupang Playのバラエティ『ジャスト・メイクアップ』シーズン2のクリップです。パレットモンスターとイ・ヒョリの間で心が通う場面が収められています。"
+     "1. ILLIT・ウォンヒ 関連ショート動画\n   ILLITとウォンヒを取り上げたショート動画です。ファンが楽しめるアニメ風の編集が特徴です。",
+     "2. ILLIT「体ＬＩＴ」パフォーマンス映像\n   ILLITが日本で開催した『PRESS START ENCORE』公演での「体ＬＩＴ」のステージ映像です。日本のファンが生で見た公演の雰囲気を振り返れます。",
+     "3. Stray Kids スンミンのVLIVE風の日常映像\n   Stray Kidsのスンミンがペンギンのぬいぐるみ「プフィム」と遊ぶ様子を映した動画です。ファンにはかわいい日常の一面が見どころです。",
+     "4. oftheblue「Don't Forget Sweet」MV\n   oftheblueの1stEP『out of the blue』収録曲「Don't Forget Sweet」のミュージックビデオです。デビューに向けた新グループの楽曲を確認できます。",
+     "5. キム・ヨンヒ、KBS芸能大賞で大賞受賞\n   お笑い芸人キム・ヨンヒが2026 KBS芸能大賞で大賞を受賞した場面の放送映像です。受賞の喜びとスピーチを見たい人向けです。",
+     "6. 『冷蔵庫をお願い』第104回予告 パーカー＆IU\n   韓国バラエティ『冷蔵庫をお願い』の2027年最初の放送回の予告編です。eスポーツのレジェンド、Faker（페이커）とIU（아이유）がゲストとして登場します。",
+     "7. ミニ『天天天天ロン』挿入歌「ビの降る夜明けの音」\n   Netflixドラマ『天天天天ロン』（原題『천천히 강렬하게』）の一場面で、ミンヒが慰問公演に臨む回の映像です。主人公たちの感情が揺れ動く名場面として注目されています。",
+     "8. 『グッドパートナー2』キム・ソクフン登場場面\n   SBS金土ドラマ『グッドパートナー2』の短い場面映像です。悪役キム・ソクフンの動きに注目が集まる内容です。",
+     "9. クァク・テューブ、羊肉店で一食をおごる\n   『地球まぶしの世界旅行4』第10回のクリップ映像です。クァク・テューブが羊肉料理店で食事をごちそうする場面が見どころです。",
+     "10. CJ 4DPLEX スクリーンX・4DX紹介\n   tvNのバラエティ『JOBドリ』の映像で、ミミがCJ系列会社の4DPLEXを訪ね、スクリーンXと4DXの仕事を体験します。映画館技術に興味がある人向けです。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-29）\n\n1. ダンスブレイクでスイッチが入るウォンヒ\n   MMA 2026のステージで、ダンスブレイクの自分の番を待つウォンヒの姿を収めたショート動画です。順番が来た瞬間の切り替えに注目したいファン向けの映像です。\n2. ILLITの『릿망진창』動画\n   ILLITが公開した動画です。説明文はありませんが、メンバーの普段の様子を見たいファンに向けた映像です。\n3. キム・ヨンヒ、KBS2026年演芸大賞で大賞\n   キム・ヨンヒがKBS 2026演芸大賞で大賞を受賞した場面を収めたKBS放送映像です。受賞の瞬間を見たいファン向けの内容です。\n4. ジス(JISOO)『CLICK』『꽃』『ADDICTED』\n   SBS『歌謡大戦』でのジスのステージ映像です。『CLICK』『꽃』『ADDICTED』の3曲を披露した様子が収められています。\n5. oftheblue『Don't Forget Sweet』MV\n   JYPエンターテインメント所属oftheblueの『Don't Forget Sweet』のミュージックビデオです。1stEP『out of the blue』は2027年1月11日に公開予定と案内されています。\n6. CORTISの『my hair』ショート動画\n   CORTISが公開したショート動画です。説明文はなく、メンバーの自然な姿を見たいファン向けの映像です。\n7. 『天と強く』最終話ストーリー（Netflix）\n   Netflixのドラマ『天と強く』の最終パート3を紹介する映像です。ソン・ヘギョ、コン・ユ、キム・ジョンウが出演し、ハジュ三銃士の物語が描かれます。\n8. 『グッドパートナー2』キム・ソクフンの場面\n   SBS金土ドラマ『グッドパートナー2』のショート動画です。キム・ソクフンが登場する場面が含まれ、ドラマの展開を楽しみたいファン向けの映像です。\n9. 『地球まるわかり世界旅行4』クァク・チューブの食事\n   ENA『地球まるわかり世界旅行4』第10話のクリップです。クァク・チューブがごちそうする羊肉の店での食事場面が収められています。\n10. イ・ヒョリの涙『ジャスト・メイクアップ』シーズン2\n   Coupang Playのバラエティ『ジャスト・メイクアップ』シーズン2のクリップです。パレットモンスターとイ・ヒョリの間で心が通う場面が収められています。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-30）\n\n1. ILLIT・ウォンヒ 関連ショート動画\n   ILLITとウォンヒを取り上げたショート動画です。ファンが楽しめるアニメ風の編集が特徴です。\n2. ILLIT「体ＬＩＴ」パフォーマンス映像\n   ILLITが日本で開催した『PRESS START ENCORE』公演での「体ＬＩＴ」のステージ映像です。日本のファンが生で見た公演の雰囲気を振り返れます。\n3. Stray Kids スンミンのVLIVE風の日常映像\n   Stray Kidsのスンミンがペンギンのぬいぐるみ「プフィム」と遊ぶ様子を映した動画です。ファンにはかわいい日常の一面が見どころです。\n4. oftheblue「Don't Forget Sweet」MV\n   oftheblueの1stEP『out of the blue』収録曲「Don't Forget Sweet」のミュージックビデオです。デビューに向けた新グループの楽曲を確認できます。\n5. キム・ヨンヒ、KBS芸能大賞で大賞受賞\n   お笑い芸人キム・ヨンヒが2026 KBS芸能大賞で大賞を受賞した場面の放送映像です。受賞の喜びとスピーチを見たい人向けです。\n6. 『冷蔵庫をお願い』第104回予告 パーカー＆IU\n   韓国バラエティ『冷蔵庫をお願い』の2027年最初の放送回の予告編です。eスポーツのレジェンド、Faker（페이커）とIU（아이유）がゲストとして登場します。\n7. ミニ『天天天天ロン』挿入歌「ビの降る夜明けの音」\n   Netflixドラマ『天天天天ロン』（原題『천천히 강렬하게』）の一場面で、ミンヒが慰問公演に臨む回の映像です。主人公たちの感情が揺れ動く名場面として注目されています。\n8. 『グッドパートナー2』キム・ソクフン登場場面\n   SBS金土ドラマ『グッドパートナー2』の短い場面映像です。悪役キム・ソクフンの動きに注目が集まる内容です。\n9. クァク・テューブ、羊肉店で一食をおごる\n   『地球まぶしの世界旅行4』第10回のクリップ映像です。クァク・テューブが羊肉料理店で食事をごちそうする場面が見どころです。\n10. CJ 4DPLEX スクリーンX・4DX紹介\n   tvNのバラエティ『JOBドリ』の映像で、ミミがCJ系列会社の4DPLEXを訪ね、スクリーンXと4DXの仕事を体験します。映画館技術に興味がある人向けです。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-12-29)",
+    "title": "🔥 Top 10 clips Korea is watching today (2026-12-30)",
     "rows": [
-     "1. ILLIT's '릿망진창' video\n   A video posted by ILLIT with no description. It offers a look at the group's everyday side for fans.",
-     "2. Kim Young-hee wins Grand Prize at KBS 2026 Entertainment Awards\n   KBS broadcast footage of Kim Young-hee winning the Grand Prize at the KBS 2026 Entertainment Awards. Fans of the comedian may want to see the winning moment.",
-     "3. JISOO performs CLICK, 꽃 and ADDICTED\n   Stage footage of JISOO on SBS's Gayo Daejeon, performing CLICK, 꽃 and ADDICTED. Fans can watch her full set of three songs.",
-     "4. oftheblue 'Don't Forget Sweet' M/V\n   The music video for 'Don't Forget Sweet' by JYP Entertainment's oftheblue. Their 1st EP 'out of the blue' is announced for release on January 11, 2027.",
-     "5. CORTIS short video 'omg my hair'\n   A short video posted by CORTIS with no description. It is a casual clip for fans who want to see the members off-stage.",
-     "6. Netflix's 'Slowly Intensely' final story with the cast\n   A video introducing the final part 3 of the Netflix drama 'Slowly Intensely', featuring Song Hye-kyo, Gong Yoo and Kim Jung-woo. It focuses on the three friends of Haju.",
-     "7. Kim Seok-hoon scene in 'Good Partner 2'\n   A short clip from SBS's Friday-Saturday drama 'Good Partner 2', featuring a scene with Kim Seok-hoon. It is for fans following the plot.",
-     "8. Kwak Tube treats everyone to a lamb feast\n   A clip from episode 10 of ENA's 'Around the Globe 4', showing Kwak Tube treating the group to a meal at a lamb restaurant. Fans may enjoy the travel food scene.",
-     "9. Lee Hyori's tears on 'Just Makeup' Season 2\n   A clip from Coupang Play's variety show 'Just Makeup' Season 2, showing a moment of connection between Palette Monster and Lee Hyori. It is free to watch on the platform.",
-     "10. CJ4DPLEX ScreenX LED theater with Mimi\n   A clip from tvN D ENT's 'JOB Dori' in which Mimi visits CJ4DPLEX to explore ScreenX and 4DX special theater technology. Film fans may be interested in how these screens work."
+     "1. ILLIT performs \"You're Under Arrest\" at PRESS START ENCORE in Japan\n   ILLIT's performance of \"You're Under Arrest\" from their PRESS START ENCORE show in Japan. Fans can revisit the concert stage.",
+     "2. Stray Kids' Seungmin playing with his Puffim plush\n   A Stray Kids clip showing Seungmin playing with his Puffim plush, promoting the SKZ-REPLAY 2026 Pt.2 album. Fans may enjoy his lighthearted side.",
+     "3. oftheblue \"Don't Forget Sweet\" M/V\n   The music video for \"Don't Forget Sweet\" from oftheblue's 1st EP \"out of the blue,\" releasing January 11, 2027. Fans can get a first look at the new group's track.",
+     "4. Kim Young-hee wins Grand Prize at 2026 KBS Entertainment Awards\n   Comedian Kim Young-hee receives the Grand Prize at the 2026 KBS Entertainment Awards, shown in this broadcast clip. Viewers can watch her moment of victory.",
+     "5. Refrigerator Please ep.104 preview with Faker and IU\n   Preview of episode 104 of the cooking variety show Refrigerator Please, featuring e-sports legend Faker and singer IU as guests. The episode airs January 3, 2027.",
+     "6. \"Rainy Dawn Sound\" performance scene from Netflix drama\n   A scene from the Netflix drama Slowly Intensely in which Minhee sings \"Rainy Dawn Sound\" at a military base performance. The clip shows the emotional turning point of the characters.",
+     "7. Good Partner 2 short clip featuring Kim Seok-hoon\n   A short clip from the SBS Friday-Saturday drama Good Partner 2, focusing on the villain played by Kim Seok-hoon. Fans of the series may enjoy the tense scene.",
+     "8. Kwak Tube treats everyone to a lamb meal\n   A clip from episode 10 of the travel show Earth Marvels World Trip 4, in which Kwak Tube treats the group to a meal at a lamb restaurant. Viewers can enjoy the cheerful dining scene.",
+     "9. Mimi explores CJ 4DPLEX's ScreenX and 4DX technology\n   A clip from the tvN program JOB Dori in which Mimi visits CJ affiliate 4DPLEX to learn about ScreenX and 4DX theater technology. Film fans may enjoy the behind-the-scenes look.",
+     "10. Crash 2 clip on an illegal clinic and drug abuse\n   A clip from the crime drama Crash 2, streaming on GENIE TV and Disney+, showing a raid on an illegal treatment clinic. The short scene highlights the tense investigation."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-12-29)\n\n1. ILLIT's '릿망진창' video\n   A video posted by ILLIT with no description. It offers a look at the group's everyday side for fans.\n2. Kim Young-hee wins Grand Prize at KBS 2026 Entertainment Awards\n   KBS broadcast footage of Kim Young-hee winning the Grand Prize at the KBS 2026 Entertainment Awards. Fans of the comedian may want to see the winning moment.\n3. JISOO performs CLICK, 꽃 and ADDICTED\n   Stage footage of JISOO on SBS's Gayo Daejeon, performing CLICK, 꽃 and ADDICTED. Fans can watch her full set of three songs.\n4. oftheblue 'Don't Forget Sweet' M/V\n   The music video for 'Don't Forget Sweet' by JYP Entertainment's oftheblue. Their 1st EP 'out of the blue' is announced for release on January 11, 2027.\n5. CORTIS short video 'omg my hair'\n   A short video posted by CORTIS with no description. It is a casual clip for fans who want to see the members off-stage.\n6. Netflix's 'Slowly Intensely' final story with the cast\n   A video introducing the final part 3 of the Netflix drama 'Slowly Intensely', featuring Song Hye-kyo, Gong Yoo and Kim Jung-woo. It focuses on the three friends of Haju.\n7. Kim Seok-hoon scene in 'Good Partner 2'\n   A short clip from SBS's Friday-Saturday drama 'Good Partner 2', featuring a scene with Kim Seok-hoon. It is for fans following the plot.\n8. Kwak Tube treats everyone to a lamb feast\n   A clip from episode 10 of ENA's 'Around the Globe 4', showing Kwak Tube treating the group to a meal at a lamb restaurant. Fans may enjoy the travel food scene.\n9. Lee Hyori's tears on 'Just Makeup' Season 2\n   A clip from Coupang Play's variety show 'Just Makeup' Season 2, showing a moment of connection between Palette Monster and Lee Hyori. It is free to watch on the platform.\n10. CJ4DPLEX ScreenX LED theater with Mimi\n   A clip from tvN D ENT's 'JOB Dori' in which Mimi visits CJ4DPLEX to explore ScreenX and 4DX special theater technology. Film fans may be interested in how these screens work.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2026-12-30)\n\n1. ILLIT performs \"You're Under Arrest\" at PRESS START ENCORE in Japan\n   ILLIT's performance of \"You're Under Arrest\" from their PRESS START ENCORE show in Japan. Fans can revisit the concert stage.\n2. Stray Kids' Seungmin playing with his Puffim plush\n   A Stray Kids clip showing Seungmin playing with his Puffim plush, promoting the SKZ-REPLAY 2026 Pt.2 album. Fans may enjoy his lighthearted side.\n3. oftheblue \"Don't Forget Sweet\" M/V\n   The music video for \"Don't Forget Sweet\" from oftheblue's 1st EP \"out of the blue,\" releasing January 11, 2027. Fans can get a first look at the new group's track.\n4. Kim Young-hee wins Grand Prize at 2026 KBS Entertainment Awards\n   Comedian Kim Young-hee receives the Grand Prize at the 2026 KBS Entertainment Awards, shown in this broadcast clip. Viewers can watch her moment of victory.\n5. Refrigerator Please ep.104 preview with Faker and IU\n   Preview of episode 104 of the cooking variety show Refrigerator Please, featuring e-sports legend Faker and singer IU as guests. The episode airs January 3, 2027.\n6. \"Rainy Dawn Sound\" performance scene from Netflix drama\n   A scene from the Netflix drama Slowly Intensely in which Minhee sings \"Rainy Dawn Sound\" at a military base performance. The clip shows the emotional turning point of the characters.\n7. Good Partner 2 short clip featuring Kim Seok-hoon\n   A short clip from the SBS Friday-Saturday drama Good Partner 2, focusing on the villain played by Kim Seok-hoon. Fans of the series may enjoy the tense scene.\n8. Kwak Tube treats everyone to a lamb meal\n   A clip from episode 10 of the travel show Earth Marvels World Trip 4, in which Kwak Tube treats the group to a meal at a lamb restaurant. Viewers can enjoy the cheerful dining scene.\n9. Mimi explores CJ 4DPLEX's ScreenX and 4DX technology\n   A clip from the tvN program JOB Dori in which Mimi visits CJ affiliate 4DPLEX to learn about ScreenX and 4DX theater technology. Film fans may enjoy the behind-the-scenes look.\n10. Crash 2 clip on an illegal clinic and drug abuse\n   A clip from the crime drama Crash 2, streaming on GENIE TV and Disney+, showing a raid on an illegal treatment clinic. The short scene highlights the tense investigation.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-29)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-30)",
     "rows": [
-     "1. ILLIT's '릿망진창' video",
-     "2. Kim Young-hee wins Grand Prize at KBS 2026 Entertainment Awards",
-     "3. JISOO performs CLICK, 꽃 and ADDICTED",
-     "4. oftheblue 'Don't Forget Sweet' M/V",
-     "5. CORTIS short video 'omg my hair'",
-     "6. Netflix's 'Slowly Intensely' final story with the cast",
-     "7. Kim Seok-hoon scene in 'Good Partner 2'",
-     "8. Kwak Tube treats everyone to a lamb feast",
-     "9. Lee Hyori's tears on 'Just Makeup' Season 2",
-     "10. CJ4DPLEX ScreenX LED theater with Mimi"
+     "1. ILLIT performs \"You're Under Arrest\" at PRESS START ENCORE in Japan",
+     "2. Stray Kids' Seungmin playing with his Puffim plush",
+     "3. oftheblue \"Don't Forget Sweet\" M/V",
+     "4. Kim Young-hee wins Grand Prize at 2026 KBS Entertainment Awards",
+     "5. Refrigerator Please ep.104 preview with Faker and IU",
+     "6. \"Rainy Dawn Sound\" performance scene from Netflix drama",
+     "7. Good Partner 2 short clip featuring Kim Seok-hoon",
+     "8. Kwak Tube treats everyone to a lamb meal",
+     "9. Mimi explores CJ 4DPLEX's ScreenX and 4DX technology",
+     "10. Crash 2 clip on an illegal clinic and drug abuse"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-29)\n\n1. ILLIT's '릿망진창' video\n2. Kim Young-hee wins Grand Prize at KBS 2026 Entertainment Awards\n3. JISOO performs CLICK, 꽃 and ADDICTED\n4. oftheblue 'Don't Forget Sweet' M/V\n5. CORTIS short video 'omg my hair'\n6. Netflix's 'Slowly Intensely' final story with the cast\n7. Kim Seok-hoon scene in 'Good Partner 2'\n8. Kwak Tube treats everyone to a lamb feast\n9. Lee Hyori's tears on 'Just Makeup' Season 2\n10. CJ4DPLEX ScreenX LED theater with Mimi\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-30)\n\n1. ILLIT performs \"You're Under Arrest\" at PRESS START ENCORE in Japan\n2. Stray Kids' Seungmin playing with his Puffim plush\n3. oftheblue \"Don't Forget Sweet\" M/V\n4. Kim Young-hee wins Grand Prize at 2026 KBS Entertainment Awards\n5. Refrigerator Please ep.104 preview with Faker and IU\n6. \"Rainy Dawn Sound\" performance scene from Netflix drama\n7. Good Partner 2 short clip featuring Kim Seok-hoon\n8. Kwak Tube treats everyone to a lamb meal\n9. Mimi explores CJ 4DPLEX's ScreenX and 4DX technology\n10. Crash 2 clip on an illegal clinic and drug abuse\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }

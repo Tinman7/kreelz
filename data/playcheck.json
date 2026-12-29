@@ -1,36 +1,31 @@
 {
- "date": "2026-12-28",
- "checked": 29863,
- "ok": 29823,
+ "date": "2026-12-29",
+ "checked": 29938,
+ "ok": 29897,
  "unknown": 0,
  "no_embed": 0,
- "private": 20,
+ "private": 21,
  "deleted": 20,
- "removed": 40,
+ "removed": 41,
  "held_back": false,
  "examples": {
   "no_embed": [],
   "private": [
-   "_6oUGLYcrW8",
-   "ydPfinV4p2k",
-   "cMjk_BV23gU",
-   "YB1622S6DgE",
-   "PlgqrlT8Ujg"
+   "TH2Ky0sbZv8",
+   "00HU71yWKow",
+   "kFTJAu5BZy4",
+   "EN2kP93Es1Y",
+   "XYVSX-R9zUk"
   ],
   "deleted": [
-   "lMVYqKVhsNs",
-   "3PfJ_fJQ_Ro",
-   "YuhdfZeKmS8",
-   "o2nF9BO-bUk",
-   "_9uRq0sLtYY"
+   "TftNlvn70Oo",
+   "zdHrQY0SfCc",
+   "vJhw5L_uGQ0",
+   "5INgq99Moo8",
+   "12sw5NunW3s"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-27",
-   "checked": 25442,
-   "removed": 37
-  },
   {
    "date": "2026-11-28",
    "checked": 22535,
@@ -175,6 +170,11 @@
    "date": "2026-12-28",
    "checked": 29863,
    "removed": 40
+  },
+  {
+   "date": "2026-12-29",
+   "checked": 29938,
+   "removed": 41
   }
  ]
 }
