@@ -1,67 +1,67 @@
 {
- "build": "2026-12-30",
- "generated_at": "2026-12-29T11:31:08.416Z",
+ "build": "2026-12-31",
+ "generated_at": "2026-12-30T11:30:43.068Z",
  "total": {
-  "all": 84572,
-  "shorts": 47868,
-  "videos": 36704
+  "all": 85467,
+  "shorts": 48491,
+  "videos": 36976
  },
  "by_category": {
   "music": {
-   "shorts": 19176,
-   "videos": 20079,
-   "all": 39255
+   "shorts": 19491,
+   "videos": 20187,
+   "all": 39678
   },
   "screen": {
-   "shorts": 8977,
-   "videos": 8846,
-   "all": 17823
+   "shorts": 9051,
+   "videos": 8904,
+   "all": 17955
   },
   "ent": {
-   "shorts": 3615,
-   "videos": 2508,
-   "all": 6123
+   "shorts": 3623,
+   "videos": 2581,
+   "all": 6204
   },
   "beauty": {
-   "shorts": 11747,
-   "videos": 2362,
-   "all": 14109
+   "shorts": 11937,
+   "videos": 2390,
+   "all": 14327
   },
   "kfood": {
-   "shorts": 4353,
-   "videos": 2909,
-   "all": 7262
+   "shorts": 4389,
+   "videos": 2914,
+   "all": 7303
   }
  },
  "new_today": {
-  "all": 1144,
-  "shorts": 749,
-  "videos": 395,
+  "all": 1438,
+  "shorts": 944,
+  "videos": 494,
   "by_category": {
    "music": {
-    "shorts": 103,
-    "videos": 66,
-    "all": 169
+    "shorts": 288,
+    "videos": 112,
+    "all": 400
    },
    "screen": {
-    "shorts": 44,
-    "videos": 86,
-    "all": 130
+    "shorts": 79,
+    "videos": 84,
+    "all": 163
    },
    "ent": {
-    "shorts": 124,
-    "videos": 101,
-    "all": 225
+    "shorts": 99,
+    "videos": 165,
+    "all": 264
    },
    "beauty": {
-    "shorts": 235,
-    "videos": 26,
-    "all": 261
+    "shorts": 239,
+    "videos": 29,
+    "all": 268
    },
    "kfood": {
-    "shorts": 243,
-    "videos": 116,
-    "all": 359
+    "shorts": 239,
+    "videos": 104,
+    "all": 343
    }
   }
  }
