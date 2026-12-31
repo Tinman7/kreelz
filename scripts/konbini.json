@@ -2,6 +2,20 @@
  "_note": "K-Food tab searches (both editions), one group per theme; each group runs first_run searches on its first night, then per_night in rotation (100 YouTube API units each). topic \"hot\" = a viral moment: runs every night until \"until\", before the rotation (not counted in KF_SEARCHES), category \"cat\", both regexes in \"require\" must match; node scripts/konbini.mjs out.json --hot runs only these. pin = also pinned at the top of All and Music until \"until\" (scripts/prio.mjs PRIO_PIN; live.js pin).",
  "groups": [
   {
+   "name": "illit_fns_itsme",
+   "topic": "hot",
+   "cat": "m",
+   "front": "2027-01-03",
+   "since": "2026-12-31",
+   "search_until": "2027-01-03",
+   "until": "2027-01-06",
+   "ids": [
+    "TkubhMlQuZk"
+   ],
+   "queries": [],
+   "_note": "per David 2026-12-31 15:40: ILLIT 'It's Me' - 2026 FNS Music Festival (won.guinea, TkubhMlQuZk) — already on both editions; added to the front with the Japan Record Awards clips until 1/3."
+  },
+  {
    "name": "illit_japan_record_awards",
    "topic": "hot",
    "cat": "m",
