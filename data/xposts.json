@@ -1,48 +1,48 @@
 {
- "date": "2026-12-31",
- "artist": "BTS",
- "actor": "Byeon Woo-seok",
+ "date": "2027-01-01",
+ "artist": "ILLIT",
+ "actor": "Park Bo-gum",
  "posts": [
   {
    "time": "08:00",
-   "label": "카테고리: Kトラベル＆フード",
-   "text": "🍜Kトラベル＆フードでいま見られているクリップ\n注目：6日目、家にも帰れず山に閉じ込められた。補給が途絶えた章ターモク避難所のスタッフはどう過ごしているか見てみた…\n▶ https://kreelz.com/jp/k/food/\n#韓国グルメ #韓国旅行",
-   "len": 210
+   "label": "카테고리: 韓国映画",
+   "text": "🎬韓国映画でいま見られているクリップ\n注目：「新年から笑わせて泣かせて、全部やります！」[ジョンお家] レビュー予告編\n▶ https://kreelz.com/jp/k/film/\n#韓国映画",
+   "len": 151
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（12/31）\n1. アイリットが全員そろった日のウォニョン\n2. TWS×BESTie 4人で踊るリール動画\n3. ILLIT『체포하겠어』日本公演映像\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 220
+   "text": "📰3分でわかる今日の韓国エンタメ（1/1）\n1. ユンチェ×ウォンヒ スローダウンのエディット動画\n2. TWS「そんな人ここにいるじゃん」ダンス映像\n3. Stray Kids スンミン「プリンと遊ぶ人」\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 243
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "BTSの曲で、いま一番リピートしてるのは？🎧\nリプで教えてください！\n#BTS #防弾少年団",
-   "len": 81
+   "text": "ILLITを好きになったきっかけの曲・ステージは？💕\nみんなの“沼落ち”エピソード聞きたいです！\n#ILLIT #アイリット",
+   "len": 107
   },
   {
    "time": "19:00",
-   "label": "아티스트: BTS",
-   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：面白い巨大スナックドッキリ😂\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
-   "len": 134
+   "label": "아티스트: ILLIT",
+   "text": "🔥ILLIT（アイリット）の最新ショート・動画まとめ\nいま話題：年末にもN★T CUTE\n▶ https://kreelz.com/jp/k/illit/\n#ILLIT #アイリット #KPOP",
+   "len": 127
   },
   {
    "time": "22:00",
-   "label": "배우: Byeon Woo-seok",
-   "text": "🎬ビョン・ウソクの最新動画まとめ\nいま話題：[先公開] ??: 変宇石っぽい？背が高くて喜ぶハ・ギョンファンに結局笑いをこらえるキム・ウォニww | 時間…\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/byeon-woo-seok/\n#ビョンウソク #韓国俳優",
-   "len": 237
+   "label": "배우: Park Bo-gum",
+   "text": "🎬パク・ボゴムの最新動画まとめ\nいま話題：嫁に行く娘に『引き返せ』と言った父の本音\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/park-bo-gum/\n#パクボゴム #韓国俳優",
+   "len": 173
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "BTS 최신 일본어 글",
-    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
+    "label": "ILLIT 최신 일본어 글",
+    "url": "https://x.com/search?q=%23ILLIT%20lang%3Aja&f=live"
    },
    {
-    "label": "ビョン・ウソク 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%83%93%E3%83%A7%E3%83%B3%E3%82%A6%E3%82%BD%E3%82%AF%20lang%3Aja&f=live"
+    "label": "パク・ボゴム 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%83%91%E3%82%AF%E3%83%9C%E3%82%B4%E3%83%A0%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "12/31",
+  "date": "1/1",
   "rows": [
-   {
-    "t": "面白い巨大スナックドッキリ😂",
-    "ch": "BeingChicken ",
-    "v": 7441474
-   },
-   {
-    "t": "ILLIT (アイリット)「逮捕する（You’re Under Arrest）」",
-    "ch": "ILLIT",
-    "v": 5999729
-   },
    {
     "t": "面白い自動車ドッキリ😂",
     "ch": "BeingChicken ",
-    "v": 5788203
+    "v": 7806256
    },
    {
     "t": "そういう人、ここにいるじゃん🌹",
     "ch": "TWS",
-    "v": 3807896
+    "v": 5753681
    },
    {
     "t": "ペンペンと遊びたい人🧡",
     "ch": "Stray Kids",
-    "v": 2691548
+    "v": 3318421
+   },
+   {
+    "t": "チャン・ギヨンと一緒に出たオ・ジョンセの選択",
+    "ch": "연예인궁금증",
+    "v": 2250903
+   },
+   {
+    "t": "年末にもN★T CUTE",
+    "ch": "ILLIT",
+    "v": 1760133
    }
   ],
   "url": "kreelz.com/jp",
@@ -103,93 +103,93 @@
  "replies10": [
   {
    "time": "08:30",
-   "topic": "アイリットが全員そろった日のウォニョン",
-   "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
-   "q": "#アイリット",
-   "video": "https://www.youtube.com/watch?v=ofEyYi0Cbvk",
-   "text": "メンバーがそろったことを喜ぶ声や、体調や病欠をめぐる議論が見られます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 109
-  },
-  {
-   "time": "10:00",
-   "topic": "TWS×BESTie 4人で踊るリール動画",
+   "topic": "TWS「そんな人ここにいるじゃん」ダンス…",
    "search": "https://x.com/search?q=%23TWS%20lang%3Aja&f=live",
    "q": "#TWS",
    "video": "https://www.youtube.com/watch?v=qcE1EVraGg8",
-   "text": "韓国のファンの反応も最高でした😂 4人それぞれの振り付けが調和して見えると好評で、ドフンの見た目にも反応が集まっています！",
-   "len": 120
+   "text": "韓国のファンの反応も最高でした😂 4人それぞれのダンスが調和していて素敵だという声が多いです。また、ドフンのスタイリングや見た目を褒める声も目立ちます！",
+   "len": 150
+  },
+  {
+   "time": "10:00",
+   "topic": "BESTie 『恋愛の条件』祝賀ステージ（SBS…",
+   "search": "https://x.com/search?q=%E6%81%8B%E6%84%9B%E3%81%AE%E6%9D%A1%E4%BB%B6%20lang%3Aja&f=live",
+   "q": "恋愛の条件",
+   "video": "https://www.youtube.com/watch?v=FFYEXthwB94",
+   "text": "韓国でも話題になってます👀 ライブの上手さや、音響が良くない中でも完璧に歌い切ったことを称賛する声が多いです！",
+   "len": 109
   },
   {
    "time": "11:30",
-   "topic": "スキズ・スンミンの『퍼핌』と遊ぶ動画",
-   "search": "https://x.com/search?q=%23%E3%82%B9%E3%82%AD%E3%82%BA%20lang%3Aja&f=live",
-   "q": "#スキズ",
-   "video": "https://www.youtube.com/watch?v=-Wg3bwAnhwE",
-   "text": "韓国でも話題になってます👀 スンミンの笑顔に癒やされ、STAYへの温かい言葉に共感する声が多く見られます！",
-   "len": 101
+   "topic": "ミンヒ「星が落ちてくる」ライブ（Netfli…",
+   "search": "https://x.com/search?q=%E6%98%9F%E3%81%8C%E8%90%BD%E3%81%A1%E3%81%A6%E3%81%8F%E3%82%8B%20lang%3Aja&f=live",
+   "q": "星が落ちてくる",
+   "video": "https://www.youtube.com/watch?v=QZplmKxVbKU",
+   "text": "韓国のコメント欄を見たら、役の雰囲気や歌唱、ソルヒョンの演技を褒める声が見られます！ わかる…！",
+   "len": 95
   },
   {
    "time": "13:00",
-   "topic": "アイユとウォニョン『틈만 나면』予告",
-   "search": "https://x.com/search?q=%23IU%20lang%3Aja&f=live",
-   "q": "#IU",
-   "video": "https://www.youtube.com/watch?v=3u0CAUJ8uws",
-   "text": "韓国のコメント欄を見たら、アイユが風船を蹴るシーンに笑いが集まり、二人の組み合わせを喜ぶ声が多いです！ わかる…！",
-   "len": 113
+   "topic": "MBC芸能大賞 フォトウォールのライブ配信",
+   "search": "https://x.com/search?q=MBC%E8%8A%B8%E8%83%BD%E5%A4%A7%E8%B3%9E%20lang%3Aja&f=live",
+   "q": "MBC芸能大賞",
+   "video": "https://www.youtube.com/watch?v=6HrUvIbSMQU",
+   "text": "韓国でもすごく盛り上がってます！受賞者へのお祝いや応援の声が多く見られます！",
+   "len": 76
   },
   {
    "time": "14:30",
-   "topic": "2026 MBC放送演芸大賞フォトウォール",
-   "search": "https://x.com/search?q=2026%20lang%3Aja&f=live",
-   "q": "2026",
-   "video": "https://www.youtube.com/watch?v=6HrUvIbSMQU",
-   "text": "韓国でもすごく盛り上がってます！受賞者の名前が挙がり、トロットラジオのDJを務めるソン・テジンを応援する声が目立ちます！",
-   "len": 118
-  },
-  {
-   "time": "16:00",
-   "topic": "映画『高校刑事』キャラクター映像",
-   "search": "https://x.com/search?q=%E9%AB%98%E6%A0%A1%E5%88%91%E4%BA%8B%20lang%3Aja&f=live",
-   "q": "高校刑事",
-   "video": "https://www.youtube.com/watch?v=_uyQFMF4aaY",
-   "text": "キム・ヘユンの魅力に惹かれる声や、キャストの相性を称える声が見られます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "topic": "TWICE サナ 誕生日おめでとう",
+   "search": "https://x.com/search?q=%23TWICE%20lang%3Aja&f=live",
+   "q": "#TWICE",
+   "video": "https://www.youtube.com/watch?v=swCmJHXvLio",
+   "text": "サナさんへの誕生日の祝福とファンの愛情あふれるメッセージが並んでいます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
    "len": 111
   },
   {
+   "time": "16:00",
+   "topic": "LE SSERAFIM ホン・ウンチェ＆イソ",
+   "search": "https://x.com/search?q=%23%E3%83%AB%E3%82%BB%E3%83%A9%E3%83%95%E3%82%A3%E3%83%A0%20lang%3Aja&f=live",
+   "q": "#ルセラフィム",
+   "video": "https://www.youtube.com/watch?v=aDaHD-t-sfw",
+   "text": "韓国のファンの反応も最高でした😂 二人の相性の良さや可愛らしい雰囲気を楽しむ声が見られます！",
+   "len": 91
+  },
+  {
    "time": "17:30",
-   "topic": "ATEEZ 「BAD」チャレンジ ショート",
-   "search": "https://x.com/search?q=%23ATEEZ%20lang%3Aja&f=live",
-   "q": "#ATEEZ",
-   "video": "https://www.youtube.com/watch?v=wlsUU7sBgzI",
-   "text": "韓国のファンの反応も最高でした😂 全員白い衣装で、ダンスも上手だと好評！",
-   "len": 71
+   "topic": "IU「Good Girl Recipe」チャレンジ映像",
+   "search": "https://x.com/search?q=%23IU%20lang%3Aja&f=live",
+   "q": "#IU",
+   "video": "https://www.youtube.com/watch?v=pl0TItareao",
+   "text": "韓国でも話題になってます👀 曲のメロディーや中毒性への称賛、アルバムへの期待の声が多いです！",
+   "len": 91
   },
   {
    "time": "19:00",
-   "topic": "Netflix『天天と強烈に』ミニ・ヒーのシ…",
-   "search": "https://x.com/search?q=%E5%A4%A9%E5%A4%A9%E3%81%A8%E5%BC%B7%E7%83%88%E3%81%AB%20lang%3Aja&f=live",
-   "q": "天天と強烈に",
-   "video": "https://www.youtube.com/watch?v=3sGGa5j0b2s",
-   "text": "韓国でも話題になってます👀 母と娘の感情が伝わるシーンだと感動の声。ソン・ヘギョの演技も称賛されている！",
-   "len": 103
+   "topic": "ILLIT 年末もN★T CUTE",
+   "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
+   "q": "#アイリット",
+   "video": "https://www.youtube.com/watch?v=BGq1L5KwKjA",
+   "text": "韓国のコメント欄を見たら、メンバーの可愛さや衣装を褒める声、グループへの愛情が見られます！ わかる…！",
+   "len": 101
   },
   {
    "time": "20:30",
-   "topic": "ヘジャ＆ロ「Hearts2Hearts」年末総括の夜",
-   "search": "https://x.com/search?q=%23Hearts2Hearts%20lang%3Aja&f=live",
-   "q": "#Hearts2Hearts",
-   "video": "https://www.youtube.com/watch?v=m-Gv1UJ-BJA",
-   "text": "韓国のコメント欄を見たら、編集や字幕の出来、エイナの笑いに好評の声が多い！ わかる…！",
-   "len": 85
+   "topic": "ATEEZ「 가원・엘라",
+   "search": "https://x.com/search?q=%23ATEEZ%20lang%3Aja&f=live",
+   "q": "#ATEEZ",
+   "video": "https://www.youtube.com/watch?v=wlsUU7sBgzI",
+   "text": "韓国でもすごく盛り上がってます！가원さんのダンスが上手だと何度も見返すという声が多いです。白い衣装の華やかさを褒める声もあります！",
+   "len": 130
   },
   {
    "time": "22:00",
-   "topic": "ヘウネ＆キム・ジョンウ「チョンチョンヒ…",
-   "search": "https://x.com/search?q=%E3%83%81%E3%83%A7%E3%83%B3%E3%83%81%E3%83%A7%E3%83%B3%E3%83%92%E3%83%BB%E3%82%AB%E3%83%B3%E3%83%AC%E3%83%AC%20lang%3Aja&f=live",
-   "q": "チョンチョンヒ・カンレレ",
-   "video": "https://www.youtube.com/watch?v=orGErkWmSkc",
-   "text": "韓国でもすごく盛り上がってます！ジェグァンの司会ぶりや、ヘウンさんの昔の美しさに感心する声！",
-   "len": 92
+   "topic": "ENHYPEN 2026下半期振り返りポッドキャスト",
+   "search": "https://x.com/search?q=%23ENHYPEN%20lang%3Aja&f=live",
+   "q": "#ENHYPEN",
+   "video": "https://www.youtube.com/watch?v=A2sP2nPksig",
+   "text": "2026年に感謝し、来年も頑張ってほしいという温かいコメントが多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 107
   }
  ]
 }

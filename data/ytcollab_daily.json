@@ -1,35 +1,35 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "updated": "2026-12-28T18:57:44.178Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UCi8WDd6UlZLAaQzdyqD6B-w",
-    "UCgl55m7e8ulMedEJGEWonMg",
-    "UCrqIbSx_E0BMHp9LxUhFS4w"
+    "UCFd9V1ZDAH8ZAWcG---L6oA",
+    "UCXjXkwDc9jHBDbacLRxEnIw",
+    "UCFKqiizhhgYgdEQIPsdJ4Pg"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2026-12-31）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2027-01-01）",
     "rows": [
-     "1. アイリットが全員そろった日のウォニョン\n   アイリットのメンバー5人がそろい、笑顔のウォニョンを映した直撃映像です。グループの近況が気になるファンに向けた短いクリップです。",
-     "2. TWS×BESTie 4人で踊るリール動画\n   TWSのキョンミン・ドフンとBESTieのヘヨン・ダヘが、それぞれ異なる振り付けで一緒に踊るリール動画です。恋愛リアリティ番組『연애의 조건』関連のコラボとして紹介されています。",
-     "3. ILLIT『체포하겠어』日本公演映像\n   ILLITの『체포하겠어(You're Under Arrest)』のステージ映像で、日本で開催された『PRESS START ENCORE in JAPAN』からの公式クリップです。",
-     "4. スキズ・スンミンの『퍼핌』と遊ぶ動画\n   Stray Kidsのスンミンが、キャラクター『퍼핌』と遊ぶ様子を映した公式動画です。アルバム『SKZ-REPLAY 2026 Pt.2』の告知も含まれています。",
-     "5. ミンヒ『별이 떨어지네』ライブ映像\n   Netflixのドラマ『천천히 강렬하게』に登場する新人歌手ミンヒが『별이 떨어지네』をライブで歌う映像です。ドラマ好きやライブ映像を見たいファンに向けた内容です。",
-     "6. アイユとウォニョン『틈만 나면』予告\n   SBSバラエティ『틈만 나면』第73回の予告で、アイユとウォニョンが新年に登場し、息の合ったやり取りを見せます。放送は1月5日夜9時です。",
-     "7. 2026 MBC放送演芸大賞フォトウォール\n   2026年MBC放送演芸大賞のレッドカーペットでのフォトウォールのライブ中継です。チョン・ジュンハ、ソン・テジンらの姿が見られます。",
-     "8. 『冷蔵庫をお願い』第104回予告編\n   JTBC『冷蔵庫をお願い』第104回の予告編で、プロゲーマーのFakerと歌手IUが登場します。2027年最初の放送で、7月3日に放送予定のメインは料理対決です。",
-     "9. tvN『牛島酒房』ユ・テオの黒豚の茹で肉\n   tvN『牛島酒房(ウド酒幕)』で、ユ・テオが黒豚の茹で肉を味わう様子を映した映像です。ティビンで配信されています。",
-     "10. 映画『高校刑事』キャラクター映像\n   キム・ヘユン、ユン・ギョンホ、イ・ソファン、ユ・スビンが出演する映画『高校刑事』のキャラクター紹介映像です。1月13日に劇場公開予定です。"
+     "1. ユンチェ×ウォンヒ スローダウンのエディット動画\n   KATSEYEのユンチェとILLITのウォンヒが登場する、スローに編集されたファン制作のエディット動画です。",
+     "2. TWS「そんな人ここにいるじゃん」ダンス映像\n   TWSのキョンミン、ドフン、BESTieのヒョヨンとダヘが一緒に踊る、『恋愛の条件』関連のダンス映像です。",
+     "3. Stray Kids スンミン「プリンと遊ぶ人」\n   Stray Kidsのスンミンがキャラクターのプリンと遊ぶ様子を収めた公式動画です。『SKZ-REPLAY 2026 Pt.2』のプロモーションにも関連しています。",
+     "4. BESTie 『恋愛の条件』祝賀ステージ（SBS演芸大賞）\n   SBS演芸大賞で披露されたBESTieの祝賀ステージです。『恋愛の条件』を可愛らしい魅力で歌う様子が見どころです。",
+     "5. ミンヒ「星が落ちてくる」ライブ（Netflix）\n   新人歌手ミンヒが『星が落ちてくる』をライブで披露する、Netflix Koreaの公開映像です。『ゆっくり、強烈に』と関連しています。",
+     "6. MBC芸能大賞 フォトウォールのライブ配信\n   2026 MBC芸能大賞のフォトウォールをライブで中継する映像です。出演する芸能人が一堂に会する様子が見られます。",
+     "7. イ・ホソン相談所 娘を支配する母と爆発した娘\n   心理相談家イ・ホソンが、娘を40年間管理する母と爆発した娘の関係を扱う、tvNの相談番組の回です。",
+     "8. 『冷蔵庫をお願い』20歳ウォニのペ焼酎の飲み方\n   『冷蔵庫をお願い』に出演したIVEウォニが、焼酎を独特な飲み方で楽しむ場面です。チャン・ユンジョンも驚く様子が見どころです。",
+     "9. 映画『チョン家』レビュー予告編\n   リュ・スンリョン、パク・ヘジュン、オン・ソンウらが出演する映画『チョン家』の、レビュー予告編です。2027年1月13日公開予定です。",
+     "10. TV CHOSUN『大人の王子』第5回 豚肉を食べない理由\n   100年の伝統がある食堂で韓国の外食文化を探る、TV CHOSUNの『大人の王子』第5回の放送映像です。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2026-12-31）\n\n1. アイリットが全員そろった日のウォニョン\n   アイリットのメンバー5人がそろい、笑顔のウォニョンを映した直撃映像です。グループの近況が気になるファンに向けた短いクリップです。\n2. TWS×BESTie 4人で踊るリール動画\n   TWSのキョンミン・ドフンとBESTieのヘヨン・ダヘが、それぞれ異なる振り付けで一緒に踊るリール動画です。恋愛リアリティ番組『연애의 조건』関連のコラボとして紹介されています。\n3. ILLIT『체포하겠어』日本公演映像\n   ILLITの『체포하겠어(You're Under Arrest)』のステージ映像で、日本で開催された『PRESS START ENCORE in JAPAN』からの公式クリップです。\n4. スキズ・スンミンの『퍼핌』と遊ぶ動画\n   Stray Kidsのスンミンが、キャラクター『퍼핌』と遊ぶ様子を映した公式動画です。アルバム『SKZ-REPLAY 2026 Pt.2』の告知も含まれています。\n5. ミンヒ『별이 떨어지네』ライブ映像\n   Netflixのドラマ『천천히 강렬하게』に登場する新人歌手ミンヒが『별이 떨어지네』をライブで歌う映像です。ドラマ好きやライブ映像を見たいファンに向けた内容です。\n6. アイユとウォニョン『틈만 나면』予告\n   SBSバラエティ『틈만 나면』第73回の予告で、アイユとウォニョンが新年に登場し、息の合ったやり取りを見せます。放送は1月5日夜9時です。\n7. 2026 MBC放送演芸大賞フォトウォール\n   2026年MBC放送演芸大賞のレッドカーペットでのフォトウォールのライブ中継です。チョン・ジュンハ、ソン・テジンらの姿が見られます。\n8. 『冷蔵庫をお願い』第104回予告編\n   JTBC『冷蔵庫をお願い』第104回の予告編で、プロゲーマーのFakerと歌手IUが登場します。2027年最初の放送で、7月3日に放送予定のメインは料理対決です。\n9. tvN『牛島酒房』ユ・テオの黒豚の茹で肉\n   tvN『牛島酒房(ウド酒幕)』で、ユ・テオが黒豚の茹で肉を味わう様子を映した映像です。ティビンで配信されています。\n10. 映画『高校刑事』キャラクター映像\n   キム・ヘユン、ユン・ギョンホ、イ・ソファン、ユ・スビンが出演する映画『高校刑事』のキャラクター紹介映像です。1月13日に劇場公開予定です。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2027-01-01）\n\n1. ユンチェ×ウォンヒ スローダウンのエディット動画\n   KATSEYEのユンチェとILLITのウォンヒが登場する、スローに編集されたファン制作のエディット動画です。\n2. TWS「そんな人ここにいるじゃん」ダンス映像\n   TWSのキョンミン、ドフン、BESTieのヒョヨンとダヘが一緒に踊る、『恋愛の条件』関連のダンス映像です。\n3. Stray Kids スンミン「プリンと遊ぶ人」\n   Stray Kidsのスンミンがキャラクターのプリンと遊ぶ様子を収めた公式動画です。『SKZ-REPLAY 2026 Pt.2』のプロモーションにも関連しています。\n4. BESTie 『恋愛の条件』祝賀ステージ（SBS演芸大賞）\n   SBS演芸大賞で披露されたBESTieの祝賀ステージです。『恋愛の条件』を可愛らしい魅力で歌う様子が見どころです。\n5. ミンヒ「星が落ちてくる」ライブ（Netflix）\n   新人歌手ミンヒが『星が落ちてくる』をライブで披露する、Netflix Koreaの公開映像です。『ゆっくり、強烈に』と関連しています。\n6. MBC芸能大賞 フォトウォールのライブ配信\n   2026 MBC芸能大賞のフォトウォールをライブで中継する映像です。出演する芸能人が一堂に会する様子が見られます。\n7. イ・ホソン相談所 娘を支配する母と爆発した娘\n   心理相談家イ・ホソンが、娘を40年間管理する母と爆発した娘の関係を扱う、tvNの相談番組の回です。\n8. 『冷蔵庫をお願い』20歳ウォニのペ焼酎の飲み方\n   『冷蔵庫をお願い』に出演したIVEウォニが、焼酎を独特な飲み方で楽しむ場面です。チャン・ユンジョンも驚く様子が見どころです。\n9. 映画『チョン家』レビュー予告編\n   リュ・スンリョン、パク・ヘジュン、オン・ソンウらが出演する映画『チョン家』の、レビュー予告編です。2027年1月13日公開予定です。\n10. TV CHOSUN『大人の王子』第5回 豚肉を食べない理由\n   100年の伝統がある食堂で韓国の外食文化を探る、TV CHOSUNの『大人の王子』第5回の放送映像です。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2026-12-31)",
+    "title": "🔥 Top 10 clips Korea is watching today (2027-01-01)",
     "rows": [
-     "1. TWS and BESTie four-person dance reel\n   A reel in which TWS's Kyungmin and Dohoon dance alongside BESTie's Hyeyeon and Dahye, each with slightly different choreography. It is tied to the dating show 'Love Options'.",
-     "2. ILLIT 'You're Under Arrest' from Japan encore\n   An official clip of ILLIT performing 'You're Under Arrest' at the PRESS START ENCORE in JAPAN event. Fans of the group in Japan may want to watch it.",
-     "3. Stray Kids' Seungmin playing with Pupim\n   An official Stray Kids video showing Seungmin playing with the character Pupim, promoting the album 'SKZ-REPLAY 2026 Pt.2'. Fans will enjoy his smile.",
-     "4. Minhee performs 'Byeori Tteoreuneunde' live\n   A live performance of 'Byeol-i Tteoreuneunde' by rookie singer Minhee, from the Netflix drama 'Slow and Intense'. Viewers of the drama may want to watch it.",
-     "5. IU and Wonhee preview on 'Time Like This' episode 73\n   A preview of episode 73 of the SBS variety show 'Time Like This', in which IU and Wonhee appear together at the start of the new year. It airs January 5 at 9 PM.",
-     "6. 2026 MBC Entertainment Awards photo wall live\n   A live broadcast of the photo wall at the 2026 MBC Entertainment Awards, featuring a lineup of MBC's top entertainment stars.",
-     "7. 'Please Take Care of My Fridge' ep. 104 preview with Faker and IU\n   A preview of episode 104 of JTBC's 'Please Take Care of My Fridge', featuring pro gamer Faker and singer IU as guests. It is the first episode of 2027, with cooking battles.",
-     "8. Yoo Teo's black pork dish on tvN 'Udo Tavern'\n   A clip from tvN's 'Udo Tavern' showing Yoo Teo enjoying tender black pork boiled dish. It is streaming on Tving.",
-     "9. 'High School Detective' character video\n   A character introduction video for the film 'High School Detective', starring Kim Hye-yoon, Yoon Kyung-ho, Lee Seo-hwan and Yoo Soo-bin. It opens in theaters January 13.",
-     "10. 'Crash 2' clip on illegal clinic investigation\n   A clip from Studio Genie's 'Crash 2: Road of Rage', showing a sting operation on an illegal clinic. Starring Lee Min-ki, Kwak Sun-young and others."
+     "1. TWS and BESTie dance clip, 'Someone Like That Is Right Here'\n   TWS (Kyungmin, Dohoon) and BESTie (Hyeyeon, Dahye) perform a dance together, linked to the show Love Options.",
+     "2. Stray Kids Seungmin, 'Who wants to play with Purim'\n   Official Stray Kids clip of Seungmin playing with the character Purim, tied to the SKZ-REPLAY 2026 Pt.2 release.",
+     "3. BESTie celebration stage, 'Love Options', SBS Entertainment Awards\n   BESTie's celebratory stage performance of 'Love Options' at the 2026 SBS Entertainment Awards.",
+     "4. Minhee 'Stars Are Falling' live, Netflix Korea\n   Netflix Korea releases a live performance of rising singer Minhee's song 'Stars Are Falling' from Slowly, Intensely.",
+     "5. 2026 MBC Entertainment Awards photo wall live\n   Live coverage of the photo wall at the 2026 MBC Entertainment Awards, featuring top MBC entertainers.",
+     "6. Lee Ho-sun counseling: mother who controls her daughter\n   An episode of tvN's counseling show with psychologist Lee Ho-sun, featuring a mother who has controlled her daughter for 40 years.",
+     "7. 20-year-old Wonhee's unique way of drinking soju, Please Take Care of My Refrigerator\n   On Please Take Care of My Refrigerator, 20-year-old Wonhee (ILLIT) shows an unusual way of drinking soju while Jang Yoon-jung is amazed.",
+     "8. 'Jeong Family' review teaser\n   A review teaser for the film 'Jeong Family' starring Ryu Seung-ryong, Park Hae-joon, and Ong Seong-wu, opening January 13, 2027.",
+     "9. Why they didn't eat pork? Adult Prince episode 5, TV CHOSUN\n   Episode 5 of TV CHOSUN's Adult Prince, where the cast explores Korean dining culture at a 100-year-old restaurant.",
+     "10. Crash 2 clip: illegal clinic run by an unlicensed injector\n   A scene from the drama Crash 2 about an illegal treatment clinic run by an unlicensed injector, a non-stop investigation thriller starring Lee Min-ki."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2026-12-31)\n\n1. TWS and BESTie four-person dance reel\n   A reel in which TWS's Kyungmin and Dohoon dance alongside BESTie's Hyeyeon and Dahye, each with slightly different choreography. It is tied to the dating show 'Love Options'.\n2. ILLIT 'You're Under Arrest' from Japan encore\n   An official clip of ILLIT performing 'You're Under Arrest' at the PRESS START ENCORE in JAPAN event. Fans of the group in Japan may want to watch it.\n3. Stray Kids' Seungmin playing with Pupim\n   An official Stray Kids video showing Seungmin playing with the character Pupim, promoting the album 'SKZ-REPLAY 2026 Pt.2'. Fans will enjoy his smile.\n4. Minhee performs 'Byeori Tteoreuneunde' live\n   A live performance of 'Byeol-i Tteoreuneunde' by rookie singer Minhee, from the Netflix drama 'Slow and Intense'. Viewers of the drama may want to watch it.\n5. IU and Wonhee preview on 'Time Like This' episode 73\n   A preview of episode 73 of the SBS variety show 'Time Like This', in which IU and Wonhee appear together at the start of the new year. It airs January 5 at 9 PM.\n6. 2026 MBC Entertainment Awards photo wall live\n   A live broadcast of the photo wall at the 2026 MBC Entertainment Awards, featuring a lineup of MBC's top entertainment stars.\n7. 'Please Take Care of My Fridge' ep. 104 preview with Faker and IU\n   A preview of episode 104 of JTBC's 'Please Take Care of My Fridge', featuring pro gamer Faker and singer IU as guests. It is the first episode of 2027, with cooking battles.\n8. Yoo Teo's black pork dish on tvN 'Udo Tavern'\n   A clip from tvN's 'Udo Tavern' showing Yoo Teo enjoying tender black pork boiled dish. It is streaming on Tving.\n9. 'High School Detective' character video\n   A character introduction video for the film 'High School Detective', starring Kim Hye-yoon, Yoon Kyung-ho, Lee Seo-hwan and Yoo Soo-bin. It opens in theaters January 13.\n10. 'Crash 2' clip on illegal clinic investigation\n   A clip from Studio Genie's 'Crash 2: Road of Rage', showing a sting operation on an illegal clinic. Starring Lee Min-ki, Kwak Sun-young and others.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2027-01-01)\n\n1. TWS and BESTie dance clip, 'Someone Like That Is Right Here'\n   TWS (Kyungmin, Dohoon) and BESTie (Hyeyeon, Dahye) perform a dance together, linked to the show Love Options.\n2. Stray Kids Seungmin, 'Who wants to play with Purim'\n   Official Stray Kids clip of Seungmin playing with the character Purim, tied to the SKZ-REPLAY 2026 Pt.2 release.\n3. BESTie celebration stage, 'Love Options', SBS Entertainment Awards\n   BESTie's celebratory stage performance of 'Love Options' at the 2026 SBS Entertainment Awards.\n4. Minhee 'Stars Are Falling' live, Netflix Korea\n   Netflix Korea releases a live performance of rising singer Minhee's song 'Stars Are Falling' from Slowly, Intensely.\n5. 2026 MBC Entertainment Awards photo wall live\n   Live coverage of the photo wall at the 2026 MBC Entertainment Awards, featuring top MBC entertainers.\n6. Lee Ho-sun counseling: mother who controls her daughter\n   An episode of tvN's counseling show with psychologist Lee Ho-sun, featuring a mother who has controlled her daughter for 40 years.\n7. 20-year-old Wonhee's unique way of drinking soju, Please Take Care of My Refrigerator\n   On Please Take Care of My Refrigerator, 20-year-old Wonhee (ILLIT) shows an unusual way of drinking soju while Jang Yoon-jung is amazed.\n8. 'Jeong Family' review teaser\n   A review teaser for the film 'Jeong Family' starring Ryu Seung-ryong, Park Hae-joon, and Ong Seong-wu, opening January 13, 2027.\n9. Why they didn't eat pork? Adult Prince episode 5, TV CHOSUN\n   Episode 5 of TV CHOSUN's Adult Prince, where the cast explores Korean dining culture at a 100-year-old restaurant.\n10. Crash 2 clip: illegal clinic run by an unlicensed injector\n   A scene from the drama Crash 2 about an illegal treatment clinic run by an unlicensed injector, a non-stop investigation thriller starring Lee Min-ki.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-31)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2027-01-01)",
     "rows": [
-     "1. TWS and BESTie four-person dance reel",
-     "2. ILLIT 'You're Under Arrest' from Japan encore",
-     "3. Stray Kids' Seungmin playing with Pupim",
-     "4. Minhee performs 'Byeori Tteoreuneunde' live",
-     "5. IU and Wonhee preview on 'Time Like This' episode 73",
-     "6. 2026 MBC Entertainment Awards photo wall live",
-     "7. 'Please Take Care of My Fridge' ep. 104 preview with Faker and IU",
-     "8. Yoo Teo's black pork dish on tvN 'Udo Tavern'",
-     "9. 'High School Detective' character video",
-     "10. 'Crash 2' clip on illegal clinic investigation"
+     "1. TWS and BESTie dance clip, 'Someone Like That Is Right Here'",
+     "2. Stray Kids Seungmin, 'Who wants to play with Purim'",
+     "3. BESTie celebration stage, 'Love Options', SBS Entertainment Awards",
+     "4. Minhee 'Stars Are Falling' live, Netflix Korea",
+     "5. 2026 MBC Entertainment Awards photo wall live",
+     "6. Lee Ho-sun counseling: mother who controls her daughter",
+     "7. 20-year-old Wonhee's unique way of drinking soju, Please Take Care of My Refrigerator",
+     "8. 'Jeong Family' review teaser",
+     "9. Why they didn't eat pork? Adult Prince episode 5, TV CHOSUN",
+     "10. Crash 2 clip: illegal clinic run by an unlicensed injector"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2026-12-31)\n\n1. TWS and BESTie four-person dance reel\n2. ILLIT 'You're Under Arrest' from Japan encore\n3. Stray Kids' Seungmin playing with Pupim\n4. Minhee performs 'Byeori Tteoreuneunde' live\n5. IU and Wonhee preview on 'Time Like This' episode 73\n6. 2026 MBC Entertainment Awards photo wall live\n7. 'Please Take Care of My Fridge' ep. 104 preview with Faker and IU\n8. Yoo Teo's black pork dish on tvN 'Udo Tavern'\n9. 'High School Detective' character video\n10. 'Crash 2' clip on illegal clinic investigation\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2027-01-01)\n\n1. TWS and BESTie dance clip, 'Someone Like That Is Right Here'\n2. Stray Kids Seungmin, 'Who wants to play with Purim'\n3. BESTie celebration stage, 'Love Options', SBS Entertainment Awards\n4. Minhee 'Stars Are Falling' live, Netflix Korea\n5. 2026 MBC Entertainment Awards photo wall live\n6. Lee Ho-sun counseling: mother who controls her daughter\n7. 20-year-old Wonhee's unique way of drinking soju, Please Take Care of My Refrigerator\n8. 'Jeong Family' review teaser\n9. Why they didn't eat pork? Adult Prince episode 5, TV CHOSUN\n10. Crash 2 clip: illegal clinic run by an unlicensed injector\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }
