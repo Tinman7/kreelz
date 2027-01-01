@@ -1,48 +1,48 @@
 {
- "date": "2027-01-01",
- "artist": "ILLIT",
- "actor": "Park Bo-gum",
+ "date": "2027-01-02",
+ "artist": "BTS",
+ "actor": "Lee Min-ho",
  "posts": [
   {
    "time": "08:00",
-   "label": "카테고리: 韓国映画",
-   "text": "🎬韓国映画でいま見られているクリップ\n注目：「新年から笑わせて泣かせて、全部やります！」[ジョンお家] レビュー予告編\n▶ https://kreelz.com/jp/k/film/\n#韓国映画",
-   "len": 151
+   "label": "카테고리: K-POP",
+   "text": "🎤K-POPでいま見られているクリップ\n注目：面白い自動車ドッキリ😂\n▶ https://kreelz.com/jp/k/music/\n#KPOP",
+   "len": 95
   },
   {
    "time": "12:00",
    "label": "오늘의 3분 요약 TOP3",
-   "text": "📰3分でわかる今日の韓国エンタメ（1/1）\n1. ユンチェ×ウォンヒ スローダウンのエディット動画\n2. TWS「そんな人ここにいるじゃん」ダンス映像\n3. Stray Kids スンミン「プリンと遊ぶ人」\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
-   "len": 243
+   "text": "📰3分でわかる今日の韓国エンタメ（1/2）\n1. ウォンヒが赤ちゃんを抱っこ、反応は…【ILLIT】\n2. TWSとBESTieのダンスコラボ動画\n3. BTSサンパウロ編 アサイーカップ作り\n解説つきの全部はこちら▶ https://kreelz.com/jp/k/today/\n#韓国エンタメ #KPOP",
+   "len": 227
   },
   {
    "time": "15:00",
    "label": "질문 글 (링크 없음)",
-   "text": "ILLITを好きになったきっかけの曲・ステージは？💕\nみんなの“沼落ち”エピソード聞きたいです！\n#ILLIT #アイリット",
-   "len": 107
+   "text": "イ・ミンホの出演作で、一番好きなドラマは？📺\nおすすめの名場面もぜひ！\n#イミンホ #韓国ドラマ",
+   "len": 91
   },
   {
    "time": "19:00",
-   "label": "아티스트: ILLIT",
-   "text": "🔥ILLIT（アイリット）の最新ショート・動画まとめ\nいま話題：年末にもN★T CUTE\n▶ https://kreelz.com/jp/k/illit/\n#ILLIT #アイリット #KPOP",
-   "len": 127
+   "label": "아티스트: BTS",
+   "text": "🔥BTS（防弾少年団）の最新ショート・動画まとめ\nいま話題：面白い自動車ドッキリ😂\n▶ https://kreelz.com/jp/k/bts/\n#BTS #防弾少年団 #KPOP",
+   "len": 128
   },
   {
    "time": "22:00",
-   "label": "배우: Park Bo-gum",
-   "text": "🎬パク・ボゴムの最新動画まとめ\nいま話題：嫁に行く娘に『引き返せ』と言った父の本音\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/park-bo-gum/\n#パクボゴム #韓国俳優",
-   "len": 173
+   "label": "배우: Lee Min-ho",
+   "text": "🎬イ・ミンホの最新動画まとめ\nいま話題：[スペシャルティーザー] イ・ミノ×パク・ギュヨン、私の推しが実はとんでもない嫌な上司!?現実の上司と推…\nドラマ名場面・インタビュー・ファンミまで👇\n▶ https://kreelz.com/jp/k/lee-min-ho/\n#イミンホ #韓国俳優",
+   "len": 229
   }
  ],
  "engage": {
   "search": [
    {
-    "label": "ILLIT 최신 일본어 글",
-    "url": "https://x.com/search?q=%23ILLIT%20lang%3Aja&f=live"
+    "label": "BTS 최신 일본어 글",
+    "url": "https://x.com/search?q=%23BTS%20lang%3Aja&f=live"
    },
    {
-    "label": "パク・ボゴム 최신 일본어 글",
-    "url": "https://x.com/search?q=%23%E3%83%91%E3%82%AF%E3%83%9C%E3%82%B4%E3%83%A0%20lang%3Aja&f=live"
+    "label": "イ・ミンホ 최신 일본어 글",
+    "url": "https://x.com/search?q=%23%E3%82%A4%E3%83%9F%E3%83%B3%E3%83%9B%20lang%3Aja&f=live"
    },
    {
     "label": "K-POP 화제 글 (일본어)",
@@ -69,32 +69,32 @@
  "card": {
   "title": "韓国で今日いちばん見られている",
   "big": "TOP 5",
-  "date": "1/1",
+  "date": "1/2",
   "rows": [
    {
     "t": "面白い自動車ドッキリ😂",
     "ch": "BeingChicken ",
-    "v": 7806256
+    "v": 10912638
    },
    {
     "t": "そういう人、ここにいるじゃん🌹",
     "ch": "TWS",
-    "v": 5753681
+    "v": 6293837
    },
    {
-    "t": "ペンペンと遊びたい人🧡",
+    "t": "[プレビュー] ヒョン・ボンシク - 通りで [ザ・シーズン-ソン・シギョンの鼓膜彼氏]",
+    "ch": "KBS Kpop",
+    "v": 2997546
+   },
+   {
+    "t": "私たちのパーフェクトダンス☃️",
     "ch": "Stray Kids",
-    "v": 3318421
+    "v": 2612235
    },
    {
-    "t": "チャン・ギヨンと一緒に出たオ・ジョンセの選択",
-    "ch": "연예인궁금증",
-    "v": 2250903
-   },
-   {
-    "t": "年末にもN★T CUTE",
-    "ch": "ILLIT",
-    "v": 1760133
+    "t": "[2026 MBC 歌謡大祭典] ATEEZ ウヨン X ADP ベイリー - I Need A Girl、MBC 26",
+    "ch": "MBCkpop",
+    "v": 2581168
    }
   ],
   "url": "kreelz.com/jp",
@@ -103,93 +103,93 @@
  "replies10": [
   {
    "time": "08:30",
-   "topic": "TWS「そんな人ここにいるじゃん」ダンス…",
+   "topic": "TWSとBESTieのダンスコラボ動画",
    "search": "https://x.com/search?q=%23TWS%20lang%3Aja&f=live",
    "q": "#TWS",
    "video": "https://www.youtube.com/watch?v=qcE1EVraGg8",
-   "text": "韓国のファンの反応も最高でした😂 4人それぞれのダンスが調和していて素敵だという声が多いです。また、ドフンのスタイリングや見た目を褒める声も目立ちます！",
-   "len": 150
+   "text": "韓国でも話題になってます👀 各グループのダンスが調和していて良いという声が多いです。ドフンのビジュアルやスタイリングを称賛する意見も目立ちます！",
+   "len": 143
   },
   {
    "time": "10:00",
-   "topic": "BESTie 『恋愛の条件』祝賀ステージ（SBS…",
-   "search": "https://x.com/search?q=%E6%81%8B%E6%84%9B%E3%81%AE%E6%9D%A1%E4%BB%B6%20lang%3Aja&f=live",
-   "q": "恋愛の条件",
-   "video": "https://www.youtube.com/watch?v=FFYEXthwB94",
-   "text": "韓国でも話題になってます👀 ライブの上手さや、音響が良くない中でも完璧に歌い切ったことを称賛する声が多いです！",
-   "len": 109
+   "topic": "ヒョン・ボンシク「路上で」 The Seasons…",
+   "search": "https://x.com/search?q=%E8%B7%AF%E4%B8%8A%E3%81%A7%20lang%3Aja&f=live",
+   "q": "路上で",
+   "video": "https://www.youtube.com/watch?v=b2ioGXuKhEk",
+   "text": "韓国のコメント欄を見たら、ヒョン・ボンシクの歌唱力に驚く声が多く、素人とは思えないという感想が目立ちます！ わかる…！",
+   "len": 117
   },
   {
    "time": "11:30",
-   "topic": "ミンヒ「星が落ちてくる」ライブ（Netfli…",
-   "search": "https://x.com/search?q=%E6%98%9F%E3%81%8C%E8%90%BD%E3%81%A1%E3%81%A6%E3%81%8F%E3%82%8B%20lang%3Aja&f=live",
-   "q": "星が落ちてくる",
-   "video": "https://www.youtube.com/watch?v=QZplmKxVbKU",
-   "text": "韓国のコメント欄を見たら、役の雰囲気や歌唱、ソルヒョンの演技を褒める声が見られます！ わかる…！",
-   "len": 95
+   "topic": "XIA(キム・ジュンス)KBS演技大賞 祝賀ス…",
+   "search": "https://x.com/search?q=XIA(%E3%82%AD%E3%83%A0%20lang%3Aja&f=live",
+   "q": "XIA(キム",
+   "video": "https://www.youtube.com/watch?v=5-ilA3sMboA",
+   "text": "韓国でもすごく盛り上がってます！16年ぶりの演技大賞出演を喜ぶ声や、歌手の舞台が授賞式の格を上げたという感想が見られます！",
+   "len": 120
   },
   {
    "time": "13:00",
-   "topic": "MBC芸能大賞 フォトウォールのライブ配信",
-   "search": "https://x.com/search?q=MBC%E8%8A%B8%E8%83%BD%E5%A4%A7%E8%B3%9E%20lang%3Aja&f=live",
-   "q": "MBC芸能大賞",
-   "video": "https://www.youtube.com/watch?v=6HrUvIbSMQU",
-   "text": "韓国でもすごく盛り上がってます！受賞者へのお祝いや応援の声が多く見られます！",
-   "len": 76
+   "topic": "ミンヒ「星が落ちてくる」ライブ Netflix",
+   "search": "https://x.com/search?q=%E6%98%9F%E3%81%8C%E8%90%BD%E3%81%A1%E3%81%A6%E3%81%8F%E3%82%8B%20lang%3Aja&f=live",
+   "q": "星が落ちてくる",
+   "video": "https://www.youtube.com/watch?v=QZplmKxVbKU",
+   "text": "ソル・ヒョンとチャ・スンウォンの共演や、ライブの完成度に関する感想が多く見られます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 123
   },
   {
    "time": "14:30",
-   "topic": "TWICE サナ 誕生日おめでとう",
-   "search": "https://x.com/search?q=%23TWICE%20lang%3Aja&f=live",
-   "q": "#TWICE",
-   "video": "https://www.youtube.com/watch?v=swCmJHXvLio",
-   "text": "サナさんへの誕生日の祝福とファンの愛情あふれるメッセージが並んでいます！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 111
+   "topic": "IU×ウォニ『隙間があれば』次回予告",
+   "search": "https://x.com/search?q=%23IU%20lang%3Aja&f=live",
+   "q": "#IU",
+   "video": "https://www.youtube.com/watch?v=3u0CAUJ8uws",
+   "text": "韓国のファンの反応も最高でした😂 IUの可愛らしい発車ゲームの場面や、二人の相性の良さを楽しむ声が多いです！",
+   "len": 105
   },
   {
    "time": "16:00",
-   "topic": "LE SSERAFIM ホン・ウンチェ＆イソ",
-   "search": "https://x.com/search?q=%23%E3%83%AB%E3%82%BB%E3%83%A9%E3%83%95%E3%82%A3%E3%83%A0%20lang%3Aja&f=live",
-   "q": "#ルセラフィム",
-   "video": "https://www.youtube.com/watch?v=aDaHD-t-sfw",
-   "text": "韓国のファンの反応も最高でした😂 二人の相性の良さや可愛らしい雰囲気を楽しむ声が見られます！",
-   "len": 91
+   "topic": "MEOVV『芸能は口実、何をするか分からず0…",
+   "search": "https://x.com/search?q=%23MEOVV%20lang%3Aja&f=live",
+   "q": "#MEOVV",
+   "video": "https://www.youtube.com/watch?v=9wN7mSin1dw",
+   "text": "韓国でも話題になってます👀 メンバーの仲の良さや、ファンへの感謝を感じる声が多いです！",
+   "len": 85
   },
   {
    "time": "17:30",
-   "topic": "IU「Good Girl Recipe」チャレンジ映像",
-   "search": "https://x.com/search?q=%23IU%20lang%3Aja&f=live",
-   "q": "#IU",
-   "video": "https://www.youtube.com/watch?v=pl0TItareao",
-   "text": "韓国でも話題になってます👀 曲のメロディーや中毒性への称賛、アルバムへの期待の声が多いです！",
-   "len": 91
+   "topic": "イ・ヒョリ『ジャストメイクアップ』シー…",
+   "search": "https://x.com/search?q=%E3%82%B8%E3%83%A3%E3%82%B9%E3%83%88%E3%83%A1%E3%82%A4%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%20lang%3Aja&f=live",
+   "q": "ジャストメイクアップ",
+   "video": "https://www.youtube.com/watch?v=rXCnN5OD-w8",
+   "text": "韓国のコメント欄を見たら、仕上がりの美しさに感心する声が多く、どちらが勝っても納得できるという意見もあります！ わかる…！",
+   "len": 121
   },
   {
    "time": "19:00",
-   "topic": "ILLIT 年末もN★T CUTE",
-   "search": "https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%83%AA%E3%83%83%E3%83%88%20lang%3Aja&f=live",
-   "q": "#アイリット",
-   "video": "https://www.youtube.com/watch?v=BGq1L5KwKjA",
-   "text": "韓国のコメント欄を見たら、メンバーの可愛さや衣装を褒める声、グループへの愛情が見られます！ わかる…！",
-   "len": 101
+   "topic": "ATEEZ ウヨン×ADP ベイリー「I Need A Gi…",
+   "search": "https://x.com/search?q=%23ATEEZ%20lang%3Aja&f=live",
+   "q": "#ATEEZ",
+   "video": "https://www.youtube.com/watch?v=c-ptjM-CkvY",
+   "text": "韓国でもすごく盛り上がってます！ふたりのダンスとやりとりが爽やかで楽しい、という声が多いです！",
+   "len": 94
   },
   {
    "time": "20:30",
-   "topic": "ATEEZ「 가원・엘라",
-   "search": "https://x.com/search?q=%23ATEEZ%20lang%3Aja&f=live",
-   "q": "#ATEEZ",
-   "video": "https://www.youtube.com/watch?v=wlsUU7sBgzI",
-   "text": "韓国でもすごく盛り上がってます！가원さんのダンスが上手だと何度も見返すという声が多いです。白い衣装の華やかさを褒める声もあります！",
-   "len": 130
+   "topic": "BESTie「Love Options」2026 MBC歌謡大祭典",
+   "search": "https://x.com/search?q=Love%20Options%20lang%3Aja&f=live",
+   "q": "Love Options",
+   "video": "https://www.youtube.com/watch?v=aCNOjgjXITc",
+   "text": "ライブ感と落ち着いた大人っぽさが良い、という声が多く、長く聴いても飽きない曲だと評価されています！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
+   "len": 137
   },
   {
    "time": "22:00",
-   "topic": "ENHYPEN 2026下半期振り返りポッドキャスト",
-   "search": "https://x.com/search?q=%23ENHYPEN%20lang%3Aja&f=live",
-   "q": "#ENHYPEN",
-   "video": "https://www.youtube.com/watch?v=A2sP2nPksig",
-   "text": "2026年に感謝し、来年も頑張ってほしいという温かいコメントが多いです！ 韓国でも同じ気持ちの人が多くて嬉しい🥹",
-   "len": 107
+   "topic": "aespa「INTRO」「LEMONADE」2026 MBC歌謡…",
+   "search": "https://x.com/search?q=%23aespa%20lang%3Aja&f=live",
+   "q": "#aespa",
+   "video": "https://www.youtube.com/watch?v=RWxQzm0J4NM",
+   "text": "韓国のファンの反応も最高でした😂 各メンバーに合った曲でのイントロ演出が良かった、という声が多いです！",
+   "len": 101
   }
  ]
 }

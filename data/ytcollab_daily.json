@@ -1,35 +1,35 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "updated": "2026-12-28T18:57:44.178Z",
  "countries": {
   "JP": {
    "name": "일본",
    "total": 25,
    "picks": [
-    "UCFd9V1ZDAH8ZAWcG---L6oA",
-    "UCXjXkwDc9jHBDbacLRxEnIw",
-    "UCFKqiizhhgYgdEQIPsdJ4Pg"
+    "UCk8SqKdYqfTmSFEhSX1iTgg",
+    "UCMrnSM8ps4JyddymLpWUmSA",
+    "UC3d6KF5bWIM9R8iU_9rAajw"
    ],
    "subject": "【ご提案】韓国で今日いちばん見られているK-POP・韓ドラ情報を無料でご提供します（KREELZ JAPAN）",
    "body": "{channel}様\n\nはじめまして。韓国・ソウルで「KREELZ JAPAN」（https://kreelz.com/jp/）を個人で運営しているDavidと申します。いつも動画を楽しく拝見しています。\n\nKREELZ JAPANは、韓国でいま見られているK-POP・韓国ドラマ・バラエティの公式動画を、リアルタイムで日本語タイトル付きでまとめている無料サイトです。{channel}様の動画づくりのお役に立てればと思い、2つご提案させてください。\n\n① 毎日の「韓国で今日いちばん見られているTOP10」（日本語タイトル・1行解説付き）を、動画の素材として自由にお使いいただけます。概要欄に「出典：KREELZ JAPAN（https://kreelz.com/jp/）」とご記載いただくことだけがお願いです。\n\n② KREELZ JAPANの「おすすめクリエイター」として、{channel}様の動画をサイトで無料でご紹介させていただけませんか。再生はすべてYouTubeの埋め込みプレーヤーなので、再生数は{channel}様のチャンネルに入ります。\n\n本日分の例：https://kreelz.com/jp/k/today/\n\nご興味があれば、このメールにご返信いただけると嬉しいです。お忙しいところ失礼いたしました。\n\nKREELZ JAPAN 運営 David\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "📰韓国で今日いちばん見られているTOP10（2027-01-01）",
+    "title": "📰韓国で今日いちばん見られているTOP10（2027-01-02）",
     "rows": [
-     "1. ユンチェ×ウォンヒ スローダウンのエディット動画\n   KATSEYEのユンチェとILLITのウォンヒが登場する、スローに編集されたファン制作のエディット動画です。",
-     "2. TWS「そんな人ここにいるじゃん」ダンス映像\n   TWSのキョンミン、ドフン、BESTieのヒョヨンとダヘが一緒に踊る、『恋愛の条件』関連のダンス映像です。",
-     "3. Stray Kids スンミン「プリンと遊ぶ人」\n   Stray Kidsのスンミンがキャラクターのプリンと遊ぶ様子を収めた公式動画です。『SKZ-REPLAY 2026 Pt.2』のプロモーションにも関連しています。",
-     "4. BESTie 『恋愛の条件』祝賀ステージ（SBS演芸大賞）\n   SBS演芸大賞で披露されたBESTieの祝賀ステージです。『恋愛の条件』を可愛らしい魅力で歌う様子が見どころです。",
-     "5. ミンヒ「星が落ちてくる」ライブ（Netflix）\n   新人歌手ミンヒが『星が落ちてくる』をライブで披露する、Netflix Koreaの公開映像です。『ゆっくり、強烈に』と関連しています。",
-     "6. MBC芸能大賞 フォトウォールのライブ配信\n   2026 MBC芸能大賞のフォトウォールをライブで中継する映像です。出演する芸能人が一堂に会する様子が見られます。",
-     "7. イ・ホソン相談所 娘を支配する母と爆発した娘\n   心理相談家イ・ホソンが、娘を40年間管理する母と爆発した娘の関係を扱う、tvNの相談番組の回です。",
-     "8. 『冷蔵庫をお願い』20歳ウォニのペ焼酎の飲み方\n   『冷蔵庫をお願い』に出演したIVEウォニが、焼酎を独特な飲み方で楽しむ場面です。チャン・ユンジョンも驚く様子が見どころです。",
-     "9. 映画『チョン家』レビュー予告編\n   リュ・スンリョン、パク・ヘジュン、オン・ソンウらが出演する映画『チョン家』の、レビュー予告編です。2027年1月13日公開予定です。",
-     "10. TV CHOSUN『大人の王子』第5回 豚肉を食べない理由\n   100年の伝統がある食堂で韓国の外食文化を探る、TV CHOSUNの『大人の王子』第5回の放送映像です。"
+     "1. ウォンヒが赤ちゃんを抱っこ、反応は…【ILLIT】\n   ILLITのメンバーが漢江公園で可愛い赤ちゃんと触れ合う『SUPER ILLIT』EP.27のクリップ。ウォンヒが抱っこに挑戦する場面が見どころ。",
+     "2. TWSとBESTieのダンスコラボ動画\n   TWSのキョンミン・ドフンとBESTieのヒェヨン・ダヘが一緒に踊るショート動画。各自のダンスを組み合わせた構成が特徴です。",
+     "3. BTSサンパウロ編 アサイーカップ作り\n   BTSがブラジル・サンパウロで過ごす様子を収めた『BTS in São Paulo』EP.2から、アサイーカップ作りの場面。『RunBTS』シリーズの一編です。",
+     "4. ヒョン・ボンシク「路上で」 The Seasons予告\n   KBSの音楽トークショー『The Seasons』で、俳優ヒョン・ボンシクが「路上で」を披露する予告映像。番組のMCは成時敬です。",
+     "5. XIA(キム・ジュンス)KBS演技大賞 祝賀ステージ\n   2026 KBS演技大賞で、XIA(キム・ジュンス)が『成均館スキャンダル』『太陽の末裔』『天使の男』のOST曲を続けて披露した祝賀ステージです。",
+     "6. ミンヒ「星が落ちてくる」ライブ Netflix\n   Netflixの『ゆっくり、強烈に』に登場する新人歌手ミンヒが、「星が落ちてくる」をライブで披露する映像です。",
+     "7. 成时敬のグルメ旅 ナクソンデ駅の豚スープ店\n   歌手の成時敬が、ソウル冠岳区のナクソンデ駅近くにある『チャンソン食堂』のスンデグッパ(豚の血とスープ)を訪ねる『食べてるのに』のエピソードです。",
+     "8. IU×ウォニ『隙間があれば』次回予告\n   SBSの予能『隙間があれば』第73回の予告です。IUとウォニが新年の最初の放送で一緒に出演し、ゲーム企画に挑みます。",
+     "9. MEOVV『芸能は口実、何をするか分からず0泊1日』\n   MEOVVの『芸能学概論』EP.5で、メンバーが何も決めずに一泊せずに旅に出るエピソードです。",
+     "10. 映画『鄭家（ジョンガ）』レビュー予告編\n   リュ・スンリョン、パク・ヘジュン、オン・ソンウが出演する映画『鄭家』のレビュー予告編です。2027年1月13日に日本でも公開予定です。"
     ],
     "n": 10,
     "link": "https://kreelz.com/jp/k/today/",
     "credit": "出典：KREELZ JAPAN（https://kreelz.com/jp/）",
-    "text": "📰韓国で今日いちばん見られているTOP10（2027-01-01）\n\n1. ユンチェ×ウォンヒ スローダウンのエディット動画\n   KATSEYEのユンチェとILLITのウォンヒが登場する、スローに編集されたファン制作のエディット動画です。\n2. TWS「そんな人ここにいるじゃん」ダンス映像\n   TWSのキョンミン、ドフン、BESTieのヒョヨンとダヘが一緒に踊る、『恋愛の条件』関連のダンス映像です。\n3. Stray Kids スンミン「プリンと遊ぶ人」\n   Stray Kidsのスンミンがキャラクターのプリンと遊ぶ様子を収めた公式動画です。『SKZ-REPLAY 2026 Pt.2』のプロモーションにも関連しています。\n4. BESTie 『恋愛の条件』祝賀ステージ（SBS演芸大賞）\n   SBS演芸大賞で披露されたBESTieの祝賀ステージです。『恋愛の条件』を可愛らしい魅力で歌う様子が見どころです。\n5. ミンヒ「星が落ちてくる」ライブ（Netflix）\n   新人歌手ミンヒが『星が落ちてくる』をライブで披露する、Netflix Koreaの公開映像です。『ゆっくり、強烈に』と関連しています。\n6. MBC芸能大賞 フォトウォールのライブ配信\n   2026 MBC芸能大賞のフォトウォールをライブで中継する映像です。出演する芸能人が一堂に会する様子が見られます。\n7. イ・ホソン相談所 娘を支配する母と爆発した娘\n   心理相談家イ・ホソンが、娘を40年間管理する母と爆発した娘の関係を扱う、tvNの相談番組の回です。\n8. 『冷蔵庫をお願い』20歳ウォニのペ焼酎の飲み方\n   『冷蔵庫をお願い』に出演したIVEウォニが、焼酎を独特な飲み方で楽しむ場面です。チャン・ユンジョンも驚く様子が見どころです。\n9. 映画『チョン家』レビュー予告編\n   リュ・スンリョン、パク・ヘジュン、オン・ソンウらが出演する映画『チョン家』の、レビュー予告編です。2027年1月13日公開予定です。\n10. TV CHOSUN『大人の王子』第5回 豚肉を食べない理由\n   100年の伝統がある食堂で韓国の外食文化を探る、TV CHOSUNの『大人の王子』第5回の放送映像です。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
+    "text": "📰韓国で今日いちばん見られているTOP10（2027-01-02）\n\n1. ウォンヒが赤ちゃんを抱っこ、反応は…【ILLIT】\n   ILLITのメンバーが漢江公園で可愛い赤ちゃんと触れ合う『SUPER ILLIT』EP.27のクリップ。ウォンヒが抱っこに挑戦する場面が見どころ。\n2. TWSとBESTieのダンスコラボ動画\n   TWSのキョンミン・ドフンとBESTieのヒェヨン・ダヘが一緒に踊るショート動画。各自のダンスを組み合わせた構成が特徴です。\n3. BTSサンパウロ編 アサイーカップ作り\n   BTSがブラジル・サンパウロで過ごす様子を収めた『BTS in São Paulo』EP.2から、アサイーカップ作りの場面。『RunBTS』シリーズの一編です。\n4. ヒョン・ボンシク「路上で」 The Seasons予告\n   KBSの音楽トークショー『The Seasons』で、俳優ヒョン・ボンシクが「路上で」を披露する予告映像。番組のMCは成時敬です。\n5. XIA(キム・ジュンス)KBS演技大賞 祝賀ステージ\n   2026 KBS演技大賞で、XIA(キム・ジュンス)が『成均館スキャンダル』『太陽の末裔』『天使の男』のOST曲を続けて披露した祝賀ステージです。\n6. ミンヒ「星が落ちてくる」ライブ Netflix\n   Netflixの『ゆっくり、強烈に』に登場する新人歌手ミンヒが、「星が落ちてくる」をライブで披露する映像です。\n7. 成时敬のグルメ旅 ナクソンデ駅の豚スープ店\n   歌手の成時敬が、ソウル冠岳区のナクソンデ駅近くにある『チャンソン食堂』のスンデグッパ(豚の血とスープ)を訪ねる『食べてるのに』のエピソードです。\n8. IU×ウォニ『隙間があれば』次回予告\n   SBSの予能『隙間があれば』第73回の予告です。IUとウォニが新年の最初の放送で一緒に出演し、ゲーム企画に挑みます。\n9. MEOVV『芸能は口実、何をするか分からず0泊1日』\n   MEOVVの『芸能学概論』EP.5で、メンバーが何も決めずに一泊せずに旅に出るエピソードです。\n10. 映画『鄭家（ジョンガ）』レビュー予告編\n   リュ・スンリョン、パク・ヘジュン、オン・ソンウが出演する映画『鄭家』のレビュー予告編です。2027年1月13日に日本でも公開予定です。\n\nhttps://kreelz.com/jp/k/today/\n出典：KREELZ JAPAN（https://kreelz.com/jp/）"
    }
   },
   "PH": {
@@ -39,22 +39,22 @@
    "subject": "Free daily \"What Korea is watching\" Top 10 for your videos — KREELZ",
    "body": "Hi {channel},\n\nI'm David, and I run KREELZ (https://kreelz.com) from Seoul — a free site that collects the K-pop, K-drama and variety clips Korea is watching right now, updated in real time. I enjoy your channel and thought we could help each other:\n\n1) Free material: every day we make a \"Top 10 clips Korea is watching today\" list with a one-line explanation of each. You're welcome to use it in your videos — all we ask is a credit line in the description: \"Source: KREELZ (https://kreelz.com)\".\n\n2) Featured creator: we'd love to feature your videos on KREELZ for fans in the Philippines and Southeast Asia, for free. Videos play in YouTube's own player, so every view counts for your channel.\n\nToday's list: https://kreelz.com/k/today/\n\nIf you're interested, just reply to this email. Salamat!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 clips Korea is watching today (2027-01-01)",
+    "title": "🔥 Top 10 clips Korea is watching today (2027-01-02)",
     "rows": [
-     "1. TWS and BESTie dance clip, 'Someone Like That Is Right Here'\n   TWS (Kyungmin, Dohoon) and BESTie (Hyeyeon, Dahye) perform a dance together, linked to the show Love Options.",
-     "2. Stray Kids Seungmin, 'Who wants to play with Purim'\n   Official Stray Kids clip of Seungmin playing with the character Purim, tied to the SKZ-REPLAY 2026 Pt.2 release.",
-     "3. BESTie celebration stage, 'Love Options', SBS Entertainment Awards\n   BESTie's celebratory stage performance of 'Love Options' at the 2026 SBS Entertainment Awards.",
-     "4. Minhee 'Stars Are Falling' live, Netflix Korea\n   Netflix Korea releases a live performance of rising singer Minhee's song 'Stars Are Falling' from Slowly, Intensely.",
-     "5. 2026 MBC Entertainment Awards photo wall live\n   Live coverage of the photo wall at the 2026 MBC Entertainment Awards, featuring top MBC entertainers.",
-     "6. Lee Ho-sun counseling: mother who controls her daughter\n   An episode of tvN's counseling show with psychologist Lee Ho-sun, featuring a mother who has controlled her daughter for 40 years.",
-     "7. 20-year-old Wonhee's unique way of drinking soju, Please Take Care of My Refrigerator\n   On Please Take Care of My Refrigerator, 20-year-old Wonhee (ILLIT) shows an unusual way of drinking soju while Jang Yoon-jung is amazed.",
-     "8. 'Jeong Family' review teaser\n   A review teaser for the film 'Jeong Family' starring Ryu Seung-ryong, Park Hae-joon, and Ong Seong-wu, opening January 13, 2027.",
-     "9. Why they didn't eat pork? Adult Prince episode 5, TV CHOSUN\n   Episode 5 of TV CHOSUN's Adult Prince, where the cast explores Korean dining culture at a 100-year-old restaurant.",
-     "10. Crash 2 clip: illegal clinic run by an unlicensed injector\n   A scene from the drama Crash 2 about an illegal treatment clinic run by an unlicensed injector, a non-stop investigation thriller starring Lee Min-ki."
+     "1. TWS and BESTie dance collab short\n   A short video of TWS's Kyungmin and Dohoon dancing with BESTie's Hyeyeon and Dahye. Each group performs its own choreography together.",
+     "2. BTS in São Paulo EP.2: making açaí cups\n   From BTS in São Paulo episode 2, the members try making açaí cups. It is part of the RunBTS series.",
+     "3. Preview: Hyun Bong-sik sings \"On the Street\" on The Seasons\n   A preview of KBS's music talk show The Seasons, where actor Hyun Bong-sik performs \"On the Street\" with host Sung Si-kyung.",
+     "4. XIA (Kim Jun-su) congratulatory stage at KBS Drama Awards 2026\n   At the 2026 KBS Drama Awards, XIA (Kim Jun-su) performed a medley of OST songs from Sungkyunkwan Scandal, Descendants of the Sun and Good Man.",
+     "5. Minhee performs \"Star Falling\" live | Netflix\n   Rising singer Minhee performs \"Star Falling\" live, from Netflix's Slow and Intense.",
+     "6. Sung Si-kyung's food trip: Jangseong restaurant near Nakseongdae Station\n   Singer Sung Si-kyung visits Jangseong restaurant near Nakseongdae Station in Seoul's Gwanak-gu to try its sundae gukbap (blood sausage soup).",
+     "7. IU x Wonhee preview | Tteumman Nameon Ep. 73\n   Preview of episode 73 of SBS's Tteumman Nameon, with IU and Wonhee on the first broadcast of the new year.",
+     "8. MEOVV: a day trip with no plan | Entertainment Basics EP.5\n   In episode 5 of Entertainment Basics, MEOVV heads out on a day trip without knowing what they will do.",
+     "9. Jeong Family review trailer\n   Review trailer for the film Jeong Family, starring Ryu Seung-ryong, Park Hae-joon and Ong Seong-wu. It opens on January 13, 2027.",
+     "10. Lee Hyo-ri's makeup film | Just Makeup Season 2\n   A makeup film from Coupang Play's Just Makeup Season 2, showing Lee Hyo-ri's look with a luminous finish."
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Source: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 clips Korea is watching today (2027-01-01)\n\n1. TWS and BESTie dance clip, 'Someone Like That Is Right Here'\n   TWS (Kyungmin, Dohoon) and BESTie (Hyeyeon, Dahye) perform a dance together, linked to the show Love Options.\n2. Stray Kids Seungmin, 'Who wants to play with Purim'\n   Official Stray Kids clip of Seungmin playing with the character Purim, tied to the SKZ-REPLAY 2026 Pt.2 release.\n3. BESTie celebration stage, 'Love Options', SBS Entertainment Awards\n   BESTie's celebratory stage performance of 'Love Options' at the 2026 SBS Entertainment Awards.\n4. Minhee 'Stars Are Falling' live, Netflix Korea\n   Netflix Korea releases a live performance of rising singer Minhee's song 'Stars Are Falling' from Slowly, Intensely.\n5. 2026 MBC Entertainment Awards photo wall live\n   Live coverage of the photo wall at the 2026 MBC Entertainment Awards, featuring top MBC entertainers.\n6. Lee Ho-sun counseling: mother who controls her daughter\n   An episode of tvN's counseling show with psychologist Lee Ho-sun, featuring a mother who has controlled her daughter for 40 years.\n7. 20-year-old Wonhee's unique way of drinking soju, Please Take Care of My Refrigerator\n   On Please Take Care of My Refrigerator, 20-year-old Wonhee (ILLIT) shows an unusual way of drinking soju while Jang Yoon-jung is amazed.\n8. 'Jeong Family' review teaser\n   A review teaser for the film 'Jeong Family' starring Ryu Seung-ryong, Park Hae-joon, and Ong Seong-wu, opening January 13, 2027.\n9. Why they didn't eat pork? Adult Prince episode 5, TV CHOSUN\n   Episode 5 of TV CHOSUN's Adult Prince, where the cast explores Korean dining culture at a 100-year-old restaurant.\n10. Crash 2 clip: illegal clinic run by an unlicensed injector\n   A scene from the drama Crash 2 about an illegal treatment clinic run by an unlicensed injector, a non-stop investigation thriller starring Lee Min-ki.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 clips Korea is watching today (2027-01-02)\n\n1. TWS and BESTie dance collab short\n   A short video of TWS's Kyungmin and Dohoon dancing with BESTie's Hyeyeon and Dahye. Each group performs its own choreography together.\n2. BTS in São Paulo EP.2: making açaí cups\n   From BTS in São Paulo episode 2, the members try making açaí cups. It is part of the RunBTS series.\n3. Preview: Hyun Bong-sik sings \"On the Street\" on The Seasons\n   A preview of KBS's music talk show The Seasons, where actor Hyun Bong-sik performs \"On the Street\" with host Sung Si-kyung.\n4. XIA (Kim Jun-su) congratulatory stage at KBS Drama Awards 2026\n   At the 2026 KBS Drama Awards, XIA (Kim Jun-su) performed a medley of OST songs from Sungkyunkwan Scandal, Descendants of the Sun and Good Man.\n5. Minhee performs \"Star Falling\" live | Netflix\n   Rising singer Minhee performs \"Star Falling\" live, from Netflix's Slow and Intense.\n6. Sung Si-kyung's food trip: Jangseong restaurant near Nakseongdae Station\n   Singer Sung Si-kyung visits Jangseong restaurant near Nakseongdae Station in Seoul's Gwanak-gu to try its sundae gukbap (blood sausage soup).\n7. IU x Wonhee preview | Tteumman Nameon Ep. 73\n   Preview of episode 73 of SBS's Tteumman Nameon, with IU and Wonhee on the first broadcast of the new year.\n8. MEOVV: a day trip with no plan | Entertainment Basics EP.5\n   In episode 5 of Entertainment Basics, MEOVV heads out on a day trip without knowing what they will do.\n9. Jeong Family review trailer\n   Review trailer for the film Jeong Family, starring Ryu Seung-ryong, Park Hae-joon and Ong Seong-wu. It opens on January 13, 2027.\n10. Lee Hyo-ri's makeup film | Just Makeup Season 2\n   A makeup film from Coupang Play's Just Makeup Season 2, showing Lee Hyo-ri's look with a luminous finish.\n\nhttps://kreelz.com/k/today/\nSource: KREELZ (https://kreelz.com)"
    }
   },
   "ID": {
@@ -64,22 +64,22 @@
    "subject": "Gratis setiap hari: Top 10 klip yang paling ditonton di Korea untuk konten kamu — KREELZ",
    "body": "Halo {channel},\n\nSaya David, pengelola KREELZ (https://kreelz.com) dari Seoul — situs gratis yang mengumpulkan klip K-pop, drama Korea, dan variety show yang sedang ramai ditonton di Korea, diperbarui secara real-time. Saya suka konten kamu dan punya dua tawaran:\n\n1) Bahan konten gratis: setiap hari kami membuat daftar \"Top 10 klip yang paling ditonton di Korea hari ini\" lengkap dengan penjelasan singkat. Silakan dipakai di video kamu — cukup cantumkan di deskripsi: \"Sumber: KREELZ (https://kreelz.com)\".\n\n2) Kreator pilihan: kami ingin menampilkan video kamu di KREELZ untuk penggemar di Indonesia, gratis. Video diputar lewat pemutar YouTube resmi, jadi semua penayangan masuk ke channel kamu.\n\nDaftar hari ini: https://kreelz.com/k/today/\n\nKalau tertarik, balas saja email ini ya. Terima kasih!\n\nDavid — KREELZ\nkreelzkorea@gmail.com",
    "kit": {
-    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2027-01-01)",
+    "title": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2027-01-02)",
     "rows": [
-     "1. TWS and BESTie dance clip, 'Someone Like That Is Right Here'",
-     "2. Stray Kids Seungmin, 'Who wants to play with Purim'",
-     "3. BESTie celebration stage, 'Love Options', SBS Entertainment Awards",
-     "4. Minhee 'Stars Are Falling' live, Netflix Korea",
-     "5. 2026 MBC Entertainment Awards photo wall live",
-     "6. Lee Ho-sun counseling: mother who controls her daughter",
-     "7. 20-year-old Wonhee's unique way of drinking soju, Please Take Care of My Refrigerator",
-     "8. 'Jeong Family' review teaser",
-     "9. Why they didn't eat pork? Adult Prince episode 5, TV CHOSUN",
-     "10. Crash 2 clip: illegal clinic run by an unlicensed injector"
+     "1. TWS and BESTie dance collab short",
+     "2. BTS in São Paulo EP.2: making açaí cups",
+     "3. Preview: Hyun Bong-sik sings \"On the Street\" on The Seasons",
+     "4. XIA (Kim Jun-su) congratulatory stage at KBS Drama Awards 2026",
+     "5. Minhee performs \"Star Falling\" live | Netflix",
+     "6. Sung Si-kyung's food trip: Jangseong restaurant near Nakseongdae Station",
+     "7. IU x Wonhee preview | Tteumman Nameon Ep. 73",
+     "8. MEOVV: a day trip with no plan | Entertainment Basics EP.5",
+     "9. Jeong Family review trailer",
+     "10. Lee Hyo-ri's makeup film | Just Makeup Season 2"
     ],
     "link": "https://kreelz.com/k/today/",
     "credit": "Sumber: KREELZ (https://kreelz.com)",
-    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2027-01-01)\n\n1. TWS and BESTie dance clip, 'Someone Like That Is Right Here'\n2. Stray Kids Seungmin, 'Who wants to play with Purim'\n3. BESTie celebration stage, 'Love Options', SBS Entertainment Awards\n4. Minhee 'Stars Are Falling' live, Netflix Korea\n5. 2026 MBC Entertainment Awards photo wall live\n6. Lee Ho-sun counseling: mother who controls her daughter\n7. 20-year-old Wonhee's unique way of drinking soju, Please Take Care of My Refrigerator\n8. 'Jeong Family' review teaser\n9. Why they didn't eat pork? Adult Prince episode 5, TV CHOSUN\n10. Crash 2 clip: illegal clinic run by an unlicensed injector\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
+    "text": "🔥 Top 10 klip yang paling ditonton di Korea hari ini (2027-01-02)\n\n1. TWS and BESTie dance collab short\n2. BTS in São Paulo EP.2: making açaí cups\n3. Preview: Hyun Bong-sik sings \"On the Street\" on The Seasons\n4. XIA (Kim Jun-su) congratulatory stage at KBS Drama Awards 2026\n5. Minhee performs \"Star Falling\" live | Netflix\n6. Sung Si-kyung's food trip: Jangseong restaurant near Nakseongdae Station\n7. IU x Wonhee preview | Tteumman Nameon Ep. 73\n8. MEOVV: a day trip with no plan | Entertainment Basics EP.5\n9. Jeong Family review trailer\n10. Lee Hyo-ri's makeup film | Just Makeup Season 2\n\nhttps://kreelz.com/k/today/\nSumber: KREELZ (https://kreelz.com)"
    }
   }
  }
