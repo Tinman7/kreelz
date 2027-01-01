@@ -257,7 +257,9 @@ jobs:
           node scripts/seo.mjs || echo "search pages skipped"   # kreelz.com/k/… and /jp/k/… topic pages, sitemap.xml, footer topic links
           node scripts/hot_pages.mjs || echo "hot pages skipped"   # /hot/…, /jp/hot/…, /es/hot/… (per David 2026-11-06)
           git add index.html data stats jp scripts/jp_channels.json scripts/konbini.json live.js   # live.js: catgate.mjs also checks the daytime clips (left unstaged, it stopped the publish 11/19, 11/20, 11/22)
-          git add -A k es hot jp/hot sitemap.xml sitemap-hot.xml robots.txt terms privacy
+          git add -A k es sitemap.xml sitemap-hot.xml robots.txt terms privacy
+          # hot/ and jp/hot/ are gone once every hot page has expired, and git add stops on a missing path (1/1 the night's work was lost on it, per David 2026-12-15)
+          for d in hot jp/hot; do if [ -e "$d" ] || [ -n "$(git ls-files -- "$d")" ]; then git add -A -- "$d"; fi; done
           [ -d t ] && git add t
           git commit -m "Refresh for ${{ steps.day.outputs.build }} $(head -c 300 merge.log)" || echo "nothing to commit"
 
